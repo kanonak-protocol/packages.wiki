@@ -1,0 +1,497 @@
+*Protocol*
+
+# Ontology Conventions
+
+How to model a domain in Kanonak — classes vs properties vs individuals, datatype vs object properties, subClassOf and multiple inheritance, constraining cardinality and values with shapes, and the explicit markers that promote individuals into the schema as enumerations.
+
+[Protocol](protocols.~Protocol)
+
+A Kanonak ontology is built from three kinds of resource, and good
+modeling starts with knowing which one you are creating:
+
+- a **class** ([Class](core-rdf.~Class)) — a *kind* of thing, a contract its
+  instances satisfy (`Person`, `Invoice`, `OperationCategory`);
+- a **property** ([Datatype Property](core-owl.~DatatypeProperty) or [Object Property](core-owl.~ObjectProperty)) —
+  a relationship from a subject to a value, scoped by its
+  [Domain](core-rdf.domain) and [Range](core-rdf.range);
+- an **individual** — an *instance* of a class (`alice`, `invoice-2026-04`).
+
+Everything else in this guide follows from getting those three right.
+
+**A decision guide — what are you adding?**
+
+```text
+A KIND of thing, with its own properties and instances
+   -> a CLASS.  type: rdfs.Class. Relate it to others with subClassOf.
+
+A RELATIONSHIP or attribute of a class
+   -> a PROPERTY.  Value is a literal (a date, a count, text)?
+        -> owl.DatatypeProperty, range an xsd datatype.
+      Value is another resource (a reference)?
+        -> owl.ObjectProperty, range the target class.
+      Which class does it belong to?
+        -> give it an rdfs.domain (or attach it via a NodeShape sh.path).
+           With NEITHER, the property attaches to no class and is dropped.
+      How many values, and is it required?
+        -> by default a property is OPTIONAL and UNBOUNDED (a list).
+           For single-valued or required, add a sh.PropertyShape
+           (sh.maxCount: 1, sh.minCount: 1). See "Constraining
+           Properties with Shapes".
+
+A specific INSTANCE
+   -> an INDIVIDUAL.  type: <SomeClass>.
+      Is it a fixed, named member of the model (a category, a status)?
+        -> mark the class owl.oneOf -> it is an ENUMERATION (schema).
+           See "Enumerations vs Data Individuals".
+      Is it content that changes over time (a record, a row, a snapshot)?
+        -> leave it unmarked -> it is DATA, not schema.
+```
+
+**Domain and range say a property *exists*; they do not complete the
+contract.** A bare class/property graph — every property given only an
+[Domain](core-rdf.domain) and [Range](core-rdf.range) — is valid and looks finished, yet it
+leaves two things unsaid that consumers need: *how many* values a property
+may hold, and *which* values are allowed. Three markers complete the
+contract, and a model is not done until each is considered:
+
+1. **Attachment** — every property has an [Domain](core-rdf.domain) (or is attached
+   via a [Node Shape](core-shacl.~NodeShape)'s [Property](core-shacl.property) / [Path](core-shacl.path)), so it belongs to
+   a class. A property with neither attaches to nothing.
+2. **Cardinality** — single-valued or required relationships carry a
+   [Property Shape](core-shacl.~PropertyShape) with [Max Count](core-shacl.maxCount) / [Min Count](core-shacl.minCount); otherwise
+   they are optional, unbounded lists. See
+   [Ontology Conventions](ontology-conventions.ontology-conventions-spec) → "Constraining Properties with Shapes".
+3. **Enumerations** — a class that *is* a closed set of named members is
+   marked [One Of](core-owl.oneOf), and a property limited to a fixed set of literals
+   is constrained with [In](core-shacl.in). See
+   [Ontology Conventions](ontology-conventions.ontology-conventions-spec) → "Enumerations vs Data Individuals".
+
+The protocol never *guesses* any of this. Promotion of individuals into the
+schema is driven by explicit markers ([One Of](core-owl.oneOf), [In](core-shacl.in)); cardinality
+is driven by shapes — never by a heuristic. The enumerations-vs-data
+convention below is the heart of this guide; the shapes convention is what
+makes the rest of the contract precise.
+
+- **Layer:** [Guidance Layer](protocols.guidance-layer)
+- **Author:** [Paul Fryer](people.paul-fryer)
+- **Created Date:** 2026-05-30
+
+## Conventions
+
+### Classes, Properties, and Individuals
+
+Model *kinds* as classes, *relationships and attributes* as properties,
+and *specific things* as individuals. A class is a contract: it says
+what properties its instances may carry (via each property's
+[Domain](core-rdf.domain)). A property is first-class — it has its own URI, a
+domain, and a range — not a field buried in a class. An individual is
+an instance typed by a class. Name classes as singular nouns
+(`Invoice`, not `Invoices`); name properties as the relationship they
+express (`hasAuthor`, `publishedOn`).
+
+**Has Required Rule**
+
+| Text | Rationale |
+| --- | --- |
+| A property MUST be declared as its own resource with a \[\[rdfs.domain\]\] and \[\[rdfs.range\]\], not implied by appearing on an instance. The domain says which class(es) the property applies to; the range says what its values are. A property with no domain (and no \[\[sh.NodeShape\]\] attaching it via \[\[sh.property\]\] / \[\[sh.path\]\]) attaches to no class at all. | First-class properties are what make the graph self-describing and validatable: a tool can ask "what may a Person carry?" and resolve it through domains, rather than discovering fields by scanning instances. It is also what lets one property be shared and refined across classes. The corollary is a quiet footgun: a property with no domain belongs to nothing — it is invisible to every consumer that asks what a class carries, and silently absent from the contract, even though the property resource itself is valid. Attach every property to a class. |
+
+##### Class with Properties
+
+```yaml
+Person:
+  type: rdfs.Class
+  rdfs.comment: A human being in the directory.
+fullName:
+  type: owl.DatatypeProperty
+  rdfs.domain: Person
+  rdfs.range: xsd.string
+employer:
+  type: owl.ObjectProperty
+  rdfs.domain: Person
+  rdfs.range: Organization
+```
+
+`Person` is the kind; `fullName` carries a literal value, `employer` references another resource. Both properties name their domain and range explicitly.
+
+<!-- LookRenderer.Details: no properties -->
+
+<!-- LookRenderer.Details: no properties -->
+
+### Datatype vs Object Properties
+
+The single most important property distinction. A
+[Datatype Property](core-owl.~DatatypeProperty) holds a **literal** — a value that *is* its
+content: a string, a number, a date, a boolean. Its [Range](core-rdf.range) is a
+**datatype**: an `xsd` type, [Literal](core-rdf.~Literal), or a *datatype-derived*
+type — a class declared [Datatype](core-rdf.~Datatype) and ultimately
+[Subclass Of](core-rdf.subClassOf) an xsd type, such as [Markdown](core-prose.~Markdown) (a
+[Substitutable String](core-prose.~SubstitutableString), ultimately subClassOf `xsd.string`). An
+[Object Property](core-owl.~ObjectProperty) holds a **reference** — a link to another
+resource — and its range is a *plain* [Class](core-rdf.~Class) (one that is NOT
+datatype-derived), resolved by URI. So the test is **not** "is the range
+a class?" — a datatype is itself a kind of class — but "is the range
+**datatype-derived** (a literal value) or a **plain class** (a
+reference)?" Choosing wrong makes the graph un-navigable (a reference
+flattened to a string) or breaks resolution (a literal treated as a
+reference that cannot be resolved).
+
+**Has Required Rule**
+
+| Text | Rationale |
+| --- | --- |
+| A \[\[owl.DatatypeProperty\]\]'s \[\[rdfs.range\]\] MUST be a datatype — an \`xsd\` type, \[\[rdfs.Literal\]\], or a \*datatype-derived\* type (a class declared \[\[rdfs.Datatype\]\], ultimately \[\[rdfs.subClassOf\]\] an xsd type, such as \[\[prose.Markdown\]\]). Such a type carries a literal, so it takes a \[\[owl.DatatypeProperty\]\] \*\*even though it is a kind of class\*\*. A \[\[owl.ObjectProperty\]\]'s range MUST be a \*plain\* \[\[rdfs.Class\]\] that is not datatype-derived — a value the consumer resolves as a reference. Decide by what the value IS (content vs reference), never by whether the range merely happens to be a class. | The protocol reads a property's kind and range together: an object property's values are resolved as references across the import closure, a datatype property's values are kept as literals. A mismatch breaks the graph — an \[\[owl.ObjectProperty\]\] over a datatype-derived range tries to resolve its literal text as a reference and fails; a \[\[owl.DatatypeProperty\]\] over a plain class keeps a reference as opaque text that cannot be navigated or rendered. The decisive signal is the range's \*nature\*, read by walking its \[\[rdfs.subClassOf\]\] chain — not by checking whether the range "is a class." (\`xsd\`-derived datatypes are a kind of class.) |
+
+##### Datatype and Object Properties
+
+```yaml
+dueDate:
+  type: owl.DatatypeProperty
+  rdfs.domain: Invoice
+  rdfs.range: xsd.date          # a literal value
+notes:
+  type: owl.DatatypeProperty
+  rdfs.domain: Invoice
+  rdfs.range: prose.Markdown    # datatype-DERIVED class -> still a literal
+billedTo:
+  type: owl.ObjectProperty
+  rdfs.domain: Invoice
+  rdfs.range: Customer          # a reference to a resource
+```
+
+`dueDate` is a literal date; `notes` is also a literal — its range `prose.Markdown` is a *datatype-derived* class (ultimately subClassOf `xsd.string`), so it stays a [Datatype Property](core-owl.~DatatypeProperty) even though the range is a class; `billedTo` points at a `Customer` resource. Kind follows what the value IS, not whether the range is a class.
+
+<!-- LookRenderer.Details: no properties -->
+
+##### Reference as a String
+
+```yaml
+billedTo:
+  type: owl.DatatypeProperty   # WRONG: a reference modeled as a literal
+  rdfs.domain: Invoice
+  rdfs.range: xsd.string
+```
+
+Avoid — modeling a relationship as a string. The link to the customer becomes opaque text that cannot be navigated, rendered as a reference, or validated. Use an `owl.ObjectProperty` with range `Customer`.
+
+<!-- LookRenderer.Details: no properties -->
+
+##### Markdown as an Object Property
+
+```yaml
+narrative:
+  type: owl.ObjectProperty     # WRONG: prose.Markdown is datatype-derived
+  rdfs.domain: Invoice
+  rdfs.range: prose.Markdown
+```
+
+Avoid — the mirror-image mistake. [Markdown](core-prose.~Markdown) is string-derived (a [Substitutable String](core-prose.~SubstitutableString), ultimately subClassOf `xsd.string`), so it carries a literal, not a reference. As an [Object Property](core-owl.~ObjectProperty) the markdown *text* is treated as a reference and fails to resolve ("value could not be resolved"). Use [Datatype Property](core-owl.~DatatypeProperty) — a datatype-derived range is still a literal, even though it is a class.
+
+<!-- LookRenderer.Details: no properties -->
+
+<!-- LookRenderer.Details: no properties -->
+
+### Language Strings and Structured Values
+
+Text in a language is a language string: an embedded
+[Lang String](core-rdf.langString) value of its text (`lexicalForm`) and its language
+(`language`, a registered tag), both declared by `language-tag`. The
+kanonak-protocol's structured-values convention says how it is written
+and hashed; this one says when to use it. Tag text that is written *in*
+a language, such as a term's names in other languages, a description
+or a motto. Keep plain what is in no language, such as a code, an
+identifier or a name used unchanged everywhere. A structured datatype,
+`langString` or one a package declares, is for a **value**: equal by
+its content, never named, never referenced. Anything with an identity
+of its own is a class, and its instances are named individuals.
+
+**Has Recommended Rule**
+
+| Text | Rationale |
+| --- | --- |
+| A term labelled in one language keeps a plain label, read in the package's own language. A term labelled in several languages tags each label that is in a language, its own language's too, so a reader's language can be chosen among them. A code, an identifier or a symbol is never tagged. | Every published package labels its terms with plain strings, and a plain label still means what it always did. A tag claims the text is in that language: true of a translation, false of \`ISO 4217\` or \`USD\`, which read the same in every language. Tagging every label of a term that has several lets a renderer pick its reader's language without guessing which plain label was meant. |
+| Declare a structured datatype, a datatype with fields, only for a value that has no identity of its own, is equal to another by its content, and is only ever embedded. A thing that is named, referenced or has a lifecycle is a class. | A structured value is hashed by its content and has no URI, so two equal values are one value and nothing can point at either. A thing others refer to needs the URI a named individual has. Keeping the two apart also keeps context about a statement, such as when it held or who said it, out of the value it qualifies. |
+
+##### A Term in Several Languages
+
+```yaml
+Invoice:
+  type: rdfs.Class
+  rdfs.label:
+    - { type: rdfs.langString, lexicalForm: Invoice, language: lang.en }
+    - { type: rdfs.langString, lexicalForm: Rechnung, language: lang.de }
+    - { type: rdfs.langString, lexicalForm: Facture, language: lang.fr }
+```
+
+Each label is in a language, the package's own included, so each is tagged. `lang` is a link import of `codes.kanonak.org/language-tags`, so a language is a versionless reference to a registered tag.
+
+<!-- LookRenderer.Details: no properties -->
+
+##### A Code Tagged With a Language
+
+```yaml
+iso-4217:
+  type: prov.Standard
+  rdfs.label:
+    - { type: rdfs.langString, lexicalForm: ISO 4217, language: lang.en }
+```
+
+Avoid: `ISO 4217` is the standard's name in every language, so a tag claims a language it is not in. Keep it a plain label.
+
+<!-- LookRenderer.Details: no properties -->
+
+<!-- LookRenderer.Details: no properties -->
+
+### subClassOf and Multiple Inheritance
+
+[Subclass Of](core-rdf.subClassOf) says "every instance of this class is also an
+instance of that one," so the subclass inherits the parent's
+properties. A class is a **contract**, and [Subclass Of](core-rdf.subClassOf) is a
+**list** — a class may have several parents, and an instance may be
+typed by several classes (multiple inheritance is first-class, faithful
+to RDF). Inherited properties merge openly: a subclass carries every
+property whose domain is the class, any ancestor, or [Resource](core-rdf.~Resource).
+The one thing multiple inheritance must not do is inherit two
+*different* properties that share a name but contradict each other.
+
+**Has Required Rule**
+
+| Text | Rationale |
+| --- | --- |
+| \[\[rdfs.subClassOf\]\] MAY name more than one parent; model a class that genuinely satisfies several contracts by listing all of them. Properties accumulate down every branch of the hierarchy. | A class is a contract, not a slot in a single-parent tree. Allowing several parents lets a \`Manager\` be both an \`Employee\` and a \`Stakeholder\` without duplicating either contract. |
+
+**Has Forbidden Rule**
+
+| Text | Rationale |
+| --- | --- |
+| A class MUST NOT inherit, through two or more parents, two \*distinct\* properties (different URIs) that share a local name but have incompatible \[\[rdfs.range\]\] or cardinality. Resolve the clash by renaming one property, re-scoping its \[\[rdfs.domain\]\] so it is not inherited, restructuring the hierarchy, or making the two genuinely identical. | A class is a single coherent contract. Two same-named properties with conflicting types are two contradictory obligations for one name — there is no consistent value the instance could carry, and no consumer could agree on the property's shape. The protocol reports this "diamond name-clash" as an error at validate time so it is fixed in the model, not discovered downstream. (A single property reached through several inheritance paths is fine — it is one property; so are two same-named properties whose range and cardinality already agree.) |
+
+##### Multiple Parents
+
+```yaml
+Employee:    { type: rdfs.Class }
+Stakeholder: { type: rdfs.Class }
+Manager:
+  type: rdfs.Class
+  rdfs.subClassOf: [ Employee, Stakeholder ]
+```
+
+`Manager` satisfies both contracts and inherits the properties of each. No clash, because the inherited property sets are disjoint (or identical where they overlap).
+
+<!-- LookRenderer.Details: no properties -->
+
+##### Diamond Name Clash
+
+```yaml
+# pkg A
+A: { type: rdfs.Class }
+code: { type: owl.DatatypeProperty, rdfs.domain: A, rdfs.range: xsd.string }
+# pkg B
+B: { type: rdfs.Class }
+code: { type: owl.DatatypeProperty, rdfs.domain: B, rdfs.range: xsd.integer }
+# pkg C
+C:
+  type: rdfs.Class
+  rdfs.subClassOf: [ a.A, b.B ]   # inherits a.code (string) AND b.code (integer)
+```
+
+Invalid — `C` inherits two distinct `code` properties with incompatible ranges (string vs integer). There is no single contract for `code`. Rename one, re-domain it, or restructure so `C` inherits only one `code`.
+
+<!-- LookRenderer.Details: no properties -->
+
+<!-- LookRenderer.Details: no properties -->
+
+### Enumerations vs Data Individuals
+
+Individuals fall into two groups that look identical in the graph — both
+are instances of a class — so the protocol tells them apart only by an
+**explicit marker**, never by a heuristic. A **closed set of named
+members** that is part of the model (a fixed list of categories,
+statuses, operation kinds) is an **enumeration**: mark the class with
+[One Of](core-owl.oneOf) listing exactly its individuals. A **closed set of literal
+values** allowed on one property is a property enumeration: constrain
+the property with [In](core-shacl.in) (see the shapes convention). Everything
+else — instances whose values are content that changes over time
+(records, rows, snapshots) — is **data**, not schema, and is never
+promoted. "This class happens to have some individuals" is explicitly
+NOT a marker — an unmarked class that is in fact a closed set is an
+under-specified contract: consumers see an opaque class whose members
+are invisible, and there is no way to tell one member from another.
+
+**Has Required Rule**
+
+| Text | Rationale |
+| --- | --- |
+| An individual becomes part of the schema ONLY through an explicit marker: \[\[owl.oneOf\]\] on its class (a closed set of named individuals) or \[\[sh.in\]\] on a property (a closed set of literal values). A class that merely has declared individuals MUST NOT be treated as an enumeration — its individuals are data. | Enumerable categories and content records are indistinguishable at the graph level — both are typed instances. Without an explicit marker, a tool would have to guess, and would either bake changing data into the schema or miss a genuine enumeration. The marker makes the author's intent unambiguous and stable. |
+| The members of an \[\[owl.oneOf\]\] MUST be named individuals (resolved references), not literals. Each member's local name identifies it within the enumeration. For a closed set of literal \*values\*, do not use \[\[owl.oneOf\]\] on a class — constrain a property with \[\[sh.in\]\]. | The \[\[owl.oneOf\]\] marker defines a class extensionally as exactly those individuals, so its members are resources with identity. A literal in that list is a category error (and, because an unresolved name reads as a literal, it is how a misspelled or unimported member surfaces) — reported at validate time. Literal value sets are a property-level concern, which is what \[\[sh.in\]\] expresses. |
+
+##### Closed Enumeration
+
+```yaml
+OperationCategory:
+  type: rdfs.Class
+  owl.oneOf: [ FileOperations, ShellOperations, NetworkOperations ]
+FileOperations:    { type: OperationCategory, rdfs.label: File Operations }
+ShellOperations:   { type: OperationCategory, rdfs.label: Shell Operations }
+NetworkOperations: { type: OperationCategory, rdfs.label: Network Operations }
+```
+
+`OperationCategory` is a closed enumeration of exactly three named individuals — part of the schema. Each member is a resource with its own label and URI.
+
+<!-- LookRenderer.Details: no properties -->
+
+##### Data as Enumeration
+
+```yaml
+Server:
+  type: rdfs.Class
+  owl.oneOf: [ prod-server-1, prod-server-2 ]   # WRONG: these are data
+```
+
+Avoid — servers are operational data that change over time, not a fixed part of the model. Leave `Server` unmarked and let its instances be data. Reserve [One Of](core-owl.oneOf) for genuinely fixed sets (statuses, categories, units).
+
+<!-- LookRenderer.Details: no properties -->
+
+<!-- LookRenderer.Details: no properties -->
+
+### Constraining Properties with Shapes
+
+The bare class/property graph says a property *exists* on a class; it
+does not say how many values are allowed, which literals are permitted,
+or what a string must look like. Until a shape says otherwise, a
+property is **optional and unbounded** — a list of zero or more values —
+so *single-valued* and *required* are obligations you must declare, not
+defaults you inherit. Express those obligations with scoped SHACL shapes
+([Node Shape](core-shacl.~NodeShape) / [Property Shape](core-shacl.~PropertyShape)). A [Property Shape](core-shacl.~PropertyShape) (named
+by [Path](core-shacl.path)) on a shape targeting a class ([Target Class](core-shacl.targetClass))
+refines one property: [Min Count](core-shacl.minCount) / [Max Count](core-shacl.maxCount) give cardinality
+(minCount ≥ 1 is required; maxCount = 1 is single-valued, otherwise a
+list); [In](core-shacl.in) gives a closed set of permitted literal values;
+[Pattern](core-shacl.pattern) / [Min Length](core-shacl.minLength) / [Max Length](core-shacl.maxLength) constrain strings.
+Shapes refine the contract — they do not redefine the property.
+
+**Has Recommended Rule**
+
+| Text | Rationale |
+| --- | --- |
+| To say a property is required, single-valued, drawn from a closed set of values, or pattern-constrained, declare a \[\[sh.PropertyShape\]\] on a \[\[sh.NodeShape\]\] whose \[\[sh.targetClass\]\] is the class — rather than inventing ad-hoc conventions or encoding the constraint in a comment. In particular, a relationship that is logically single (\`operator\`, \`simSpec\`, a parent reference) is a list until a \[\[sh.maxCount\]\] of 1 says otherwise. | Shapes put the constraint in the graph where it is validated and can be read by any consumer, instead of in prose a tool cannot enforce. Cardinality and value sets become first-class, checkable facts about the model. Omitting them does not fail loudly — it silently widens the contract to an optional list, which every downstream consumer then has to carry. |
+| For a property whose values are a fixed set of \*literals\* (not references), use \[\[sh.in\]\] on its \[\[sh.PropertyShape\]\]. Use \[\[owl.oneOf\]\] on a class only for a fixed set of \*individuals\*. | The two enumeration markers — \[\[sh.in\]\] and \[\[owl.oneOf\]\] — are not interchangeable: \[\[sh.in\]\] constrains a property's literal values, while \[\[owl.oneOf\]\] defines a class's individual membership. Matching the marker to what is actually closed keeps the model honest. |
+| A shape applies to instances of its \[\[sh.targetClass\]\] — and an instance of a subclass IS an instance of its parents. To constrain a property that is shared via a base or mixin class, target the class where the constraint should hold — typically the base/mixin that DECLARES the property — and it covers every subclass at once. | Targeting the declaring base keeps a shared constraint in one place (DRY) and makes it hold for every class that inherits the property, rather than repeating the same \[\[sh.PropertyShape\]\] on each subclass. |
+
+##### Shape Constraints
+
+```yaml
+WorkflowShape:
+  type: sh.NodeShape
+  sh.targetClass: Workflow
+  sh.property:
+    - { sh.path: steps, sh.minCount: 1 }                       # required, a list
+    - { sh.path: status, sh.maxCount: 1, sh.in: [ draft, active, done ] }
+    - { sh.path: slug, sh.maxCount: 1, sh.pattern: "^[a-z][a-z0-9-]*$" }
+```
+
+`steps` is required and may repeat; `status` is single-valued and limited to three literal values; `slug` is a single string matching a pattern. Each constraint refines an existing property of `Workflow`.
+
+<!-- LookRenderer.Details: no properties -->
+
+<!-- LookRenderer.Details: no properties -->
+
+### A Complete Contract — A Worked Example
+
+Attachment, cardinality, and enumeration are each easy to under-apply
+one at a time; the cost shows up together, in a model that parses and
+looks finished but is unusable. A tagged-by-type **expression AST** is
+the canonical case — it needs an abstract base, concrete subclasses, a
+closed operator enumeration, and single-valued operands all at once, and
+it is the shape anyone building a DSL or expression tree arrives at. The
+valid example below is a complete contract: every property attaches to a
+class via [Domain](core-rdf.domain); `BinaryOperator` is a closed [One Of](core-owl.oneOf)
+enumeration; and each operand is made single-valued and required with a
+[Property Shape](core-shacl.~PropertyShape). The invalid example models the same AST with
+domain/range only — and silently degrades on all three axes.
+
+**Has Recommended Rule**
+
+| Text | Rationale |
+| --- | --- |
+| Before treating an ontology as done, check each property for all three: it attaches to a class (an \[\[rdfs.domain\]\], or a \[\[sh.NodeShape\]\] \[\[sh.path\]\]); its cardinality is stated where it is single-valued or required (a \[\[sh.PropertyShape\]\] with \[\[sh.maxCount\]\] / \[\[sh.minCount\]\]); and any class or property that is a closed set is marked (\[\[owl.oneOf\]\] or \[\[sh.in\]\]). Domain and range alone are a starting point, not a finished contract. | Each omission fails silently rather than loudly: a property with no domain attaches to nothing, an unconstrained relationship becomes an optional list, and an unmarked closed class becomes an opaque type with invisible members. The graph stays valid while the contract quietly under-specifies, so the gap is only discovered far downstream. Checking all three keeps the model's intent explicit. |
+
+##### Expression AST
+
+```yaml
+# An expression AST: abstract base + concrete subclasses.
+Expression:
+  type: rdfs.Class
+  rdfs.comment: Abstract base for every expression node.
+Const:
+  type: rdfs.Class
+  rdfs.subClassOf: Expression
+BinaryOp:
+  type: rdfs.Class
+  rdfs.subClassOf: Expression
+
+# A closed set of operators — a class enumeration, not data.
+BinaryOperator:
+  type: rdfs.Class
+  owl.oneOf: [ op-add, op-subtract, op-multiply, op-divide ]
+op-add:      { type: BinaryOperator, rdfs.label: "+" }
+op-subtract: { type: BinaryOperator, rdfs.label: "-" }
+op-multiply: { type: BinaryOperator, rdfs.label: "*" }
+op-divide:   { type: BinaryOperator, rdfs.label: "/" }
+
+# Properties: each names the class it attaches to via rdfs.domain.
+literalValue:
+  type: owl.DatatypeProperty
+  rdfs.domain: Const
+  rdfs.range: xsd.decimal
+operator:
+  type: owl.ObjectProperty
+  rdfs.domain: BinaryOp
+  rdfs.range: BinaryOperator
+leftOperand:
+  type: owl.ObjectProperty
+  rdfs.domain: BinaryOp
+  rdfs.range: Expression
+rightOperand:
+  type: owl.ObjectProperty
+  rdfs.domain: BinaryOp
+  rdfs.range: Expression
+
+# Cardinality: a BinaryOp has exactly one operator and two operands.
+BinaryOpShape:
+  type: sh.NodeShape
+  sh.targetClass: BinaryOp
+  sh.property:
+    - { sh.path: operator,     sh.minCount: 1, sh.maxCount: 1 }
+    - { sh.path: leftOperand,  sh.minCount: 1, sh.maxCount: 1 }
+    - { sh.path: rightOperand, sh.minCount: 1, sh.maxCount: 1 }
+```
+
+A complete contract. `BinaryOperator` is a closed enumeration, so `op-add` and `op-multiply` are distinguishable members of the schema rather than opaque instances. `operator`, `leftOperand`, and `rightOperand` each attach to `BinaryOp` and are exactly one; `Const` carries one literal value. Every consumer — validator, renderer, a typed model — reads the same unambiguous shape. The abstract `Expression` base with concrete subclasses is how you model a **polymorphic** relationship — an operand may be any node kind. To author a *value* of this hierarchy, each embedded node names its concrete subclass with `type:` (e.g. a `BinaryOp` node under `leftOperand`), so the polymorphic slot resolves unambiguously.
+
+<!-- LookRenderer.Details: no properties -->
+
+##### Under-Specified AST
+
+```yaml
+# The same AST modeled with domain/range ONLY — looks complete, isn't.
+BinaryOperator:
+  type: rdfs.Class                      # no owl.oneOf ->
+op-add:   { type: BinaryOperator }      #   an opaque class, members invisible
+operator:
+  type: owl.ObjectProperty
+  rdfs.domain: BinaryOp
+  rdfs.range: BinaryOperator            # no shape -> an optional, unbounded list
+equation:
+  type: owl.DatatypeProperty
+  rdfs.range: xsd.string                # no rdfs.domain -> attaches to NO class
+```
+
+Avoid — this parses and looks complete, but silently under-specifies on every axis: `BinaryOperator` has no [One Of](core-owl.oneOf) so its members are not part of the schema and `op-add` cannot be told from another operator; `operator` has no shape so it is an optional list rather than exactly one; and `equation` has no [Domain](core-rdf.domain) so no class carries it. The graph is valid yet the contract is unusable. Add the marker in each case, as in the valid example above.
+
+<!-- LookRenderer.Details: no properties -->
+
+<!-- LookRenderer.Details: no properties -->
+
+---
+
+*Generated from kanonak.org/ontology-conventions@1.4.0/ontology-conventions-spec. Edit the package, not this page.*

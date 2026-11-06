@@ -1,0 +1,79 @@
+# Core SHACL
+
+A scoped Shapes Constraint Language vocabulary. It carries exactly the constraints a code generator, schema-aware tools, and a conformance evaluator consume — cardinality, closed value sets, string/number facets, node kinds, and closed-world property sets — over a path that is a single predicate, the inverse of a path, or a choice of paths, plus structural targeting (targetSubjectsOf, targetObjectsOf, targetNode) and the validation-report vocabulary (ValidationReport, ValidationResult) that lets a conformance verdict be authored, hashed, and signed as graph data. One form of shape composition is admitted: a qualified value shape, which counts the values of a property that conform to a nested shape (at most one offer per region), selected with hasValue. Logical combinators, other shape composition, SPARQL constraints, and sequence and repetition paths remain intentionally out of scope. Shapes are read by buildOntologyModel to enrich the resolved type-model, validated by the ShaclShape rule, and evaluated against instance data over an explicit data scope — closed means closed over the supplied scope, never the ambient open world. A class's key (owl.hasKey) is evaluated over the same scope: two distinct named instances that share a value for every key property are a violation.
+
+- [Alternative Path](core-shacl.alternativePath) — A path expression whose values are the union of the values of each path it lists, a property or another path expression, in any order. With inversePath it lets…
+- [Blank Node](core-shacl.~BlankNode) — The value must be an embedded (anonymous) resource — a node with no canonical URI of its own. Mirrors sh:BlankNode.
+- [Class](core-shacl.class) — The class that each value of the property must be an instance of.
+- [Class Constraint Component](core-shacl.~ClassConstraintComponent) — A class violation. Mirrors sh:ClassConstraintComponent.
+- [Closed](core-shacl.closed) — When true, nodes in the focus set may carry ONLY the properties named by this shape's PropertyShape paths (plus any in ignoredProperties) — an undeclared…
+- [Closed Constraint Component](core-shacl.~ClosedConstraintComponent) — A closed-shape violation - the focus node carries a property the shape does not declare. Mirrors sh:ClosedConstraintComponent.
+- [Conforms](core-shacl.conforms) — True when the evaluated data scope satisfies every shape — equivalently, when the report carries no results at Violation severity. Mirrors sh:conforms.
+- [Constraint Component](core-shacl.~ConstraintComponent) — The closed set of constraint kinds this scoped vocabulary evaluates. One member per constraint parameter, named after its W3C counterpart (a SHACL constraint…
+- [Datatype](core-shacl.datatype) — The datatype that each value of the property must carry (e.g. xsd:string).
+- [Datatype Constraint Component](core-shacl.~DatatypeConstraintComponent) — A datatype violation. Mirrors sh:DatatypeConstraintComponent.
+- [Flags](core-shacl.flags) — Optional regular-expression flags applied to pattern (e.g. "i").
+- [Focus Node](core-shacl.focusNode) — The node that failed the constraint. Mirrors sh:focusNode.
+- [Has Key Constraint Component](core-shacl.~HasKeyConstraintComponent) — A key violation - two distinct named instances of a class, or of its subclasses, share a value for every property in the class's owl.hasKey, within the…
+- [Has Value](core-shacl.hasValue) — A value the property must have: at least one of its values equals this one. Here the value is a named individual (an enumeration member, a registered entry),…
+- [Has Value Constraint Component](core-shacl.~HasValueConstraintComponent) — A hasValue violation - no value of the property equals the required value. Mirrors sh:HasValueConstraintComponent.
+- [Ignored Properties](core-shacl.ignoredProperties) — Properties exempt from a closed shape, as an rdf:List — most commonly rdfs.type, which every typed node carries. Only meaningful alongside closed: true.…
+- [In](core-shacl.in) — The closed set of permitted values for the property, as an rdf:List. Generated as a literal union type.
+- [In Constraint Component](core-shacl.~InConstraintComponent) — An in (closed value set) violation. Mirrors sh:InConstraintComponent.
+- [Info](core-shacl.~Info) — An informational finding. Mirrors sh:Info.
+- [Inverse Path](core-shacl.inversePath) — A path expression that follows its path from object to subject: the values of { inversePath: hasChild } on a node are the nodes whose hasChild names it. Its…
+- [IRI](core-shacl.~IRI) — The value must be a reference to a named resource (in Kanonak terms, a reference resolving to a canonical URI). Mirrors sh:IRI.
+- [Literal](core-shacl.~Literal) — The value must be a datatype value (string, number, boolean, date, ...). Mirrors sh:Literal.
+- [Max Count](core-shacl.maxCount) — Maximum number of values for the property. maxCount = 1 makes the property single-valued; greater than 1 or unspecified means a list.
+- [Max Count Constraint Component](core-shacl.~MaxCountConstraintComponent) — A maxCount violation. Mirrors sh:MaxCountConstraintComponent.
+- [Max Exclusive](core-shacl.maxExclusive) — Exclusive upper bound for numeric values. A value equal to it is a violation.
+- [Max Exclusive Constraint Component](core-shacl.~MaxExclusiveConstraintComponent) — A maxExclusive violation. Mirrors sh:MaxExclusiveConstraintComponent.
+- [Max Inclusive](core-shacl.maxInclusive) — Inclusive upper bound for numeric values.
+- [Max Inclusive Constraint Component](core-shacl.~MaxInclusiveConstraintComponent) — A maxInclusive violation. Mirrors sh:MaxInclusiveConstraintComponent.
+- [Max Length](core-shacl.maxLength) — Maximum string length of each value.
+- [Max Length Constraint Component](core-shacl.~MaxLengthConstraintComponent) — A maxLength violation. Mirrors sh:MaxLengthConstraintComponent.
+- [Message](core-shacl.message) — Human-readable text used as the validation error when a constraint on this shape is violated. Emitted into generated validators.
+- [Min Count](core-shacl.minCount) — Minimum number of values for the property. minCount \>= 1 makes the property required (generated as non-optional); 0 or unspecified means optional.
+- [Min Count Constraint Component](core-shacl.~MinCountConstraintComponent) — A minCount violation. Mirrors sh:MinCountConstraintComponent.
+- [Min Exclusive](core-shacl.minExclusive) — Exclusive lower bound for numeric values. A value equal to it is a violation.
+- [Min Exclusive Constraint Component](core-shacl.~MinExclusiveConstraintComponent) — A minExclusive violation. Mirrors sh:MinExclusiveConstraintComponent.
+- [Min Inclusive](core-shacl.minInclusive) — Inclusive lower bound for numeric values.
+- [Min Inclusive Constraint Component](core-shacl.~MinInclusiveConstraintComponent) — A minInclusive violation. Mirrors sh:MinInclusiveConstraintComponent.
+- [Min Length](core-shacl.minLength) — Minimum string length of each value.
+- [Min Length Constraint Component](core-shacl.~MinLengthConstraintComponent) — A minLength violation. Mirrors sh:MinLengthConstraintComponent.
+- [Node Kind](core-shacl.~NodeKind) — The closed set of node kinds a nodeKind constraint can require. The three members mirror the W3C kinds and map onto the Kanonak value trichotomy: IRI is a…
+- [Node Kind](core-shacl.nodeKind) — The kind of node every value of the property must be — a reference, an embedded resource, or a literal. Coarser than datatype/class and orthogonal to both:…
+- [Node Kind Constraint Component](core-shacl.~NodeKindConstraintComponent) — A nodeKind violation. Mirrors sh:NodeKindConstraintComponent.
+- [Node Shape](core-shacl.~NodeShape) — A shape that targets a class (via targetClass) and groups the PropertyShapes that constrain that class's properties.
+- [Path](core-shacl.path) — The path whose values this PropertyShape constrains: a property, for the values of that predicate on the focus node, or a path expression written inline, an…
+- [Pattern](core-shacl.pattern) — A regular expression every value of the property must match.
+- [Pattern Constraint Component](core-shacl.~PatternConstraintComponent) — A pattern violation. Mirrors sh:PatternConstraintComponent.
+- [Property](core-shacl.property) — A PropertyShape that constrains one of the target class's properties.
+- [Property Shape](core-shacl.~PropertyShape) — A shape that constrains the values of a single property (named by path) on the nodes its enclosing NodeShape targets.
+- [Qualified Max Count](core-shacl.qualifiedMaxCount) — The most values of the property that may conform to the qualified value shape: qualifiedMaxCount 1 with a shape selecting on a region says at most one value…
+- [Qualified Max Count Constraint Component](core-shacl.~QualifiedMaxCountConstraintComponent) — Too many values of the property conform to the qualified value shape, or a value's conformance could not be decided in the scope. Mirrors…
+- [Qualified Min Count](core-shacl.qualifiedMinCount) — The fewest values of the property that must conform to the qualified value shape. Requires qualifiedValueShape. Mirrors sh:qualifiedMinCount.
+- [Qualified Min Count Constraint Component](core-shacl.~QualifiedMinCountConstraintComponent) — Too few values of the property conform to the qualified value shape, or a value's conformance could not be decided in the scope. Mirrors…
+- [Qualified Value Shape](core-shacl.qualifiedValueShape) — A shape that each value of the property is checked against, so that qualifiedMinCount and qualifiedMaxCount can bound how many of the values conform to it.…
+- [Result](core-shacl.result) — A ValidationResult carried by this report. One result per violated constraint per focus node. Mirrors sh:result.
+- [Result Message](core-shacl.resultMessage) — Human-readable description of the finding — the PropertyShape's message when it declares one, else evaluator-generated text. Mirrors sh:resultMessage.
+- [Result Path](core-shacl.resultPath) — The path whose values violated the constraint: the shape's sh:path, a property or a path expression written inline. Absent for node-level findings (e.g. a…
+- [Result Severity](core-shacl.resultSeverity) — The severity of this finding — the source shape's declared severity, or Violation by default. Mirrors sh:resultSeverity.
+- [Severity](core-shacl.severity) — The severity a violation of this shape carries in a validation report. Defaults to Violation when absent. Mirrors sh:severity.
+- [Severity](core-shacl.~Severity) — The closed set of result severities. Mirrors sh:Severity.
+- [Shape](core-shacl.~Shape) — The base class of shapes. A shape carries constraints; concrete shapes are either a NodeShape (constraining a node/class) or a PropertyShape (constraining the…
+- [Source Constraint Component](core-shacl.sourceConstraintComponent) — WHICH kind of constraint failed, as a reference to a ConstraintComponent member — the discriminant that makes a report operable without parsing messages.…
+- [Source Shape](core-shacl.sourceShape) — The shape whose constraint produced this finding. Absent when no shape did: a key violation comes from a class's owl.hasKey. Mirrors sh:sourceShape.
+- [Target Class](core-shacl.targetClass) — The class that a NodeShape applies to.
+- [Target Node](core-shacl.targetNode) — A specific node this shape applies to, named directly. The most precise target: the focus set is exactly the listed nodes, independent of their types. Mirrors…
+- [Target Objects Of](core-shacl.targetObjectsOf) — The shape applies to every node that is the OBJECT of a statement whose predicate is the given property. The object-position counterpart of targetSubjectsOf.…
+- [Target Subjects Of](core-shacl.targetSubjectsOf) — The shape applies to every node that is the SUBJECT of a statement whose predicate is the given property. Structural targeting: the focus set is gathered from…
+- [Validation Report](core-shacl.~ValidationReport) — The outcome of evaluating a shapes graph against a data scope, as graph data: a conforms verdict plus one ValidationResult per finding. Because a report is an…
+- [Validation Result](core-shacl.~ValidationResult) — One finding: which focus node, which property path, which constraint component, at what severity, with what offending value and message. The structured,…
+- [Value](core-shacl.value) — The offending value — the specific value that violated the constraint, when one exists (a minCount violation has none). For a key violation, the other instance…
+- [Violation](core-shacl.~Violation) — The default severity — the constraint is broken. Mirrors sh:Violation.
+- [Warning](core-shacl.~Warning) — A non-fatal finding. Mirrors sh:Warning.
+
+---
+
+*Generated from kanonak.org/core-shacl@1.8.0. Edit the package, not this page.*

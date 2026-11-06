@@ -1,0 +1,14 @@
+*Object Property*
+
+# Arith Left
+
+Left operand expression. Must yield a number at runtime.
+
+[Object Property](core-owl.~ObjectProperty)
+
+- **Domain:** [Binary Arithmetic](transformations.~BinaryArithmetic)
+- **Range:** [Expression](transformations.~Expression)
+
+---
+
+*Generated from kanonak.org/transformations@3.20.0/arithLeft. Edit the package, not this page.*

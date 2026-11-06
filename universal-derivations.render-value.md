@@ -1,0 +1,243 @@
+*Expression Fragment*
+
+# render-value
+
+[Expression Fragment](transformations.~ExpressionFragment)
+
+- **Body:**
+  - **Condition:**
+    - **Kind Check:**
+      - **Var Name:** currentValue
+  - **Then Build:**
+    - **AST Class:** [Resource Link](document-ast.~ResourceLink)
+    - **Set:**
+      - **Field:** [Target](document-ast.target)
+      - **Bind Value:**
+        - **Var Name:** currentValue
+      - **Field:** [Link Label](document-ast.linkLabel)
+      - **Bind Value:**
+        - **Read Source:**
+          - **Resolve Source:**
+            - **Var Name:** currentValue
+        - **Read Property:** [Label](core-rdf.label)
+      - **Field:** [Link Tooltip](document-ast.linkTooltip)
+      - **Bind Value:**
+        - **Read Source:**
+          - **Resolve Source:**
+            - **Var Name:** currentValue
+        - **Read Property:** [Comment](core-rdf.comment)
+  - **Else Build:**
+    - **Condition:**
+      - **Kind Check:**
+        - **Var Name:** currentValue
+    - **Then Build:**
+      - **Condition:**
+        - **Check Expr:**
+          - **URI Name Of:**
+            - **Var Name:** currentValue
+      - **Then Build:**
+        - **AST Class:** [Property List](document-ast.~PropertyList)
+        - **Set:**
+          - **Field:** [Property Entries](document-ast.propertyEntries)
+          - **Bind Value:**
+            - **Parts:**
+              - **AST Class:** [Property Entry](document-ast.~PropertyEntry)
+              - **Set:**
+                - **Field:** [Property Key](document-ast.propertyKey)
+                - **Bind Value:**
+                  - **URI Name Of:**
+                    - **Var Name:** currentValue
+                - **Field:** [Property Value](document-ast.propertyValue)
+                - **Bind Value:**
+                  - **Parts:**
+                    - **AST Class:** [Property List](document-ast.~PropertyList)
+                    - **Set:**
+                      - **Field:** [Property Entries](document-ast.propertyEntries)
+                      - **Bind Value:**
+                        - **Source:**
+                          - **Statements Of:**
+                            - **Var Name:** currentValue
+                        - **Loop Var:** subStmt
+                        - **Emit:**
+                          - **AST Class:** [Property Entry](document-ast.~PropertyEntry)
+                          - **Set:**
+                            - **Field:** [Property Key](document-ast.propertyKey)
+                            - **Bind Value:**
+                              - **Primary:**
+                                - **Read Source:**
+                                  - **Resolve Source:**
+                                    - **Predicate Of:**
+                                      - **Var Name:** subStmt
+                                - **Read Property:** [Label](core-rdf.label)
+                              - **Alternate:**
+                                - **URI Name Of:**
+                                  - **Predicate Of:**
+                                    - **Var Name:** subStmt
+                            - **Field:** [Property Tooltip](document-ast.propertyTooltip)
+                            - **Bind Value:**
+                              - **Read Source:**
+                                - **Resolve Source:**
+                                  - **Predicate Of:**
+                                    - **Var Name:** subStmt
+                              - **Read Property:** [Comment](core-rdf.comment)
+                            - **Field:** [Property Value](document-ast.propertyValue)
+                            - **Bind Value:**
+                              - **Parts:**
+                                - **Let Name:** currentValue
+                                - **Let Value:**
+                                  - **Statement Source:**
+                                    - **Var Name:** subStmt
+                                - **Let Body:**
+                                  - **Fragment Ref:** [render-value](universal-derivations.render-value)
+      - **Else Build:**
+        - **AST Class:** [Property List](document-ast.~PropertyList)
+        - **Set:**
+          - **Field:** [Property Entries](document-ast.propertyEntries)
+          - **Bind Value:**
+            - **Source:**
+              - **Statements Of:**
+                - **Var Name:** currentValue
+            - **Loop Var:** subStmt
+            - **Emit:**
+              - **AST Class:** [Property Entry](document-ast.~PropertyEntry)
+              - **Set:**
+                - **Field:** [Property Key](document-ast.propertyKey)
+                - **Bind Value:**
+                  - **Primary:**
+                    - **Read Source:**
+                      - **Resolve Source:**
+                        - **Predicate Of:**
+                          - **Var Name:** subStmt
+                    - **Read Property:** [Label](core-rdf.label)
+                  - **Alternate:**
+                    - **URI Name Of:**
+                      - **Predicate Of:**
+                        - **Var Name:** subStmt
+                - **Field:** [Property Tooltip](document-ast.propertyTooltip)
+                - **Bind Value:**
+                  - **Read Source:**
+                    - **Resolve Source:**
+                      - **Predicate Of:**
+                        - **Var Name:** subStmt
+                  - **Read Property:** [Comment](core-rdf.comment)
+                - **Field:** [Property Value](document-ast.propertyValue)
+                - **Bind Value:**
+                  - **Parts:**
+                    - **Let Name:** currentValue
+                    - **Let Value:**
+                      - **Statement Source:**
+                        - **Var Name:** subStmt
+                    - **Let Body:**
+                      - **Fragment Ref:** [render-value](universal-derivations.render-value)
+    - **Else Build:**
+      - **Condition:**
+        - **Kind Check:**
+          - **Var Name:** currentValue
+      - **Then Build:**
+        - **Condition:**
+          - **Kind Check:**
+            - **Source:**
+              - **Var Name:** currentValue
+            - **Item Index:**
+              - **Integer Literal Value:** 0
+        - **Then Build:**
+          - **Let Name:** columnStmts
+          - **Let Value:**
+            - **Source:**
+              - **Source:**
+                - **Var Name:** currentValue
+              - **Loop Var:** item
+              - **Emit:**
+                - **Statements Of:**
+                  - **Var Name:** item
+            - **Loop Var:** stmt
+            - **Distinct Key:**
+              - **URI Name Of:**
+                - **Predicate Of:**
+                  - **Var Name:** stmt
+          - **Let Body:**
+            - **AST Class:** [Table](document-ast.~Table)
+            - **Set:**
+              - **Field:** [Table Column Labels](document-ast.tableColumnLabels)
+              - **Bind Value:**
+                - **Parts:**
+                  - **Source:**
+                    - **Var Name:** columnStmts
+                  - **Loop Var:** colStmt
+                  - **Emit:**
+                    - **Primary:**
+                      - **Read Source:**
+                        - **Resolve Source:**
+                          - **Predicate Of:**
+                            - **Var Name:** colStmt
+                      - **Read Property:** [Label](core-rdf.label)
+                    - **Alternate:**
+                      - **URI Name Of:**
+                        - **Predicate Of:**
+                          - **Var Name:** colStmt
+              - **Field:** [Table Rows](document-ast.tableRows)
+              - **Bind Value:**
+                - **Source:**
+                  - **Var Name:** currentValue
+                - **Loop Var:** item
+                - **Emit:**
+                  - **AST Class:** [Table Row](document-ast.~TableRow)
+                  - **Set:**
+                    - **Field:** [Table Cells](document-ast.tableCells)
+                    - **Bind Value:**
+                      - **Parts:**
+                        - **AST Class:** [Text](document-ast.~Text)
+                        - **Set:**
+                          - **Field:** [Text](document-ast.text)
+                          - **Bind Value:**
+                            - **URI Name Of:**
+                              - **Var Name:** item
+                        - **Source:**
+                          - **Var Name:** columnStmts
+                        - **Loop Var:** colStmt
+                        - **Emit:**
+                          - **Let Name:** cellStmt
+                          - **Let Value:**
+                            - **In Subject:**
+                              - **Var Name:** item
+                            - **By Name:**
+                              - **URI Name Of:**
+                                - **Predicate Of:**
+                                  - **Var Name:** colStmt
+                          - **Let Body:**
+                            - **Condition:**
+                              - **Check Expr:**
+                                - **Var Name:** cellStmt
+                            - **Then Build:**
+                              - **Let Name:** currentValue
+                              - **Let Value:**
+                                - **Statement Source:**
+                                  - **Var Name:** cellStmt
+                              - **Let Body:**
+                                - **Fragment Ref:** [render-value](universal-derivations.render-value)
+                            - **Else Build:**
+                              - **AST Class:** [Text](document-ast.~Text)
+                              - **Set:**
+                                - **Field:** [Text](document-ast.text)
+                                - **Bind Value:**
+        - **Else Build:**
+          - **Source:**
+            - **Var Name:** currentValue
+          - **Loop Var:** item
+          - **Emit:**
+            - **Let Name:** currentValue
+            - **Let Value:**
+              - **Var Name:** item
+            - **Let Body:**
+              - **Fragment Ref:** [render-value](universal-derivations.render-value)
+      - **Else Build:**
+        - **AST Class:** [Text](document-ast.~Text)
+        - **Set:**
+          - **Field:** [Text](document-ast.text)
+          - **Bind Value:**
+            - **Parts:**
+              - **Var Name:** currentValue
+
+---
+
+*Generated from kanonak.org/universal-derivations@1.11.0/render-value. Edit the package, not this page.*

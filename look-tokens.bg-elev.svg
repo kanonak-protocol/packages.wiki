@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" style="--kan-bg: #0f0f11; --kan-bg-card: #18181b; --kan-bg-elev: #1f2128; --kan-text: #e4e4e7; --kan-text-dim: #a1a1aa; --kan-text-faint: #71717a; --kan-border: #27272a; --kan-border-soft: #1c1c1f; --kan-accent: hsl(210, 90%, 55%); --kan-accent-hover: hsl(210, 90%, 65%); --kan-badge-bg: rgba(96, 165, 250, 0.12); --kan-badge-fg: hsl(210, 90%, 70%); --kan-font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; --kan-font-display: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; --kan-font-mono: ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, Menlo, monospace; --kan-radius: 6px; --kan-radius-sm: 3px; --kan-spacing-unit: 16px; --kan-line-height-body: 1.65; --kan-line-height-heading: 1.2;">
+<style>
+.tier-chip,.tier-icon,.tier-card{display:none}
+.tier-full{display:block}
+@media (max-width:400px){.tier-full{display:none}.tier-card{display:block}}
+@media (max-width:160px){.tier-card{display:none}.tier-icon{display:block}}
+@media (max-width:60px){.tier-icon{display:none}.tier-chip{display:block}}
+</style>
+<g class="tier-chip"><rect x="28" y="28" width="344" height="344" rx="76" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="8"/>
+<circle cx="92" cy="200" r="38" fill="var(--kan-accent)"/>
+<line x1="136" y1="200" x2="224" y2="200" stroke="var(--kan-accent)" stroke-width="18" stroke-linecap="round"/>
+<path d="M218 168 L268 200 L218 232 Z" fill="var(--kan-accent)"/>
+<rect x="280" y="158" width="92" height="84" rx="14" fill="none" stroke="var(--kan-accent)" stroke-width="14"/>
+<line x1="300" y1="190" x2="352" y2="190" stroke="var(--kan-accent)" stroke-width="9"/>
+<line x1="300" y1="212" x2="338" y2="212" stroke="var(--kan-accent)" stroke-width="9"/></g>
+<g class="tier-icon"><g transform="translate(100,4) scale(0.5)">
+  <rect x="28" y="28" width="344" height="344" rx="76" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="8"/>
+  <circle cx="92" cy="200" r="38" fill="var(--kan-accent)"/>
+  <line x1="136" y1="200" x2="224" y2="200" stroke="var(--kan-accent)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M218 168 L268 200 L218 232 Z" fill="var(--kan-accent)"/>
+  <rect x="280" y="158" width="92" height="84" rx="14" fill="none" stroke="var(--kan-accent)" stroke-width="14"/>
+  <line x1="300" y1="190" x2="352" y2="190" stroke="var(--kan-accent)" stroke-width="9"/>
+  <line x1="300" y1="212" x2="338" y2="212" stroke="var(--kan-accent)" stroke-width="9"/>
+</g>
+<text x="200" y="296" text-anchor="middle" font-size="38" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-display)">Elevated Background</text></g>
+<g class="tier-card"><rect x="0" y="0" width="400" height="400" rx="20" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="2"/>
+<g transform="translate(120,24) scale(0.4)">
+  <rect x="28" y="28" width="344" height="344" rx="76" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="8"/>
+  <circle cx="92" cy="200" r="38" fill="var(--kan-accent)"/>
+  <line x1="136" y1="200" x2="224" y2="200" stroke="var(--kan-accent)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M218 168 L268 200 L218 232 Z" fill="var(--kan-accent)"/>
+  <rect x="280" y="158" width="92" height="84" rx="14" fill="none" stroke="var(--kan-accent)" stroke-width="14"/>
+  <line x1="300" y1="190" x2="352" y2="190" stroke="var(--kan-accent)" stroke-width="9"/>
+  <line x1="300" y1="212" x2="338" y2="212" stroke="var(--kan-accent)" stroke-width="9"/>
+</g>
+<text x="200" y="250" text-anchor="middle" font-size="30" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-display)">Elevated Background</text></g>
+<g class="tier-full"><rect x="0" y="0" width="400" height="400" rx="20" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="2"/>
+<g transform="translate(120,18) scale(0.4)">
+  <rect x="28" y="28" width="344" height="344" rx="76" fill="var(--kan-bg-card)" stroke="var(--kan-border)" stroke-width="8"/>
+  <circle cx="92" cy="200" r="38" fill="var(--kan-accent)"/>
+  <line x1="136" y1="200" x2="224" y2="200" stroke="var(--kan-accent)" stroke-width="18" stroke-linecap="round"/>
+  <path d="M218 168 L268 200 L218 232 Z" fill="var(--kan-accent)"/>
+  <rect x="280" y="158" width="92" height="84" rx="14" fill="none" stroke="var(--kan-accent)" stroke-width="14"/>
+  <line x1="300" y1="190" x2="352" y2="190" stroke="var(--kan-accent)" stroke-width="9"/>
+  <line x1="300" y1="212" x2="338" y2="212" stroke="var(--kan-accent)" stroke-width="9"/>
+</g>
+<text x="200" y="236" text-anchor="middle" font-size="30" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-display)">Elevated Background</text>
+<text x="200" y="374" text-anchor="middle" font-size="13" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">kanonak.org/look-tokens@1.2.0/bg-elev</text></g>
+</svg>

@@ -1,0 +1,78 @@
+# core-owl
+
+- [All Different](core-owl.~AllDifferent) — The class of axioms asserting that every member of a list of individuals is pairwise different from every other member. More compact than enumerating O(n^2)…
+- [All Disjoint Classes](core-owl.~AllDisjointClasses) — The class of axioms asserting pairwise disjointness over a list of classes. The n-ary counterpart of \`disjointWith\`. Mirrors \`owl:AllDisjointClasses\`.
+- [All Disjoint Properties](core-owl.~AllDisjointProperties) — The class of axioms asserting pairwise property-disjointness over a list of properties. The n-ary counterpart of \`propertyDisjointWith\`. Mirrors…
+- [All Values From](core-owl.allValuesFrom) — The property that determines the class that all values of a property must belong to
+- [Annotated Property](core-owl.annotatedProperty) — The predicate of the axiom being annotated. Mirrors \`owl:annotatedProperty\`.
+- [Annotated Source](core-owl.annotatedSource) — The subject of the axiom being annotated. Mirrors \`owl:annotatedSource\`.
+- [Annotated Target](core-owl.annotatedTarget) — The object of the axiom being annotated. May be either a Resource or a Literal — \`Resource\` is the upper bound covering both. Mirrors \`owl:annotatedTarget\`.
+- [Annotation](core-owl.~Annotation) — The class of annotation reifications — used when an annotation itself needs to be annotated (e.g. recording the source of an rdfs:label). Mirrors…
+- [Annotation Property](core-owl.~AnnotationProperty) — The class of annotation properties
+- [Assertion Property](core-owl.assertionProperty) — The property whose assertion is being negated. Mirrors \`owl:assertionProperty\`.
+- [Asymmetric Property](core-owl.~AsymmetricProperty) — The class of asymmetric properties
+- [Axiom](core-owl.~Axiom) — The class of reified axioms. Used to attach annotations (provenance, deprecation, etc.) to a specific axiom rather than to one of its entities. Mirrors…
+- [Backward Compatible With](core-owl.backwardCompatibleWith) — References an ontology that this version is backward compatible with
+- [Bottom Data Property](core-owl.bottomDataProperty) — The empty DatatypeProperty — relates no individuals to any literal. Every DatatypeProperty has this as a sub-property. Mirrors \`owl:bottomDataProperty\`.
+- [Bottom Object Property](core-owl.bottomObjectProperty) — The empty ObjectProperty — relates no individuals. Every ObjectProperty has this as a sub-property. Mirrors \`owl:bottomObjectProperty\`.
+- [Cardinality](core-owl.cardinality) — The property that determines the exact cardinality of a restriction
+- [Class](core-owl.~Class) — The class of all OWL classes
+- [Complement Of](core-owl.complementOf) — The property for specifying class complements
+- [Data Range](core-owl.~DataRange) — The class of OWL data ranges
+- [Datatype Property](core-owl.~DatatypeProperty) — The class of datatype properties that relate individuals to data values
+- [Deprecated](core-owl.deprecated) — Indicates that a resource is deprecated
+- [Deprecated Class](core-owl.~DeprecatedClass) — The class of deprecated classes
+- [Deprecated Property](core-owl.~DeprecatedProperty) — The class of deprecated properties
+- [Different From](core-owl.differentFrom) — The property for declaring two individuals as distinct
+- [Disjoint Union Of](core-owl.disjointUnionOf) — Declares the subject class as the disjoint union of the listed classes — i.e. equivalent to their \`unionOf\` AND every pair of listed classes is \`disjointWith\`.…
+- [Disjoint With](core-owl.disjointWith) — The property for declaring two classes as disjoint
+- [Distinct Members](core-owl.distinctMembers) — The property for declaring a list of pairwise different individuals
+- [Equivalent Class](core-owl.equivalentClass) — The property for declaring two classes as equivalent
+- [Equivalent Property](core-owl.equivalentProperty) — The property for declaring two properties as equivalent
+- [Functional Property](core-owl.~FunctionalProperty) — The class of properties that can have at most one value for each individual
+- [Has Key](core-owl.hasKey) — Declares that the listed properties (an \`rdf:List\` of ObjectProperty / DatatypeProperty values) jointly identify individuals of the subject class — i.e. two…
+- [Has Self](core-owl.hasSelf) — Used inside an \`owl:Restriction\` whose \`onProperty\` value is an \`ObjectProperty\`. The boolean literal asserts the restriction matches individuals related to…
+- [Has Value](core-owl.hasValue) — The property that determines the individual value that a restriction refers to
+- [Imports](core-owl.owlImports) — References an ontology to be imported
+- [Incompatible With](core-owl.incompatibleWith) — References an ontology that this version is incompatible with
+- [Intersection Of](core-owl.intersectionOf) — The property for defining a class as an intersection of other classes
+- [Inverse Functional Property](core-owl.~InverseFunctionalProperty) — The class of properties that are inverse functional
+- [Inverse Of](core-owl.inverseOf) — The property for specifying inverse properties
+- [Irreflexive Property](core-owl.~IrreflexiveProperty) — The class of irreflexive properties
+- [Max Cardinality](core-owl.maxCardinality) — The property that determines the maximum cardinality of a restriction
+- [Max Qualified Cardinality](core-owl.maxQualifiedCardinality) — The property that determines the maximum qualified cardinality of a restriction
+- [Members](core-owl.members) — Carries the list of participants for an n-ary axiom — a \`distinctMembers\`/\`AllDifferent\`, \`AllDisjointClasses\`, or \`AllDisjointProperties\` instance. The value…
+- [Min Cardinality](core-owl.minCardinality) — The property that determines the minimum cardinality of a restriction
+- [Min Qualified Cardinality](core-owl.minQualifiedCardinality) — The property that determines the minimum qualified cardinality of a restriction
+- [Named Individual](core-owl.~NamedIndividual) — The class of named individuals
+- [Negative Property Assertion](core-owl.~NegativePropertyAssertion) — The class of negative property assertions. A reification node declaring that \`(sourceIndividual, assertionProperty, targetIndividual\|targetValue)\` does NOT…
+- [Nothing](core-owl.~Nothing) — The empty class
+- [Object Property](core-owl.~ObjectProperty) — The class of object properties that relate individuals to individuals
+- [On Class](core-owl.onClass) — The property that determines the class that a qualified restriction refers to
+- [On Data Range](core-owl.onDataRange) — The property that determines the data range that a qualified restriction refers to
+- [On Property](core-owl.onProperty) — The property that determines the property that a restriction refers to
+- [One Of](core-owl.oneOf) — The property for defining a class by enumeration of its individuals
+- [Ontology](core-owl.~Ontology) — The class of ontologies
+- [Prior Version](core-owl.priorVersion) — References a prior version of an ontology
+- [Property Chain Axiom](core-owl.propertyChainAxiom) — Declares that an ObjectProperty is the composition of a chain of other ObjectProperties — e.g. \`hasParent o hasParent ⊑ hasGrandparent\`. The value is an…
+- [Property Disjoint With](core-owl.propertyDisjointWith) — The property for declaring two properties as disjoint
+- [Qualified Cardinality](core-owl.qualifiedCardinality) — The property that determines the exact qualified cardinality of a restriction
+- [Reflexive Property](core-owl.~ReflexiveProperty) — The class of reflexive properties
+- [Restriction](core-owl.~Restriction) — The class of property restrictions
+- [Same As](core-owl.sameAs) — The property for declaring two individuals as identical
+- [Some Values From](core-owl.someValuesFrom) — The property that determines the class that at least one value of a property must belong to
+- [Source Individual](core-owl.sourceIndividual) — The subject of a negative property assertion. Mirrors \`owl:sourceIndividual\`.
+- [Symmetric Property](core-owl.~SymmetricProperty) — The class of symmetric properties
+- [Target Individual](core-owl.targetIndividual) — The object of a negative ObjectProperty assertion. Use with ObjectProperty \`assertionProperty\` values; for DatatypeProperty assertions use \`targetValue\`…
+- [Target Value](core-owl.targetValue) — The literal value of a negative DatatypeProperty assertion. Mirrors \`owl:targetValue\`.
+- [Thing](core-owl.~Thing) — The class of all individuals
+- [Top Data Property](core-owl.topDataProperty) — The universal DatatypeProperty — relates every individual to every literal. Every DatatypeProperty is a sub-property of this. Mirrors \`owl:topDataProperty\`.
+- [Top Object Property](core-owl.topObjectProperty) — The universal ObjectProperty — relates every pair of individuals. Every ObjectProperty is a sub-property of this. Mirrors \`owl:topObjectProperty\`.
+- [Transitive Property](core-owl.~TransitiveProperty) — The class of transitive properties
+- [Union Of](core-owl.unionOf) — The property for defining a class as a union of other classes
+- [Version Info](core-owl.versionInfo) — Provides version information for an ontology or resource
+- [Version IRI](core-owl.versionIRI) — The version-specific IRI of an ontology. Companion to the ontology IRI: the ontology IRI is stable across versions, the versionIRI identifies the specific…
+
+---
+
+*Generated from kanonak.org/core-owl@2.4.0. Edit the package, not this page.*

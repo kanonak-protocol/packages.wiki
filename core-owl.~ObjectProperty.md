@@ -1,0 +1,300 @@
+*Class*
+
+# Object Property
+
+The class of object properties that relate individuals to individuals
+
+[Class](core-owl.~Class)
+
+- **Subclass Of:** [Property](core-rdf.~Property)
+
+## Instances (260)
+
+- [Accumulate](transformations.accumulate) — Expression evaluated once per source element with \`stateVar\` and \`elementVar\` in scope. Its result is BOTH the value emitted at this position AND the next…
+- [All Values From](core-owl.allValuesFrom) — The property that determines the class that all values of a property must belong to
+- [Alpha Path](look.alphaPath) — \`tx.Expression\` (same shape as metricPath) resolving to the Beta distribution's alpha (α) shape parameter, e.g. the confidence estimate's betaAlpha field.
+- [Alternate](transformations.alternate)
+- [Annotated Property](core-owl.annotatedProperty) — The predicate of the axiom being annotated. Mirrors \`owl:annotatedProperty\`.
+- [Annotated Source](core-owl.annotatedSource) — The subject of the axiom being annotated. Mirrors \`owl:annotatedSource\`.
+- [Annotated Target](core-owl.annotatedTarget) — The object of the axiom being annotated. May be either a Resource or a Literal — \`Resource\` is the upper bound covering both. Mirrors \`owl:annotatedTarget\`.
+- [Arith Left](transformations.arithLeft) — Left operand expression. Must yield a number at runtime.
+- [Arith Right](transformations.arithRight) — Right operand expression. Must yield a number at runtime.
+- [Artifact Name](transformations.artifactName) — Expression that yields the Artifact's filename stem (no directory, no extension). Evaluated in the same environment as \`rule\` — \`input\` for…
+- [As](view.as) — The output property this Projection's \`value\` is stored under on the View's \`produces\` instance — a real property reference, not a free-text column name, so…
+- [Assertion Property](core-owl.assertionProperty) — The property whose assertion is being negated. Mirrors \`owl:assertionProperty\`.
+- [AST Class](transformations.astClass) — The docast Class to instantiate (Document, Heading, RawBlock, etc.).
+- [Author](provenance.author) — Credits the principal author(s) of a resource - who wrote it and should get primary credit. Accepts a single Person reference or a YAML list when there are…
+- [Backward Compatible With](core-owl.backwardCompatibleWith) — References an ontology that this version is backward compatible with
+- [Badge Path](look.badgePath) — Optional \`tx.Expression\` (same shape as metricPath) evaluated on each referenced resource to a short badge value shown on its detail row (e.g. a…
+- [Badge Target](document-ast.badgeTarget) — Optional clickable target — the resource the badge links to. Same shape as \`ResourceLink.target\`: backends serialize this as the target's canonical URI. When…
+- [Badges Property](look.badges) — Optional property whose value is a list of type references to render as clickable badges with tooltips. urlForm is "\*" so badges always link to the latest…
+- [Bands](look.bands) — Ordered list of bands that compose this view. Render order matches list order.
+- [Beta Path](look.betaPath) — \`tx.Expression\` (same shape as metricPath) resolving to the Beta distribution's beta (β) shape parameter, e.g. the confidence estimate's betaBeta field.
+- [Bind](view.bind) — The context class this View is a shape over — the type of the instance each Projection (or, for a visual subclass, each Band) is computed against. A reference…
+- [Bind Value](transformations.bindValue) — Expression whose result becomes the field's value.
+- [Body](transformations.body) — The Expression body invoked when this fragment is called.
+- [Body Schema](wire-form.bodySchema) — The class whose generated (kanonak-codec) shape the JSON tail parses against. REQUIRED when encodedAs is JsonBody; forbidden otherwise.
+- [Bottom Object Property](core-owl.bottomObjectProperty) — The empty ObjectProperty — relates no individuals. Every ObjectProperty has this as a sub-property. Mirrors \`owl:bottomObjectProperty\`.
+- [Brand](look.brand) — The Publisher resource this kit is for. The rendered brand name comes from the Publisher's rdfs.label; the brand link points to \`/\` (the publisher's own root).
+- [Builds On](provenance.buildsOn) — Links a resource to prior art it directly builds upon. No domain is asserted - any resource (a protocol, a convention, a rule, a design decision) may cite what…
+- [By Name](transformations.byName) — Expression yielding a string — the predicate local name to match. Required.
+- [By Property](transformations.byProperty) — Reference to the Property whose value is read off each input as the sort key.
+- [Cell As](look.cellAs) — Optional band class to render each cell with. When absent, cells render their value via the universal value-walker.
+- [Channels](look.channels) — Optional quantitative channels layered on the facet's topology role.
+- [Check Expr](transformations.checkExpr)
+- [Children](document-ast.children) — The document's narrative block list, in render order. Backends that support narrative content (Markdown, HTML, plain-text) walk this channel. Structured-only…
+- [Chips](look.chips) — List of property references; each becomes a labeled chip showing the property's label and the input's value.
+- [clip lower](math.clipLower)
+- [clip upper](math.clipUpper)
+- [clip value](math.clipValue)
+- [Compare Left](transformations.compareLeft) — Left operand expression. Required.
+- [Compare Right](transformations.compareRight) — Right operand expression. Required.
+- [Complement Of](core-owl.complementOf) — The property for specifying class complements
+- [Complements](provenance.complements) — Links a resource to another it is designed to work alongside. Generalized from protocols 1.0.0. No domain is asserted.
+- [Complements](protocols.complements) — Links a protocol to another protocol it is designed to work alongside
+- [Condition](transformations.condition)
+- [Conditions](core-spdx.conditions) — Conditions required by the license.
+- [Conforms To](provenance.conformsTo) — Links a resource to a standard it adheres to. No domain is asserted.
+- [Connectors](look.connectors) — The ordered list of Connector specs naming which object properties count as messages. This is an overlay: the domain ontology declares nothing about sequences;…
+- [Constants](wire-form.constants) — The group's members. constantNames MUST be unique within the group.
+- [Contributor](provenance.contributor) — Credits additional people who contributed to a resource without being a principal author. Accepts a single Person reference or a YAML list. No domain is…
+- [Counts](look.counts) — List of count-entries to display.
+- [Date Source](transformations.dateSource) — Expression yielding the ISO 8601 datetime string to reformat.
+- [Derivations](derivation.derivations) — The list of derivations available for instances of the class. Each entry binds a (format, variant) pair to a transformation. Class-hierarchy override merges by…
+- [Derived From](view.derivedFrom) — Set by a producer on each materialized result instance: a reference to the stable input resource the instance was derived from. This is what keeps a reshaping…
+- [Different From](core-owl.differentFrom) — The property for declaring two individuals as distinct
+- [Disjoint Union Of](core-owl.disjointUnionOf) — Declares the subject class as the disjoint union of the listed classes — i.e. equivalent to their \`unionOf\` AND every pair of listed classes is \`disjointWith\`.…
+- [Disjoint With](core-owl.disjointWith) — The property for declaring two classes as disjoint
+- [Display Label](look.displayLabel) — The property whose value supplies a resource's display name. A class declares it to say its instances' label comes from a domain-specific property (e.g.…
+- [Display Summary](look.displaySummary) — The property whose value supplies a resource's one-line summary. The summary companion to displayLabel, resolved the same way through the type cascade; the…
+- [Distinct Key](transformations.distinctKey) — Per-element key expression. Elements with equal key values are deduplicated.
+- [Distinct Members](core-owl.distinctMembers) — The property for declaring a list of pairwise different individuals
+- [Diverges From](provenance.divergesFrom) — Links a resource to prior art it deliberately departs from or improves upon - records where this design chose differently and, via sourceDescription or an…
+- [Edge Value](look.edgeValue) — Optional \`tx.Expression\` (same shape as metricPath) evaluated PER EDGE to a dynamic value shown on that edge (e.g. the actual weight on each "weighs on"…
+- [Edges](look.edges) — Optional inter-node predicate for a \`connector\` facet. When present, the facet renders as a layered DAG: an edge is drawn for every statement \`nodeA \<edges\>…
+- [Else Build](transformations.elseBuild)
+- [Emit](transformations.emit) — Per-element body. Must yield a string.
+- [Encode](look.encode) — The EncodingRole this facet maps its relationship to — \`look.cluster\`, \`look.connector\`, and so on.
+- [Encoded As](wire-form.encodedAs) — The field's wire form: a Primitive member, or a declared Struct/Union (composition — the referenced declaration's layout is encoded in place).
+- [Entries](look.entries) — List of property references; each property's references render as a labeled cross-reference group. Group label derives from the property's rdfs.label. urlForm…
+- [Entries](document-ast.entries) — The ordered list of key-value pairs inside a StructuredMap. Order is significant and preserved through serialization.
+- [Entry Class](code-lists.entryClass) — The class (or classes) the list's entries are instances of.
+- [Equals](look.equals) — The value the property must equal for the condition to match.
+- [Equivalent Class](core-owl.equivalentClass) — The property for declaring two classes as equivalent
+- [Equivalent Property](core-owl.equivalentProperty) — The property for declaring two properties as equivalent
+- [Escape Hint](document-ast.escapeHint) — Optional. Serialization hint consulted by backends when emitting a value. If omitted, the backend applies its default escaping for the value's type. As of…
+- [Expand](look.expand) — Optional reference to a named Diagram that each node EXPANDS into as its own sub-diagram — recursion. The referenced Diagram may reference itself, giving…
+- [Extended Language](language-tag.extlang) — The extended language subtag of a composed tag, if any.
+- [Eyebrow Property](look.eyebrow) — Optional property whose value supplies the small uppercase text above the title. Typically \`rdf:type\`.
+- [Facets](look.facets) — The ordered list of Facets that compose the Diagram. Each is traversed from the page instance and rendered into the diagram SVG.
+- [Field](transformations.field) — The docast Property being bound.
+- [Fields](wire-form.fields) — The Struct's fields, IN BYTE ORDER — the list order is the wire layout. At most one tail-typed field (Rest, JsonBody), and only in final position.
+- [Footer](look.footer) — Optional site-wide footer content, authored on the publisher's core-kanonak.Publisher resource. No domain is asserted.
+- [Format](derivation.format) — The target format produced by this derivation. References a canonical Format instance from \`kanonak.org/formats@1.0.0\` or a publisher extension thereof.
+- [Format Overrides](transformations.formatOverrides) — Per-format adjustments (metadata key filtering, key renames, trailing-newline policy) applied by the backend during serialization.
+- [Format Target](transformations.formatTarget) — The OutputFormat this override applies to.
+- [Fragment Ref](transformations.fragmentRef)
+- [Has Convention](protocols.hasConvention) — Links a protocol to a convention it defines
+- [Has Forbidden Rule](protocols.hasForbiddenRule) — A forbidden rule (MUST NOT) that is part of this convention
+- [Has Invalid Example](protocols.hasInvalidExample) — An invalid example illustrating a violation of this convention
+- [Has Key](core-owl.hasKey) — Declares that the listed properties (an \`rdf:List\` of ObjectProperty / DatatypeProperty values) jointly identify individuals of the subject class — i.e. two…
+- [Has Recommended Rule](protocols.hasRecommendedRule) — A recommended rule (SHOULD) that is part of this convention
+- [Has Required Rule](protocols.hasRequiredRule) — A required rule (MUST) that is part of this convention
+- [Has Valid Example](protocols.hasValidExample) — A valid example illustrating conformance to this convention
+- [Has Value](core-owl.hasValue) — The property that determines the individual value that a restriction refers to
+- [Haystack](transformations.haystack) — Expression yielding the list to search. Required.
+- [Hue By](look.hueBy) — For the metric-series bands: an optional \`tx.Expression\` (same shape as metricPath) evaluated against each tracked sub-resource to a numeric hue (0..360) used…
+- [Imports](core-kanonak.imports) — List of package imports grouped by publisher
+- [Imports](core-owl.owlImports) — References an ontology to be imported
+- [In Subject](transformations.inSubject) — Expression yielding a SubjectKanonak or EmbeddedKanonak whose statements will be searched. Required.
+- [Incompatible With](core-owl.incompatibleWith) — References an ontology that this version is incompatible with
+- [Informed By](provenance.informedBy) — Links a resource to background prior art that informed it without being a direct foundation. No domain is asserted.
+- [Initial State](transformations.initialState) — Expression evaluated once at scan start to seed the running accumulator. The body's first iteration sees this value bound to \`stateVar\`. Required.
+- [Inlines](document-ast.inlines) — The ordered inline content of a block (Heading, Paragraph).
+- [Input Pattern](transformations.inputPattern) — Selector that picks which input subjects this Transformation operates on.
+- [Intersection Of](core-owl.intersectionOf) — The property for defining a class as an intersection of other classes
+- [Inverse Of](core-owl.inverseOf) — The property for specifying inverse properties
+- [Item Index](transformations.itemIndex) — Expression yielding a non-negative integer. The 0-based position in the source list to return. Required.
+- [Items](document-ast.items) — The ordered elements of a StructuredList.
+- [Key](transformations.key)
+- [Kind Check](transformations.kindCheck) — The Expression whose runtime value's kind is being checked. Required for every KindPredicate subclass.
+- [Label Path](look.labelPath) — Optional \`tx.Expression\` (same shape as metricPath) evaluated on each referenced resource to its display text (instead of its rdfs.label). On a ReferenceList…
+- [Label Source](transformations.labelSource)
+- [Label Target](transformations.labelTarget)
+- [Lane By](look.laneBy) — Optional \`tx.Expression\` (same shape as metricPath) evaluated on each plotted resource to a category value; the TimePlot splits points into one lane per…
+- [Language](language-tag.language) — The language a language string's text is in: a registered tag, linked from the \`language-tags\` code list, or a tag composed in the document's own package.
+- [Latest URL Behavior](formats.latestUrlBehavior) — How a server should respond to a latest-form URL of this format. \`serve\` for human-facing formats — return latest content at the latest URL, so users can…
+- [Layer](protocols.layer) — Links a protocol to the layer of the agentic stack it occupies
+- [Let Body](transformations.letBody) — The Expression evaluated in the extended environment. Its result is what Let returns. Required.
+- [Let Value](transformations.letValue) — The Expression whose evaluated result becomes the bound variable's value. Required.
+- [Limitations](core-spdx.limitations) — What the license does not grant.
+- [Links](look.links) — Optional list of additional links in the footer.
+- [Links](link.links) — A list of outbound Links for a resource. No domain is asserted: any resource — a person, a steward, a package, a publisher — may carry links, following the…
+- [Look](derivation.look) — Declarative visual presentation for instances of this class. Value is typically an instance of look.ResourceView, look.PackageView, or look.PublisherView (from…
+- [Lower Path](look.lowerPath) — Optional \`tx.Expression\` (same shape as metricPath) to a per-point lower bound. When both lowerPath and upperPath resolve, the trajectory chart draws a shaded…
+- [Macrolanguage](language-tag.macrolanguage) — The macrolanguage this individual language belongs to (\`zh\` for \`cmn\`).
+- [Map Body](transformations.mapBody)
+- [Map Path](look.mapPath) — A \`tx.Expression\` (same shape as metricPath) resolving to the numeric value on each node — e.g. a \`tx.Traverse\` through wv.confidence to est.estimateMean. The…
+- [Mark](look.mark) — Optional band rendered as each node's glyph in place of its identity tile — ANY look band (Distribution, TimePlot, StatRow, ...) computed against the node as…
+- [Match Source](transformations.matchSource) — Expression yielding the string to test. Required.
+- [Matches Class](transformations.matchesClass) — The Class whose instances are eligible. The runner uses subclass-aware matching (RDFS rdfs9 semantics), so instances of any subclass of \`matchesClass\` qualify.
+- [Media Type](document-ast.mediaType) — The media type of the sibling \`rawContent\`. Backends dispatch on this URI: HTML backend runs \`text/markdown\` content through a markdown renderer, passes…
+- [Members](transformations.members)
+- [Members](core-owl.members) — Carries the list of participants for an n-ary axiom — a \`distinctMembers\`/\`AllDifferent\`, \`AllDisjointClasses\`, or \`AllDisjointProperties\` instance. The value…
+- [Members Encoded As](wire-form.membersEncodedAs) — The wire type of every member. Version 1 permits U8, U16BE, or U32BE.
+- [Merged Into](provenance.mergedInto) — Links a resource to another that absorbed it. Generalized from protocols 1.0.0. No domain is asserted.
+- [Merged Into](protocols.mergedInto) — Links a protocol to another protocol that absorbed it
+- [Metadata](document-ast.metadata) — The document's structured metadata channel. Backends that support key-value output (YAML frontmatter, TOML, JSON) serialize this channel. Narrative-only…
+- [Metadata Renames](transformations.metadataRenames) — AST-key → emitted-key renames. Multi-valued.
+- [Metric Path](look.metricPath) — For the metric-series bands: a \`tx.Expression\` evaluated against each tracked sub-resource (bound to the \`input\` variable) to the numeric value plotted. A…
+- [Nav](look.nav) — Ordered list of nav entries for a publisher's site chrome, shown on every page. Authored on the publisher's core-kanonak.Publisher resource (the single config…
+- [Needle](transformations.needle) — Expression yielding the value to search for. Required.
+- [Node Note](look.nodeNote) — Optional \`tx.Expression\` (same shape as metricPath) evaluated on each node to a value shown as small secondary text beside the node label (e.g. a weight or…
+- [Norm Kind](transformations.normKind)
+- [Norm Source](transformations.normSource)
+- [Number Source](transformations.numberSource) — Expression yielding the number to format.
+- [Of Class](look.ofClass) — The class to query for instances of.
+- [On Class](core-owl.onClass) — The property that determines the class that a qualified restriction refers to
+- [On Data Range](core-owl.onDataRange) — The property that determines the data range that a qualified restriction refers to
+- [On Property](core-owl.onProperty) — The property that determines the property that a restriction refers to
+- [One Of](core-owl.oneOf) — The property for defining a class by enumeration of its individuals
+- [Operand](transformations.operand) — Boolean expression to negate. Required.
+- [Operands](transformations.operands) — List of boolean expressions. Authored as a YAML list. Empty operand lists evaluate to the identity of the operation: \`And\` over \[\] is true (vacuous); \`Or\` over…
+- [Order](transformations.order) — Sort direction — references one of the named SortOrder instances.
+- [Order By](look.orderBy) — Optional property to order results by. Property's value must be comparable (numbers, strings, dates). Read by ResourceQuery and directly by the time-axis bands…
+- [Outputs](transformations.outputs) — The set of OutputFormats this transformation can render. The runner rejects requests to render in a format outside this set.
+- [Package](core-kanonak.package) — The package being imported
+- [Packages](look.packages) — For PublisherPackages: an optional explicit, ordered list of the packages to feature. Each value references a package's self-resource (the Package instance…
+- [Packages](core-kanonak.packages) — List of package imports from this publisher
+- [Page Of](site.pageOf) — The resource whose materialized artifact should be published at the page's outputPath. The site builder runs the polymorphic derivation walk on this resource…
+- [Pair Body](transformations.pairBody) — Per-pair body. Evaluated once per consecutive pair with both \`firstVar\` and \`secondVar\` in scope. The result is collected in source order. Required. (Distinct…
+- [Participants](look.participants) — Optional explicit ordering of the lifelines, left to right. By default participants appear in order of first mention in the prose, which is usually right;…
+- [Partition By](transformations.partitionBy) — Optional. Reference to a Property used to partition the matched input set for fan-out. When set, the runner reads this property off each matching input, groups…
+- [Partition Key](transformations.partitionKey) — Per-element key expression. Elements with equal key values land in the same partition.
+- [Parts](transformations.parts)
+- [Permissions](core-spdx.permissions) — What the license permits.
+- [Predicate](transformations.predicate) — Per-element predicate. Must yield a boolean.
+- [Predicate Of](transformations.predicateOf) — Expression yielding the statement whose predicate to extract. Typically a VarRef to the loop variable of an iteration over AllStatements.
+- [Primary](transformations.primary)
+- [Primary Language](language-tag.primaryLanguage) — The primary language subtag a composed tag starts with.
+- [Prior Version](core-owl.priorVersion) — References a prior version of an ontology
+- [Produces](view.produces) — The output class each result instance is typed as — the design-time schema of this View's result. Optional. When present, the View is a RESHAPING view: a…
+- [Projections](view.projections) — Ordered list of Projections that map the input shape onto the \`produces\` output class. List order is significant — it is the order cells appear in the…
+- [Property](look.property) — The property of the input instance to test.
+- [Property Chain Axiom](core-owl.propertyChainAxiom) — Declares that an ObjectProperty is the composition of a chain of other ObjectProperties — e.g. \`hasParent o hasParent ⊑ hasGrandparent\`. The value is an…
+- [Property Disjoint With](core-owl.propertyDisjointWith) — The property for declaring two properties as disjoint
+- [Property Entries](document-ast.propertyEntries) — The ordered list of (key, value) rows in this PropertyList. Order is significant and preserved through serialization.
+- [Property Value](document-ast.propertyValue) — The value of a PropertyEntry. List-valued — accepts a sequence of Inline nodes (Text, ResourceLink) and/or Block nodes (nested PropertyList, RawBlock, etc.).…
+- [Publisher](core-kanonak.publisher) — The publisher of a package or import group. Used on Package, Import, and PublisherImport instances. No \`domain\` is asserted — the property describes a…
+- [Read Property](transformations.readProp)
+- [Read Source](transformations.readSource)
+- [Ref To](transformations.refTo)
+- [Region](language-tag.region) — The region subtag of a composed tag, if any.
+- [Relation](look.relation) — The property that constitutes an edge. On a Facet it is the property traversed from the page instance to the facet's nodes, e.g. \`protocols.hasConvention\`; on…
+- [Render Format](transformations.renderFormat)
+- [Render Property](transformations.renderProp)
+- [Render Source](transformations.renderSource)
+- [Requires](transformations.requires) — Properties that must each resolve to a non-empty value on a matching instance. Subjects missing any required property are silently skipped — they do not match.…
+- [Resolve Source](transformations.resolveSource)
+- [Resource](search.resource) — The resource that matched. Range is rdfs.Resource, so a result can point at anything — a class, an instance, a package. The UI renders the match through its…
+- [Results](search.results) — The matches, ordered by score descending. Each entry is an embedded SearchResult; list order is the canonical ranking.
+- [Root View](look.rootView) — The PublisherView rendered at the publisher's root URL (\`/\`). Distinct from chrome — this is the content area beneath the nav.
+- [Root View](view.rootView) — The single root View this package publishes. Exactly one per ViewPackage: the package is the unit of versioning and addressing for that one View. Supporting…
+- [Rule](transformations.rule) — Expression that yields a docast.Document. The runner hands the Document to the format-specific backend, which serializes it to bytes for the target output…
+- [Rule](code-grammars.rule) — The grammar's token rules, applied in list order, first match wins.
+- [Same As](core-owl.sameAs) — The property for declaring two individuals as identical
+- [Scope](language-tag.scope) — The registry scope of a language subtag that is not an individual language.
+- [Scope](search.scope) — The level the search ran against, matching the URL hierarchy the query was issued at — the publisher, a package, or a single resource. Absent means the whole…
+- [Scope Class](site.scopeClass) — The class whose instances should be aggregated. Equivalent to a SetTransformation's inputPattern.matchesClass — the runner selects every instance of this class…
+- [Script](language-tag.script) — The script subtag of a composed tag, if any.
+- [Semantic SVG](look.semanticSvg) — The class-level or instance-level SemanticSvg declaration. Renderers asking for a resource's SVG walk the type cascade looking for this property, and the…
+- [Set](transformations.set) — Field-by-field bindings that populate the constructed AST node.
+- [Skip](look.skip) — Optional list of properties for a Details band to omit — typically a property already surfaced elsewhere (e.g. the one used as the Hero title), to avoid…
+- [Some Values From](core-owl.someValuesFrom) — The property that determines the class that at least one value of a property must belong to
+- [Sort By](transformations.sortBy) — Ordered list of sort criteria. The first SortKey is the primary sort; subsequent SortKeys break ties. No default sort — when sortBy is absent the runner binds…
+- [Source](transformations.source) — Expression that yields the list this list-sourced expression operates on. Typically a VarRef to \`inputs\`, a PropertyRead that returns a list-valued property,…
+- [Source](look.source) — For property-reading bands (BadgeRow, PropertyList, PropertyTable, Markdown): the property whose value supplies the band's content. For resource-targeting…
+- [Source](code-lists.source) — A source of truth the code list was projected from — an embedded prov.Standard carrying the registry's URL, the version it declared and the digest of its…
+- [Source Individual](core-owl.sourceIndividual) — The subject of a negative property assertion. Mirrors \`owl:sourceIndividual\`.
+- [Stat Path](look.statPath) — The \`tx.Expression\` (same shape as metricPath) evaluated against the page instance (bound to \`input\`) to produce this stat's value. Reaches into embeddeds and…
+- [Statement Source](transformations.statementSource) — The Expression whose value is the statement to read. Required. Typically a VarRef bound to the loop variable of a ForEach over AllStatements.
+- [Statements Of](transformations.statementsOf) — Expression yielding the subject whose statements to enumerate. Must resolve to a Kanonak with a \`statement\[\]\` collection (Subject or Embedded). Otherwise the…
+- [Stats](look.stats) — Ordered list of Stat cells rendered by a StatRow.
+- [Status](provenance.status) — The lifecycle state of a design decision.
+- [Step](transformations.step)
+- [Steward](protocols.steward) — Links a protocol to the organization that governs or maintains it. Accepts either a single Steward reference or a YAML list of Steward references when a…
+- [Subject Of](transformations.subjectOf)
+- [Subtitle Property](look.subtitle) — Optional property whose value supplies a subtitle paragraph below the title. Typically \`rdfs.comment\`.
+- [Superseded By](provenance.supersededBy) — Links a resource to a successor that replaces it. Generalized from the protocol-specific property in protocols 1.0.0 so that any resource - a package version,…
+- [Superseded By](protocols.supersededBy) — Links a protocol to a successor protocol that replaces it
+- [Suppress Script](language-tag.suppressScript) — The script that is implied and should not be written for this language (\`Latn\` for \`en\`), per the registry.
+- [Table Cells](document-ast.tableCells) — Ordered list of cell contents. List-valued; range is \`rdfs.Resource\` to permit the polymorphic Inline/Block mix (same convention as…
+- [Table Rows](document-ast.tableRows) — Ordered list of TableRow entries.
+- [Tagged By](wire-form.taggedBy) — The discriminator primitive read before the variant body. Version 1 permits U8 only (widen only with a real consumer).
+- [Target](look.target) — The resource this nav link points to. Range is rdfs.Resource — typically a Package (for \`/snapshot\`) or a named resource (for \`/snapshot/view\`). The rendered…
+- [Target](document-ast.target) — The resource being linked to. Backends serialize this as the target's canonical URI (publisher/package@version/name). Required.
+- [Target Individual](core-owl.targetIndividual) — The object of a negative ObjectProperty assertion. Use with ObjectProperty \`assertionProperty\` values; for DatatypeProperty assertions use \`targetValue\`…
+- [Then Build](transformations.thenBuild)
+- [Through](transformations.through)
+- [Tier Card SVG](look.tierCard) — SVG fragment for 160-400px renders — ResourceGrid card thumbnails. Same authoring contract as tierChip.
+- [Tier Chip SVG](look.tierChip) — SVG fragment shown when the resource's SVG is rendered at \<60px wide — favicon, tree node, breadcrumb dot. Placed inside the \`\<g class="tier-chip"\>\` group.…
+- [Tier Full SVG](look.tierFull) — SVG fragment for \>=400px renders — hero figures, embed cards. Same authoring contract as tierChip.
+- [Tier Icon SVG](look.tierIcon) — SVG fragment for 60-160px renders — sidebar tiles, hover previews. Same authoring contract as tierChip.
+- [Title Property](look.title) — Property whose value supplies the Hero's headline text. Typically \`rdfs.label\`. The renderer reads input\[title\] and emits the value.
+- [Token Class](code-grammars.tokenClass) — The TokenClass a rule paints when its pattern matches.
+- [Tokens](derivation.tokens) — Visual token overrides for instances of this class. Value is an embedded resource whose statements are (Token URI, value) pairs — e.g., \`look.accent: "hsl(200,…
+- [Top Object Property](core-owl.topObjectProperty) — The universal ObjectProperty — relates every pair of individuals. Every ObjectProperty is a sub-property of this. Mirrors \`owl:topObjectProperty\`.
+- [Top-Level Type](media-type.topLevelType) — The top-level type the media type is registered under.
+- [Track](look.track) — For the metric-series bands (Timeline trajectory mode, VersionDiff): the property on each source instance that holds the sub-resources to follow across the…
+- [Transformation](derivation.transformation) — Pointer to the published transformation that produces the artifact. Resolves at lookup time via TransformationReference's publisher / package / version / name…
+- [Transformation](site.transformation) — Reference to the SetTransformation that produces the aggregate artifact. The transformation's inputPattern.matchesClass should match scopeClass (or be an…
+- [Traverse Source](transformations.traverseSource)
+- [Unescaped Source](transformations.unescapedSource)
+- [Union Of](core-owl.unionOf) — The property for defining a class as a union of other classes
+- [Upper Path](look.upperPath) — Optional \`tx.Expression\` (same shape as metricPath) to a per-point upper bound, paired with lowerPath to shade an envelope on the trajectory chart — e.g. the…
+- [URI Name Of](transformations.uriNameOf)
+- [URI Package Of](transformations.uriPackageOf)
+- [URI Publisher Of](transformations.uriPublisherOf)
+- [URI Version Of](transformations.uriVersionOf)
+- [Value](transformations.value) — Numeric expression. Required.
+- [Value](document-ast.value) — The value of a StructuredEntry. May be a scalar, list, or nested map.
+- [Value](view.value) — The expression computing this Projection's value from the bound instance. Any \`tx.Expression\`; the bound instance is available as the \`input\` environment…
+- [Value Of](transformations.valueOf) — Expression yielding the statement whose object value to render. Typically a VarRef to the loop variable of an iteration over AllStatements.
+- [Variant](derivation.variant) — The named variant within the format. Defaults to \`default\` when omitted on a Derivation declaration. A class with one derivation per format need not specify…
+- [Variants](look.variants) — Optional list of conditional overrides. Each variant's WhenCondition is evaluated against the input instance; matching variants layer their token / look…
+- [Variants](language-tag.variants) — The variant subtags of a composed tag, in order.
+- [Variants](wire-form.variants) — The union's arms. tagValue decides dispatch; list order carries no wire meaning. tagValues MUST be unique within the Union and fit taggedBy's range.
+- [Version IRI](core-owl.versionIRI) — The version-specific IRI of an ontology. Companion to the ontology IRI: the ontology IRI is stable across versions, the versionIRI identifies the specific…
+- [Via](look.via) — For ReferencedBy: the single incoming property to scan for. Only resources that reference the page instance THROUGH this predicate are listed. When absent, any…
+- [Via Property](transformations.viaProperty) — The owl.TransitiveProperty whose transitive closure defines the ordering this comparison consults. Required.
+- [When](look.when) — The predicate that gates this variant. When the condition matches the input instance, the variant's token / look overrides apply.
+- [Where](view.where) — Optional list of boolean filter predicates. Each is a \`tx.Expression\` yielding a boolean (typically a \`tx.Equals\` / \`tx.GreaterThan\` / \`tx.Contains\` over a…
+- [Window Body](transformations.windowBody) — Per-window body. Evaluated once per window position with \`windowVar\` bound to the current window list. Use \`tx.ListItemAt\` to access individual positions.…
+
+## Referenced by
+
+### ← Domain
+
+- [Inverse Of](core-owl.inverseOf) — The property for specifying inverse properties
+- [Property Chain Axiom](core-owl.propertyChainAxiom) — Declares that an ObjectProperty is the composition of a chain of other ObjectProperties — e.g. \`hasParent o hasParent ⊑ hasGrandparent\`. The value is an…
+
+### ← Featured resources
+
+- [Kanonak Protocol](kanonak-org.home) — An open protocol for defining, versioning, and sharing semantic ontologies across distributed publishers.
+
+### ← Range
+
+- [Inverse Of](core-owl.inverseOf) — The property for specifying inverse properties
+
+### ← Subclass Of
+
+- [Asymmetric Property](core-owl.~AsymmetricProperty) — The class of asymmetric properties
+- [Inverse Functional Property](core-owl.~InverseFunctionalProperty) — The class of properties that are inverse functional
+- [Irreflexive Property](core-owl.~IrreflexiveProperty) — The class of irreflexive properties
+- [Reflexive Property](core-owl.~ReflexiveProperty) — The class of reflexive properties
+- [Symmetric Property](core-owl.~SymmetricProperty) — The class of symmetric properties
+- [Transitive Property](core-owl.~TransitiveProperty) — The class of transitive properties
+
+---
+
+*Generated from kanonak.org/core-owl@2.4.0/ObjectProperty. Edit the package, not this page.*

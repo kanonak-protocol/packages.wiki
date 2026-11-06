@@ -1,0 +1,171 @@
+*Instance Transformation*
+
+# any-resource-renderer
+
+[Instance Transformation](transformations.~InstanceTransformation)
+
+- **Input Pattern:**
+  - **Matches Class:** [Resource](core-rdf.~Resource)
+- **Artifact Name:**
+  - **URI Name Of:**
+    - **Var Name:** input
+- **Outputs:** [HTML](transformations.html), [Markdown (with frontmatter)](transformations.markdown-with-frontmatter), [JSON](transformations.json)
+- **Rule:**
+  - **AST Class:** [Document](document-ast.~Document)
+  - **Set:**
+    - **Field:** [Metadata](document-ast.metadata)
+    - **Bind Value:**
+      - **AST Class:** [Structured Map](document-ast.~StructuredMap)
+      - **Set:**
+        - **Field:** [Entries](document-ast.entries)
+        - **Bind Value:**
+          - **Parts:**
+            - **AST Class:** [Structured Entry](document-ast.~StructuredEntry)
+            - **Set:**
+              - **Field:** [Key](document-ast.key)
+              - **Bind Value:**
+                - **String Literal Value:** name
+              - **Field:** [Value](document-ast.value)
+              - **Bind Value:**
+                - **AST Class:** [String Scalar](document-ast.~StringScalar)
+                - **Set:**
+                  - **Field:** [String Value](document-ast.stringValue)
+                  - **Bind Value:**
+                    - **URI Name Of:**
+                      - **Var Name:** input
+            - **AST Class:** [Structured Entry](document-ast.~StructuredEntry)
+            - **Set:**
+              - **Field:** [Key](document-ast.key)
+              - **Bind Value:**
+                - **String Literal Value:** source
+              - **Field:** [Value](document-ast.value)
+              - **Bind Value:**
+                - **AST Class:** [String Scalar](document-ast.~StringScalar)
+                - **Set:**
+                  - **Field:** [String Value](document-ast.stringValue)
+                  - **Bind Value:**
+                    - **Subject Of:**
+                      - **Var Name:** input
+    - **Field:** [Children](document-ast.children)
+    - **Bind Value:**
+      - **Parts:**
+        - **AST Class:** [Heading](document-ast.~Heading)
+        - **Set:**
+          - **Field:** [Level](document-ast.level)
+          - **Bind Value:**
+            - **Integer Literal Value:** 1
+          - **Field:** [Inlines](document-ast.inlines)
+          - **Bind Value:**
+            - **Parts:**
+              - **AST Class:** [Text](document-ast.~Text)
+              - **Set:**
+                - **Field:** [Text](document-ast.text)
+                - **Bind Value:**
+                  - **Primary:**
+                    - **Read Source:**
+                      - **Var Name:** input
+                    - **Read Property:** [Label](core-rdf.label)
+                  - **Alternate:**
+                    - **URI Name Of:**
+                      - **Var Name:** input
+              - **Source:**
+                - **Read Source:**
+                  - **Var Name:** input
+                - **Read Property:** [Type](core-rdf.type)
+              - **Loop Var:** typeRef
+              - **Emit:**
+                - **AST Class:** [Badge](document-ast.~Badge)
+                - **Set:**
+                  - **Field:** [Badge Label](document-ast.badgeLabel)
+                  - **Bind Value:**
+                    - **Primary:**
+                      - **Read Source:**
+                        - **Resolve Source:**
+                          - **Var Name:** typeRef
+                      - **Read Property:** [Label](core-rdf.label)
+                    - **Alternate:**
+                      - **URI Name Of:**
+                        - **Var Name:** typeRef
+                  - **Field:** [Badge Target](document-ast.badgeTarget)
+                  - **Bind Value:**
+                    - **Var Name:** typeRef
+                  - **Field:** [Badge Tooltip](document-ast.badgeTooltip)
+                  - **Bind Value:**
+                    - **Read Source:**
+                      - **Resolve Source:**
+                        - **Var Name:** typeRef
+                    - **Read Property:** [Comment](core-rdf.comment)
+        - **Condition:**
+          - **Check Expr:**
+            - **Read Source:**
+              - **Var Name:** input
+            - **Read Property:** [Comment](core-rdf.comment)
+        - **Then Build:**
+          - **AST Class:** [Paragraph](document-ast.~Paragraph)
+          - **Set:**
+            - **Field:** [Inlines](document-ast.inlines)
+            - **Bind Value:**
+              - **Parts:**
+                - **AST Class:** [Text](document-ast.~Text)
+                - **Set:**
+                  - **Field:** [Text](document-ast.text)
+                  - **Bind Value:**
+                    - **Read Source:**
+                      - **Var Name:** input
+                    - **Read Property:** [Comment](core-rdf.comment)
+        - **AST Class:** [Property List](document-ast.~PropertyList)
+        - **Set:**
+          - **Field:** [Property Entries](document-ast.propertyEntries)
+          - **Bind Value:**
+            - **Source:**
+              - **Source:**
+                - **Statements Of:**
+                  - **Var Name:** input
+              - **Loop Var:** stmt
+              - **Predicate:**
+                - **Operand:**
+                  - **Haystack:**
+                    - **Parts:**
+                      - **String Literal Value:** type
+                      - **String Literal Value:** label
+                      - **String Literal Value:** comment
+                  - **Needle:**
+                    - **URI Name Of:**
+                      - **Predicate Of:**
+                        - **Var Name:** stmt
+            - **Loop Var:** stmt
+            - **Emit:**
+              - **AST Class:** [Property Entry](document-ast.~PropertyEntry)
+              - **Set:**
+                - **Field:** [Property Key](document-ast.propertyKey)
+                - **Bind Value:**
+                  - **Primary:**
+                    - **Read Source:**
+                      - **Resolve Source:**
+                        - **Predicate Of:**
+                          - **Var Name:** stmt
+                    - **Read Property:** [Label](core-rdf.label)
+                  - **Alternate:**
+                    - **URI Name Of:**
+                      - **Predicate Of:**
+                        - **Var Name:** stmt
+                - **Field:** [Property Tooltip](document-ast.propertyTooltip)
+                - **Bind Value:**
+                  - **Read Source:**
+                    - **Resolve Source:**
+                      - **Predicate Of:**
+                        - **Var Name:** stmt
+                  - **Read Property:** [Comment](core-rdf.comment)
+                - **Field:** [Property Value](document-ast.propertyValue)
+                - **Bind Value:**
+                  - **Parts:**
+                    - **Let Name:** currentValue
+                    - **Let Value:**
+                      - **Statement Source:**
+                        - **Var Name:** stmt
+                    - **Let Body:**
+                      - **Fragment Ref:** [render-value](universal-derivations.render-value)
+
+---
+
+*Generated from kanonak.org/universal-derivations@1.11.0/any-resource-renderer. Edit the package, not this page.*
