@@ -2,7 +2,7 @@
 
 # Decision
 
-The choice that was made. May embed \[\[reference\]\] links.
+The choice that was made. May embed \[<!-- -->\[reference\]\] links.
 
 [Datatype Property](core-owl.~DatatypeProperty)
 

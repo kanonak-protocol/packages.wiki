@@ -2,7 +2,7 @@
 
 # Description
 
-Explanation of what the example demonstrates. May embed \[\[reference\]\] links to related Kanonak resources.
+Explanation of what the example demonstrates. May embed \[<!-- -->\[reference\]\] links to related Kanonak resources.
 
 [Datatype Property](core-owl.~DatatypeProperty)
 

@@ -7,7 +7,7 @@ The **protocols** vocabulary treats a specification as a graph rather than prose
 - [Communication Layer](protocols.communication-layer)
 - [Convention](protocols.~Convention)
 - [Created Date](protocols.createdDate) — ISO date (yyyy-mm-dd) on which the protocol was first published
-- [Description](protocols.description) — Explanation of what the example demonstrates. May embed \[\[reference\]\] links to related Kanonak resources.
+- [Description](protocols.description) — Explanation of what the example demonstrates. May embed \[<!-- -->\[reference\]\] links to related Kanonak resources.
 - [Discovery Layer](protocols.discovery-layer)
 - [Example](protocols.~Example)
 - [Example Body](protocols.body) — The worked example as Markdown. Use a fenced code block (\`\`\`yaml, \`\`\`ts, …) so the code is syntax-highlighted, and interleave prose, lists, and multiple blocks…
@@ -25,7 +25,7 @@ The **protocols** vocabulary treats a specification as a graph rather than prose
 - [Layer](protocols.layer) — Links a protocol to the layer of the agentic stack it occupies
 - [Protocol](protocols.~Protocol) — A protocol - a named set of conventions governing how a system is used or implemented
 - [Protocol Layer](protocols.~ProtocolLayer) — A layer in the agentic protocol stack describing what role a protocol plays (tool access, agent-to-agent communication, discovery, guidance, governance)
-- [Rationale](protocols.rationale) — The reasoning behind the rule. May embed \[\[reference\]\] links to related resources and to the prior art it draws on.
+- [Rationale](protocols.rationale) — The reasoning behind the rule. May embed \[<!-- -->\[reference\]\] links to related resources and to the prior art it draws on.
 - [Recommended Rule](protocols.~RecommendedRule) — A rule that SHOULD be followed
 - [Required Rule](protocols.~RequiredRule) — A rule that MUST be followed
 - [Rule](protocols.~Rule)
@@ -33,8 +33,8 @@ The **protocols** vocabulary treats a specification as a graph rather than prose
 - [Steward](protocols.~Steward) — An organization or body that governs, maintains, or sponsors a protocol. Steward instances are open-world reference data and live in the kanonak.org/stewards…
 - [Steward](protocols.steward) — Links a protocol to the organization that governs or maintains it. Accepts either a single Steward reference or a YAML list of Steward references when a…
 - [Steward URL](protocols.stewardUrl) — The primary public URL for a steward organization
-- [Summary](protocols.summary) — Brief description of what this convention covers. May embed \[\[reference\]\] links to related Kanonak resources.
-- [Text](protocols.text) — The normative text of the rule. May embed \[\[reference\]\] links to the Kanonak resources the rule governs.
+- [Summary](protocols.summary) — Brief description of what this convention covers. May embed \[<!-- -->\[reference\]\] links to related Kanonak resources.
+- [Text](protocols.text) — The normative text of the rule. May embed \[<!-- -->\[reference\]\] links to the Kanonak resources the rule governs.
 - [Tool Layer](protocols.tool-layer)
 - [Valid Example](protocols.~ValidExample) — An example that conforms to a convention
 - [Value](protocols.value) — A short, exact LITERAL demonstrated by the example — a single snippet kept verbatim and machine-readable (extractable, testable). Rendered as plain…

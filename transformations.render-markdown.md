@@ -2,7 +2,7 @@
 
 # Render Markdown
 
-Keep the value as CommonMark, rewriting \[\[references\]\] to \[label\](url) canonical-URL links.
+Keep the value as CommonMark, rewriting \[<!-- -->\[references\]\] to \[label\](url) canonical-URL links.
 
 [Render Format](transformations.~RenderFormat)
 

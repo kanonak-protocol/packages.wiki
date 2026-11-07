@@ -12,11 +12,11 @@ A recorded design decision in the spirit of an Architecture Decision Record: the
 
 ### ← Domain
 
-- [Alternatives Considered](provenance.alternativesConsidered) — The options that were weighed and set aside, and why. May embed \[\[reference\]\] links.
-- [Consequences](provenance.consequences) — What follows from the decision - the trade-offs accepted and the obligations it creates. May embed \[\[reference\]\] links.
-- [Context](provenance.context) — The situation and forces that made the decision necessary. May embed \[\[reference\]\] links.
+- [Alternatives Considered](provenance.alternativesConsidered) — The options that were weighed and set aside, and why. May embed \[<!-- -->\[reference\]\] links.
+- [Consequences](provenance.consequences) — What follows from the decision - the trade-offs accepted and the obligations it creates. May embed \[<!-- -->\[reference\]\] links.
+- [Context](provenance.context) — The situation and forces that made the decision necessary. May embed \[<!-- -->\[reference\]\] links.
 - [Decided Date](provenance.decidedDate) — ISO date (yyyy-mm-dd) on which the decision was taken.
-- [Decision](provenance.decision) — The choice that was made. May embed \[\[reference\]\] links.
+- [Decision](provenance.decision) — The choice that was made. May embed \[<!-- -->\[reference\]\] links.
 - [Status](provenance.status) — The lifecycle state of a design decision.
 
 ---

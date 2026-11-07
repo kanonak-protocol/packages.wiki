@@ -2,7 +2,7 @@
 
 # URL
 
-The destination the link points to. An external URL lives here; never inside a \[\[reference\]\] placeholder, which resolves only Kanonak resources.
+The destination the link points to. An external URL lives here; never inside a \[<!-- -->\[reference\]\] placeholder, which resolves only Kanonak resources.
 
 [Datatype Property](core-owl.~DatatypeProperty)
 

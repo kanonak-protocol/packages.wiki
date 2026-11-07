@@ -6,7 +6,7 @@ A [Link](link.~Link) is the typed form of an HTML anchor: a `url` (where it poin
 
 - [Link](link.~Link) — An outbound web link: a url plus a human label (rdfs.label) and an optional description (rdfs.comment). The typed, labelled, repeatable replacement for a bare…
 - [Links](link.links) — A list of outbound Links for a resource. No domain is asserted: any resource — a person, a steward, a package, a publisher — may carry links, following the…
-- [URL](link.url) — The destination the link points to. An external URL lives here; never inside a \[\[reference\]\] placeholder, which resolves only Kanonak resources.
+- [URL](link.url) — The destination the link points to. An external URL lives here; never inside a \[<!-- -->\[reference\]\] placeholder, which resolves only Kanonak resources.
 
 ---
 

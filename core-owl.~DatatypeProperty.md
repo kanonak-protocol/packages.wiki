@@ -16,7 +16,7 @@ The class of datatype properties that relate individuals to data values
 - [Alias](core-kanonak.alias) — Optional namespace alias for the import
 - [Alpha Path](look.alphaPath) — \`/\`-separated path resolving to the Beta distribution's alpha (α) shape parameter, e.g. "wv.confidence/est.betaAlpha".
 - [Alternative Label](code-lists.altLabel) — An alternative name for the entry beyond its rdfs.label — a source often lists several ("Spanish" and "Castilian"). The first source description becomes the…
-- [Alternatives Considered](provenance.alternativesConsidered) — The options that were weighed and set aside, and why. May embed \[\[reference\]\] links.
+- [Alternatives Considered](provenance.alternativesConsidered) — The options that were weighed and set aside, and why. May embed \[<!-- -->\[reference\]\] links.
 - [Avatar](look.avatar) — For Hero: like \`icon\`, but a larger, card-styled profile picture of the resource's own SemanticSvg (rendered at its card tier) beside the title block — a…
 - [Axis Max](look.axisMax) — Optional fixed upper bound for the Timeline trajectory chart's Y axis. When omitted, the axis autoscales to the data.
 - [Axis Min](look.axisMin) — Optional fixed lower bound for the Timeline trajectory chart's Y axis. When omitted, the axis autoscales to the data. Declare alongside axisMax to pin an…
@@ -41,21 +41,21 @@ The class of datatype properties that relate individuals to data values
 - [Cell Max](look.cellMax) — Maximum value for normalized cell renderers.
 - [Cell Min](look.cellMin) — Minimum value for normalized cell renderers (e.g., BarMeter).
 - [Code](code-lists.code) — The entry's code exactly as the source writes it — the BCP 47 tag, the SPDX licence identifier, the ISO 4217 currency code. The resource name is derived from…
-- [Consequences](provenance.consequences) — What follows from the decision - the trade-offs accepted and the obligations it creates. May embed \[\[reference\]\] links.
+- [Consequences](provenance.consequences) — What follows from the decision - the trade-offs accepted and the obligations it creates. May embed \[<!-- -->\[reference\]\] links.
 - [Constant Name](wire-form.constantName) — The constant's logical name (lowerCamelCase; rendered per language idiom).
 - [Constant Value](wire-form.constantValue) — The constant's numeric value. Must fit the group's membersEncodedAs range.
 - [Content](site.content) — The raw asset content. Authored as a literal string in the Kanonak YAML; layout transformations read it via PropertyRead and emit it into the output document.
 - [Content Hash](core-kanonak.contentHash) — The content-addressed identity of this EphemeralPackage — the SHA-256 (prefixed \`sha256:\`) of its body in canonical form. Recorded as a property rather than…
 - [Contents](look.contents) — For EmbeddedViews: when true, a table-of-contents nav is rendered above the sections, with one link per item pointing at that item's on-page anchor. Each…
-- [Context](provenance.context) — The situation and forces that made the decision necessary. May embed \[\[reference\]\] links.
+- [Context](provenance.context) — The situation and forces that made the decision necessary. May embed \[<!-- -->\[reference\]\] links.
 - [Created Date](protocols.createdDate) — ISO date (yyyy-mm-dd) on which the protocol was first published
 - [Currency Code](transformations.currencyCode) — ISO 4217 code selecting the symbol for the \`currency\` style (USD, EUR, GBP, JPY). Defaults to USD. Ignored by every other style.
 - [Date Format](transformations.dateFormat) — Named output format. Supported values: - \`iso-date\` → 2024-01-15 - \`iso-datetime\` → 2024-01-15T08:30:00Z - \`short-date\` → Jan 15 - \`long-date\`…
 - [Decided Date](provenance.decidedDate) — ISO date (yyyy-mm-dd) on which the decision was taken.
 - [Decimal Literal Value](transformations.decimalLiteral)
-- [Decision](provenance.decision) — The choice that was made. May embed \[\[reference\]\] links.
+- [Decision](provenance.decision) — The choice that was made. May embed \[<!-- -->\[reference\]\] links.
 - [Deprecated On](language-tag.deprecatedOn) — The date the registry deprecated the entry. Accompanies owl.deprecated; the replacement, when the registry names one, is prov.supersededBy.
-- [Description](protocols.description) — Explanation of what the example demonstrates. May embed \[\[reference\]\] links to related Kanonak resources.
+- [Description](protocols.description) — Explanation of what the example demonstrates. May embed \[<!-- -->\[reference\]\] links to related Kanonak resources.
 - [Details URL](core-spdx.detailsUrl) — The SPDX machine-readable record (JSON) for the licence or exception, carrying its full text.
 - [Diagram Tier](look.diagramTier) — Declared ON A CLASS — the semantic-zoom tier ("chip"/"icon"/"card"/"full") its instances render at when they appear as NODES in a tile-based diagram (cluster /…
 - [Dim Text](look-tokens.text-dim) — Secondary text color — descriptions, captions, dim labels. CSS color.
@@ -138,7 +138,7 @@ The class of datatype properties that relate individuals to data values
 - [Publisher](transformations.publisher) — Publisher segment of the referenced transformation's URI (e.g. \`kanonak.org\`).
 - [Qualified Cardinality](core-owl.qualifiedCardinality) — The property that determines the exact qualified cardinality of a restriction
 - [Query](search.query) — The keyword(s) the user searched for.
-- [Rationale](protocols.rationale) — The reasoning behind the rule. May embed \[\[reference\]\] links to related resources and to the prior art it draws on.
+- [Rationale](protocols.rationale) — The reasoning behind the rule. May embed \[<!-- -->\[reference\]\] links to related resources and to the prior art it draws on.
 - [Raw Content](document-ast.rawContent) — The raw, pre-formatted content string of a RawBlock. Interpreted by backends according to the sibling \`mediaType\` property.
 - [Registered On](media-type.registeredOn) — The date of the registration, where the registry records one.
 - [Registration Template](media-type.template) — The URL of IANA's registration record for the media type.
@@ -152,7 +152,7 @@ The class of datatype properties that relate individuals to data values
 - [Soft Border](look-tokens.border-soft) — Subtle border color for low-contrast separation. CSS color.
 - [Source Date](provenance.sourceDate) — ISO date (yyyy-mm-dd) on which the source was published or last relevant.
 - [Source Digest](code-lists.sourceDigest) — The digest of the exact source bytes the entries were projected from, in the same \`sha256:\` form the lock file uses, so the projection can be verified and…
-- [Source URL](provenance.sourceUrl) — The canonical external URL where the source can be read. External links belong here; \[\[reference\]\] placeholders in prose resolve only Kanonak resources and…
+- [Source URL](provenance.sourceUrl) — The canonical external URL where the source can be read. External links belong here; \[<!-- -->\[reference\]\] placeholders in prose resolve only Kanonak resources and…
 - [Source Version](code-lists.sourceVersion) — The source's own version marker, verbatim — a registry file date, a list version number. The package version is derived from the first source's publication…
 - [Spacing Unit](look-tokens.spacing-unit) — Base spacing increment. Layouts derive larger spaces as multiples of this. CSS length.
 - [SPDX Identifier](core-spdx.spdxId) — Standard SPDX license identifier (e.g., "MIT", "Apache-2.0"). Optional - only applicable for licenses listed at https://spdx.org/licenses/.
@@ -165,12 +165,12 @@ The class of datatype properties that relate individuals to data values
 - [Steward URL](protocols.stewardUrl) — The primary public URL for a steward organization
 - [String Literal Value](transformations.stringLiteral)
 - [String Value](document-ast.stringValue) — The raw unescaped characters of a StringScalar. Backends apply per-EscapeHint escaping at serialization time.
-- [Summary](protocols.summary) — Brief description of what this convention covers. May embed \[\[reference\]\] links to related Kanonak resources.
+- [Summary](protocols.summary) — Brief description of what this convention covers. May embed \[<!-- -->\[reference\]\] links to related Kanonak resources.
 - [Table Column Labels](document-ast.tableColumnLabels) — Ordered list of column header strings. The number of entries sets the table's column count.
 - [Tag Value](wire-form.tagValue) — The discriminator value selecting this variant. Unique within the Union.
 - [Target Value](core-owl.targetValue) — The literal value of a negative DatatypeProperty assertion. Mirrors \`owl:targetValue\`.
 - [Text](look.text) — Literal footer text (license info, copyright). One of the few places in the look vocabulary where a literal string is appropriate — there's no canonical…
-- [Text](protocols.text) — The normative text of the rule. May embed \[\[reference\]\] links to the Kanonak resources the rule governs.
+- [Text](protocols.text) — The normative text of the rule. May embed \[<!-- -->\[reference\]\] links to the Kanonak resources the rule governs.
 - [Text](document-ast.text) — The raw character data of a Text inline.
 - [Text](look-tokens.text) — Primary text color. CSS color.
 - [Text URL](core-spdx.textUrl) — URLs of the licence or exception text, as SPDX records them (its \`seeAlso\`). Named distinctly because rdfs.seeAlso is a resource reference, and these are…
@@ -187,7 +187,7 @@ The class of datatype properties that relate individuals to data values
 - [Transitive](look.transitive) — When true, an instance-gathering band includes instances of subclasses (the transitive subclass closure), not only resources typed exactly as the named class.…
 - [Updated On](media-type.updatedOn) — The date the registration was last updated, where the registry records one.
 - [Upper Path](look.upperPath) — Optional \`/\`-separated path to a per-point upper bound, paired with lowerPath to shade an envelope on the trajectory chart. Example:…
-- [URL](link.url) — The destination the link points to. An external URL lives here; never inside a \[\[reference\]\] placeholder, which resolves only Kanonak resources.
+- [URL](link.url) — The destination the link points to. An external URL lives here; never inside a \[<!-- -->\[reference\]\] placeholder, which resolves only Kanonak resources.
 - [URL](core-spdx.url) — Canonical URL to the full license text.
 - [Value](protocols.value) — A short, exact LITERAL demonstrated by the example — a single snippet kept verbatim and machine-readable (extractable, testable). Rendered as plain…
 - [Value Label](look.valueLabel) — Optional short prefix shown before each series' value in the trajectory chart legend (e.g. "μ" to render "μ=0.74"). Domain-specific framing the publisher…

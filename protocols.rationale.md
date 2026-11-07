@@ -2,7 +2,7 @@
 
 # Rationale
 
-The reasoning behind the rule. May embed \[\[reference\]\] links to related resources and to the prior art it draws on.
+The reasoning behind the rule. May embed \[<!-- -->\[reference\]\] links to related resources and to the prior art it draws on.
 
 [Datatype Property](core-owl.~DatatypeProperty)
 

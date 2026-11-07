@@ -36,7 +36,7 @@ The class of RDF datatypes
 - [Positive Integer](core-xsd.positiveInteger) — The datatype representing integers greater than zero (1, 2, 3, ...)
 - [Short](core-xsd.short) — The short datatype represents 16-bit signed integer values
 - [String](core-xsd.string) — The string datatype represents character strings in XML
-- [Substitutable String](core-prose.~SubstitutableString) — A string that may embed \[\[reference\]\] placeholders. Each placeholder names a Kanonak resource resolved through the containing document's import closure - bare…
+- [Substitutable String](core-prose.~SubstitutableString) — A string that may embed \[<!-- -->\[reference\]\] placeholders. Each placeholder names a Kanonak resource resolved through the containing document's import closure - bare…
 - [Time](core-xsd.time) — The time datatype represents instants of time that recur every day
 - [Unsigned Byte](core-xsd.unsignedByte) — The unsignedByte datatype represents 8-bit unsigned integer values
 - [Unsigned Int](core-xsd.unsignedInt) — The unsignedInt datatype represents 32-bit unsigned integer values

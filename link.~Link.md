@@ -12,7 +12,7 @@ An outbound web link: a url plus a human label (rdfs.label) and an optional desc
 
 ### ← Domain
 
-- [URL](link.url) — The destination the link points to. An external URL lives here; never inside a \[\[reference\]\] placeholder, which resolves only Kanonak resources.
+- [URL](link.url) — The destination the link points to. An external URL lives here; never inside a \[<!-- -->\[reference\]\] placeholder, which resolves only Kanonak resources.
 
 ### ← Range
 

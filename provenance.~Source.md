@@ -2,7 +2,7 @@
 
 # Source
 
-A citeable piece of prior art that a Kanonak resource builds on or responds to - an external standard, an existing implementation, or a design discussion. A Source's display name and description use the conventional rdfs.label / rdfs.comment (and the universal documentation property for long-form prose); sourceUrl is the external URL where it can be read. The typed citation properties (buildsOn, informedBy, divergesFrom, conformsTo) point at it to record why it influenced the citing resource. External links live in sourceUrl, never inside a \[\[reference\]\] placeholder - those resolve Kanonak resources through the import closure, not URLs.
+A citeable piece of prior art that a Kanonak resource builds on or responds to - an external standard, an existing implementation, or a design discussion. A Source's display name and description use the conventional rdfs.label / rdfs.comment (and the universal documentation property for long-form prose); sourceUrl is the external URL where it can be read. The typed citation properties (buildsOn, informedBy, divergesFrom, conformsTo) point at it to record why it influenced the citing resource. External links live in sourceUrl, never inside a \[<!-- -->\[reference\]\] placeholder - those resolve Kanonak resources through the import closure, not URLs.
 
 [Class](core-rdf.~Class)
 
@@ -14,7 +14,7 @@ A citeable piece of prior art that a Kanonak resource builds on or responds to -
 
 - [Source Date](provenance.sourceDate) — ISO date (yyyy-mm-dd) on which the source was published or last relevant.
 - [Source Digest](code-lists.sourceDigest) — The digest of the exact source bytes the entries were projected from, in the same \`sha256:\` form the lock file uses, so the projection can be verified and…
-- [Source URL](provenance.sourceUrl) — The canonical external URL where the source can be read. External links belong here; \[\[reference\]\] placeholders in prose resolve only Kanonak resources and…
+- [Source URL](provenance.sourceUrl) — The canonical external URL where the source can be read. External links belong here; \[<!-- -->\[reference\]\] placeholders in prose resolve only Kanonak resources and…
 - [Source Version](code-lists.sourceVersion) — The source's own version marker, verbatim — a registry file date, a list version number. The package version is derived from the first source's publication…
 
 ### ← Range

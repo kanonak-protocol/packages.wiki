@@ -2,7 +2,7 @@
 
 # Text
 
-The normative text of the rule. May embed \[\[reference\]\] links to the Kanonak resources the rule governs.
+The normative text of the rule. May embed \[<!-- -->\[reference\]\] links to the Kanonak resources the rule governs.
 
 [Datatype Property](core-owl.~DatatypeProperty)
 

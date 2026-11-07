@@ -2,7 +2,7 @@
 
 # Render HTML
 
-Render the value to HTML, with \[\[references\]\] as \<a\> links.
+Render the value to HTML, with \[<!-- -->\[references\]\] as \<a\> links.
 
 [Render Format](transformations.~RenderFormat)
 

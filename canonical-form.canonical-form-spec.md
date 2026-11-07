@@ -56,7 +56,7 @@ distinct.
 
 | Text | Rationale |
 | --- | --- |
-| A typed literal MUST canonicalize to its carrier tag plus the canonical lexical form of its value. Two literals are identical iff BOTH carrier and canonical lexical are equal. | The platform deliberately models distinct datatypes (\[\[xsd.decimal\]\] vs \[\[xsd.integer\]\]); identity must preserve that distinction, or two semantically-different resources would share a content address. |
+| A typed literal MUST canonicalize to its carrier tag plus the canonical lexical form of its value. Two literals are identical iff BOTH carrier and canonical lexical are equal. | The platform deliberately models distinct datatypes (\[<!-- -->\[xsd.decimal\]\] vs \[<!-- -->\[xsd.integer\]\]); identity must preserve that distinction, or two semantically-different resources would share a content address. |
 
 ##### decimal-vs-integer
 
@@ -84,7 +84,7 @@ routing is an authored URI contract, not derived from the graph.
 
 | Text | Rationale |
 | --- | --- |
-| Every derived/restricted datatype MUST route to its base value space's carrier, so a restricted subtype never diverges from its base on the same value. Datatypes outside the carrier set are NOT guessed into a carrier — their values are kept as raw tokens. | If \[\[xsd.long\]\] fell to a raw-token tier while \[\[xsd.integer\]\] was value-canonical, \`long "0100"\` and \`integer "100"\` would hash differently — divergence on the integer surface that generated SDKs (emitting precise sized integers) would hit immediately. |
+| Every derived/restricted datatype MUST route to its base value space's carrier, so a restricted subtype never diverges from its base on the same value. Datatypes outside the carrier set are NOT guessed into a carrier — their values are kept as raw tokens. | If \[<!-- -->\[xsd.long\]\] fell to a raw-token tier while \[<!-- -->\[xsd.integer\]\] was value-canonical, \`long "0100"\` and \`integer "100"\` would hash differently — divergence on the integer surface that generated SDKs (emitting precise sized integers) would hit immediately. |
 
 <!-- LookRenderer.Details: no properties -->
 
@@ -139,7 +139,7 @@ canonical padding, no line breaks).
 
 | Text | Rationale |
 | --- | --- |
-| A scalar's datatype MUST be taken from its property's resolved \[\[rdfs.range\]\], not inferred from the value's textual shape. A value with no resolvable datatype carries no carrier and canonicalizes as its raw token (the open-world tier) — it is never guessed into a datatype. | Type-by-range is what lets the ontology own datatypes; guessing from shape (is "5" an int or a string?) reintroduces exactly the per-implementation divergence the canonical form exists to remove. |
+| A scalar's datatype MUST be taken from its property's resolved \[<!-- -->\[rdfs.range\]\], not inferred from the value's textual shape. A value with no resolvable datatype carries no carrier and canonicalizes as its raw token (the open-world tier) — it is never guessed into a datatype. | Type-by-range is what lets the ontology own datatypes; guessing from shape (is "5" an int or a string?) reintroduces exactly the per-implementation divergence the canonical form exists to remove. |
 | A dateTime, date or time MUST be a value XSD 1.1 Part 2 accepts, on the proleptic Gregorian calendar with a year 0: a month from 01 to 12, a day the month has in that year, no 60th second, 24:00:00 only exactly and as the first instant of the next day, and an offset of at most 14:00 either way. Any other is refused, never rolled into a neighbouring value. A dateTime with an offset is shifted to UTC, carrying into a year of any length. | Left to each language's calendar library, the same lexical was hashed as a rolled date in one port and refused in another, and a long year crashed a third. A refused value has no content address; a rolled one has the address of an instant nobody wrote. |
 
 ##### xsd-temporal-values

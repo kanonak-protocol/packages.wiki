@@ -23,7 +23,7 @@ Abstract base for the canonical "shape over a class" primitive of the protocol. 
 
 ### ← Subclass Of
 
-- [View](look.~View) — Abstract base for the four look view types — ResourceView, PackageView, PublisherView, SemanticSvg. A look view is the VISUAL specialization of \[\[view.View\]\]:…
+- [View](look.~View) — Abstract base for the four look view types — ResourceView, PackageView, PublisherView, SemanticSvg. A look view is the VISUAL specialization of \[<!-- -->\[view.View\]\]:…
 
 ---
 

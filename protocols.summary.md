@@ -2,7 +2,7 @@
 
 # Summary
 
-Brief description of what this convention covers. May embed \[\[reference\]\] links to related Kanonak resources.
+Brief description of what this convention covers. May embed \[<!-- -->\[reference\]\] links to related Kanonak resources.
 
 [Datatype Property](core-owl.~DatatypeProperty)
 

@@ -17,7 +17,7 @@ A named grouping of rules and examples covering one aspect of a protocol
 - [Has Recommended Rule](protocols.hasRecommendedRule) — A recommended rule (SHOULD) that is part of this convention
 - [Has Required Rule](protocols.hasRequiredRule) — A required rule (MUST) that is part of this convention
 - [Has Valid Example](protocols.hasValidExample) — A valid example illustrating conformance to this convention
-- [Summary](protocols.summary) — Brief description of what this convention covers. May embed \[\[reference\]\] links to related Kanonak resources.
+- [Summary](protocols.summary) — Brief description of what this convention covers. May embed \[<!-- -->\[reference\]\] links to related Kanonak resources.
 
 ### ← Range
 

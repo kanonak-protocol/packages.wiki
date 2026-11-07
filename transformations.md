@@ -154,9 +154,9 @@
 - [Rename Entry](transformations.~RenameEntry) — A single AST-key → emitted-key rename pair.
 - [Render Format](transformations.renderFormat)
 - [Render Format](transformations.~RenderFormat) — Discriminator vocabulary for the RenderMarkdown expression.
-- [Render HTML](transformations.render-html) — Render the value to HTML, with \[\[references\]\] as \<a\> links.
+- [Render HTML](transformations.render-html) — Render the value to HTML, with \[<!-- -->\[references\]\] as \<a\> links.
 - [Render Markdown](transformations.~RenderMarkdown) — Reads a core-prose datatype value (Markdown / SubstitutableString) off the subject yielded by \`renderSource\`, by the property \`renderProp\`. Substitutes every…
-- [Render Markdown](transformations.render-markdown) — Keep the value as CommonMark, rewriting \[\[references\]\] to \[label\](url) canonical-URL links.
+- [Render Markdown](transformations.render-markdown) — Keep the value as CommonMark, rewriting \[<!-- -->\[references\]\] to \[label\](url) canonical-URL links.
 - [Render Property](transformations.renderProp)
 - [Render Source](transformations.renderSource)
 - [Requires](transformations.requires) — Properties that must each resolve to a non-empty value on a matching instance. Subjects missing any required property are silently skipped — they do not match.…

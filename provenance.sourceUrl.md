@@ -2,7 +2,7 @@
 
 # Source URL
 
-The canonical external URL where the source can be read. External links belong here; \[\[reference\]\] placeholders in prose resolve only Kanonak resources and must not carry raw URLs.
+The canonical external URL where the source can be read. External links belong here; \[<!-- -->\[reference\]\] placeholders in prose resolve only Kanonak resources and must not carry raw URLs.
 
 [Datatype Property](core-owl.~DatatypeProperty)
 

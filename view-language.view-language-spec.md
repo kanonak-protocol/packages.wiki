@@ -88,8 +88,8 @@ attachment rather than an authored `bind`. The visual path is the
 
 | Text | Rationale |
 | --- | --- |
-| A data \[\[v.View\]\] MUST express its output through \[\[v.projections\]\] and MUST NOT carry \`look.bands\`; a visual look view MUST express its output through \`look.bands\` and MUST NOT carry \[\[v.projections\]\] or \[\[v.produces\]\]. One View serves one intent. | The two specializations share the \`view.View\` base and its \`bind\`/path-validation machinery, but their output surfaces are disjoint: projections compute addressable data cells, bands render regions. Mixing them in one View is the "menu of options" confusion this convention exists to remove — an authoring tool, or an agent, picks the surface from the intent and never has both in play. |
-| Author a data \[\[v.View\]\] (the subject of this guide) only when the goal is a computed, addressable RESULT. When the goal is presenting a resource, author a visual look view per \`kanonak.org/look-conventions\` instead — do not reach for \`v.projections\`. | Routing by intent at the very first step is what gives an agent one way in. The most common confusion is treating a page layout as a query (or vice versa); naming the fork up front, with one canonical home per branch, prevents it. |
+| A data \[<!-- -->\[v.View\]\] MUST express its output through \[<!-- -->\[v.projections\]\] and MUST NOT carry \`look.bands\`; a visual look view MUST express its output through \`look.bands\` and MUST NOT carry \[<!-- -->\[v.projections\]\] or \[<!-- -->\[v.produces\]\]. One View serves one intent. | The two specializations share the \`view.View\` base and its \`bind\`/path-validation machinery, but their output surfaces are disjoint: projections compute addressable data cells, bands render regions. Mixing them in one View is the "menu of options" confusion this convention exists to remove — an authoring tool, or an agent, picks the surface from the intent and never has both in play. |
+| Author a data \[<!-- -->\[v.View\]\] (the subject of this guide) only when the goal is a computed, addressable RESULT. When the goal is presenting a resource, author a visual look view per \`kanonak.org/look-conventions\` instead — do not reach for \`v.projections\`. | Routing by intent at the very first step is what gives an agent one way in. The most common confusion is treating a page layout as a query (or vice versa); naming the fork up front, with one canonical home per branch, prevents it. |
 
 ##### intent-routing
 
@@ -118,13 +118,13 @@ rather than merely echo it: you read `Author` and emit `AuthorSummary`.
 
 | Text | Rationale |
 | --- | --- |
-| A data \[\[v.View\]\] — one authored standalone and RUN as a query (the subject of this guide) — MUST declare a \[\[v.bind\]\] class. It is the context every \[\[v.value\]\] expression is evaluated against; without it the View has nothing to project from. (A VISUAL look view does not author \`bind\`: its context is the class its \`deriv.look\` is attached to — see the Pick Your View by Intent convention. That is the only case where \`bind\` is omitted.) | The bound class is the data View's domain of discourse. The validator resolves every projection path against it, so a missing bind would leave every path uncheckable — the opposite of the protocol's no-magic-strings guarantee. A look view sidesteps this because the attachment supplies the same context; \`view.bind\` is therefore optional ONLY when supplied contextually that way, never for a standalone query View. |
+| A data \[<!-- -->\[v.View\]\] — one authored standalone and RUN as a query (the subject of this guide) — MUST declare a \[<!-- -->\[v.bind\]\] class. It is the context every \[<!-- -->\[v.value\]\] expression is evaluated against; without it the View has nothing to project from. (A VISUAL look view does not author \`bind\`: its context is the class its \`deriv.look\` is attached to — see the Pick Your View by Intent convention. That is the only case where \`bind\` is omitted.) | The bound class is the data View's domain of discourse. The validator resolves every projection path against it, so a missing bind would leave every path uncheckable — the opposite of the protocol's no-magic-strings guarantee. A look view sidesteps this because the attachment supplies the same context; \`view.bind\` is therefore optional ONLY when supplied contextually that way, never for a standalone query View. |
 
 **Has Recommended Rule**
 
 | Text | Rationale |
 | --- | --- |
-| A reshaping View SHOULD declare a \[\[v.produces\]\] class that is defined at design time, in the same durable package as the View, with its own properties — never a class synthesized at runtime inside the result. | Presentation binds to classes at design time. A \[\[deriv.look\]\] declaration — for example a \[\[look.ResourceView\]\] — names \*a class\* and \*its properties\*. You cannot attach a look to a class that only exists once a query has run. So if a View's result is meant to be aggregated and visualized, its output class must exist ahead of time for the styling to bind to. This mirrors how search results are typed by design-time classes and styled through look. |
+| A reshaping View SHOULD declare a \[<!-- -->\[v.produces\]\] class that is defined at design time, in the same durable package as the View, with its own properties — never a class synthesized at runtime inside the result. | Presentation binds to classes at design time. A \[<!-- -->\[deriv.look\]\] declaration — for example a \[<!-- -->\[look.ResourceView\]\] — names \*a class\* and \*its properties\*. You cannot attach a look to a class that only exists once a query has run. So if a View's result is meant to be aggregated and visualized, its output class must exist ahead of time for the styling to bind to. This mirrors how search results are typed by design-time classes and styled through look. |
 
 ##### bind-and-produces
 
@@ -154,8 +154,8 @@ the object model — never a free-text column name.
 
 | Text | Rationale |
 | --- | --- |
-| Every property a \[\[v.value\]\] reads MUST be in scope for the View's \[\[v.bind\]\] class (the class, an ancestor, or rdfs.Resource), with the context advancing through each \[\[tx.Traverse\]\] step's range. | A path that reads a property the bound class does not have would silently yield nothing at materialization time. Validating it against \`bind\` turns that into an authoring-time error instead of a quietly empty result. |
-| A projection's \[\[v.as\]\] property MUST have a domain that covers the View's \[\[v.produces\]\] class. Reuse an existing property where one fits, or define a new one in the View's package with proper domain and range. | The result instance is typed by \`produces\`, so the predicate it carries must be one \`produces\` instances can legally hold. Validating \`as\` against \`produces\` keeps the output graph resolvable and styleable rather than asserting foreign predicates. |
+| Every property a \[<!-- -->\[v.value\]\] reads MUST be in scope for the View's \[<!-- -->\[v.bind\]\] class (the class, an ancestor, or rdfs.Resource), with the context advancing through each \[<!-- -->\[tx.Traverse\]\] step's range. | A path that reads a property the bound class does not have would silently yield nothing at materialization time. Validating it against \`bind\` turns that into an authoring-time error instead of a quietly empty result. |
+| A projection's \[<!-- -->\[v.as\]\] property MUST have a domain that covers the View's \[<!-- -->\[v.produces\]\] class. Reuse an existing property where one fits, or define a new one in the View's package with proper domain and range. | The result instance is typed by \`produces\`, so the predicate it carries must be one \`produces\` instances can legally hold. Validating \`as\` against \`produces\` keeps the output graph resolvable and styleable rather than asserting foreign predicates. |
 
 ##### multi-step-path
 
@@ -184,7 +184,7 @@ a separate constraint grammar.
 
 | Text | Rationale |
 | --- | --- |
-| Each \[\[v.where\]\] predicate SHOULD be an expression that yields a boolean, read against the bound \`input\` instance. | Predicates are the selection filter; a non-boolean predicate has no clear keep-or-drop meaning. Reusing \[\[tx.Expression\]\] keeps one language for both projection and filtering. |
+| Each \[<!-- -->\[v.where\]\] predicate SHOULD be an expression that yields a boolean, read against the bound \`input\` instance. | Predicates are the selection filter; a non-boolean predicate has no clear keep-or-drop meaning. Reusing \[<!-- -->\[tx.Expression\]\] keeps one language for both projection and filtering. |
 
 ##### featured-only
 
@@ -208,7 +208,7 @@ matters lives in what the result points at.
 
 | Text | Rationale |
 | --- | --- |
-| Each result instance MUST be typed by the View's \[\[v.produces\]\] class and MUST carry a \[\[v.derivedFrom\]\] reference to the stable input instance it was derived from. | Typing rows by \`produces\` is what makes the result recognizable and styleable; \`derivedFrom\` keeps the result a set of references into the authoritative data rather than a detached copy that can drift. |
+| Each result instance MUST be typed by the View's \[<!-- -->\[v.produces\]\] class and MUST carry a \[<!-- -->\[v.derivedFrom\]\] reference to the stable input instance it was derived from. | Typing rows by \`produces\` is what makes the result recognizable and styleable; \`derivedFrom\` keeps the result a set of references into the authoritative data rather than a detached copy that can drift. |
 
 ##### author-summary-result
 
@@ -231,7 +231,7 @@ hash never has to be parsed as part of an address. Provenance such as
 
 | Text | Rationale |
 | --- | --- |
-| A \[\[ck.EphemeralPackage\]\] MUST NOT declare a version, and MUST record its \[\[ck.contentHash\]\] over its body only — never including the header or provenance fields. | Ephemerality is explicit via the type, not inferred from a missing version. Hashing the body alone — excluding \[\[ck.resolvedAt\]\] and the package's own name — is what makes identity deterministic: the same View over the same data yields the same hash, so identical results dedupe and cache cleanly even when produced at different times. |
+| A \[<!-- -->\[ck.EphemeralPackage\]\] MUST NOT declare a version, and MUST record its \[<!-- -->\[ck.contentHash\]\] over its body only — never including the header or provenance fields. | Ephemerality is explicit via the type, not inferred from a missing version. Hashing the body alone — excluding \[<!-- -->\[ck.resolvedAt\]\] and the package's own name — is what makes identity deterministic: the same View over the same data yields the same hash, so identical results dedupe and cache cleanly even when produced at different times. |
 
 ##### identity-fields
 
@@ -254,7 +254,7 @@ styling it through whatever look the produces class declares.
 
 | Text | Rationale |
 | --- | --- |
-| A \[\[ck.EphemeralPackage\]\] MUST import every package whose terms its body references, so the result is resolvable on its own. | Self-description through the import closure is what lets a result cross a system boundary with no prior schema agreement — the receiver resolves the shape from the imports rather than negotiating it out of band. |
+| A \[<!-- -->\[ck.EphemeralPackage\]\] MUST import every package whose terms its body references, so the result is resolvable on its own. | Self-description through the import closure is what lets a result cross a system boundary with no prior schema agreement — the receiver resolves the shape from the imports rather than negotiating it out of band. |
 
 <!-- LookRenderer.Details: no properties -->
 

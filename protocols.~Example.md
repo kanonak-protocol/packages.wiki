@@ -12,7 +12,7 @@ A concrete example illustrating a convention
 
 ### ← Domain
 
-- [Description](protocols.description) — Explanation of what the example demonstrates. May embed \[\[reference\]\] links to related Kanonak resources.
+- [Description](protocols.description) — Explanation of what the example demonstrates. May embed \[<!-- -->\[reference\]\] links to related Kanonak resources.
 - [Example Body](protocols.body) — The worked example as Markdown. Use a fenced code block (\`\`\`yaml, \`\`\`ts, …) so the code is syntax-highlighted, and interleave prose, lists, and multiple blocks…
 - [Value](protocols.value) — A short, exact LITERAL demonstrated by the example — a single snippet kept verbatim and machine-readable (extractable, testable). Rendered as plain…
 

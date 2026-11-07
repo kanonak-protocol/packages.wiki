@@ -2,7 +2,7 @@
 
 # Consequences
 
-What follows from the decision - the trade-offs accepted and the obligations it creates. May embed \[\[reference\]\] links.
+What follows from the decision - the trade-offs accepted and the obligations it creates. May embed \[<!-- -->\[reference\]\] links.
 
 [Datatype Property](core-owl.~DatatypeProperty)
 

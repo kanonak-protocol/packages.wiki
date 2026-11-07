@@ -2,7 +2,7 @@
 
 # Alternatives Considered
 
-The options that were weighed and set aside, and why. May embed \[\[reference\]\] links.
+The options that were weighed and set aside, and why. May embed \[<!-- -->\[reference\]\] links.
 
 [Datatype Property](core-owl.~DatatypeProperty)
 

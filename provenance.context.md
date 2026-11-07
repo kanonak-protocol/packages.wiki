@@ -2,7 +2,7 @@
 
 # Context
 
-The situation and forces that made the decision necessary. May embed \[\[reference\]\] links.
+The situation and forces that made the decision necessary. May embed \[<!-- -->\[reference\]\] links.
 
 [Datatype Property](core-owl.~DatatypeProperty)
 
