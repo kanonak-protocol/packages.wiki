@@ -10,7 +10,7 @@ A Kanonak ontology is built from three kinds of resource, and good
 modeling starts with knowing which one you are creating:
 
 - a **class** ([Class](core-rdf.~Class)) — a *kind* of thing, a contract its
-  instances satisfy (`Person`, `Invoice`, `OperationCategory`);
+  instances satisfy (`Person`, `Invoice`, `InvoiceStatus`);
 - a **property** ([Datatype Property](core-owl.~DatatypeProperty) or [Object Property](core-owl.~ObjectProperty)) —
   a relationship from a subject to a value, scoped by its
   [Domain](core-rdf.domain) and [Range](core-rdf.range);
@@ -40,7 +40,7 @@ A RELATIONSHIP or attribute of a class
 
 A specific INSTANCE
    -> an INDIVIDUAL.  type: <SomeClass>.
-      Is it a fixed, named member of the model (a category, a status)?
+      Is it a fixed, named member of the model (a status, a currency)?
         -> mark the class owl.oneOf -> it is an ENUMERATION (schema).
            See "Enumerations vs Data Individuals".
       Is it content that changes over time (a record, a row, a snapshot)?
@@ -86,14 +86,22 @@ what properties its instances may carry (via each property's
 [Domain](core-rdf.domain)). A property is first-class — it has its own URI, a
 domain, and a range — not a field buried in a class. An individual is
 an instance typed by a class. Name classes as singular nouns
-(`Invoice`, not `Invoices`); name properties as the relationship they
-express (`hasAuthor`, `publishedOn`).
+(`Invoice`, not `Invoices`), for what one instance is, with no `Type`,
+`Class`, `Category` or `Kind` appended (`PaymentMethod`, not
+`PaymentMethodType`); name properties as the relationship they express
+(`hasAuthor`, `publishedOn`).
 
 **Has Required Rule**
 
 | Text | Rationale |
 | --- | --- |
 | A property MUST be declared as its own resource with a \[<!-- -->\[rdfs.domain\]\] and \[<!-- -->\[rdfs.range\]\], not implied by appearing on an instance. The domain says which class(es) the property applies to; the range says what its values are. A property with no domain (and no \[<!-- -->\[sh.NodeShape\]\] attaching it via \[<!-- -->\[sh.property\]\] / \[<!-- -->\[sh.path\]\]) attaches to no class at all. | First-class properties are what make the graph self-describing and validatable: a tool can ask "what may a Person carry?" and resolve it through domains, rather than discovering fields by scanning instances. It is also what lets one property be shared and refined across classes. The corollary is a quiet footgun: a property with no domain belongs to nothing — it is invisible to every consumer that asks what a class carries, and silently absent from the contract, even though the property resource itself is valid. Attach every property to a class. |
+
+**Has Recommended Rule**
+
+| Text | Rationale |
+| --- | --- |
+| A class SHOULD be named for what one of its instances is, without \`Type\`, \`Class\`, \`Category\` or \`Kind\` appended: \`PaymentMethod\`, not \`PaymentMethodType\`, since a card is a payment method. A word that belongs to the name a standard or the domain gives the thing is not appended, and stays: RDF's \[<!-- -->\[rdfs.Class\]\], SHACL's \[<!-- -->\[sh.NodeKind\]\], RFC 6838's media type. | Being a class is what the declaration's \[<!-- -->\[rdfs.Class\]\] already says, so a suffix that says it again adds nothing, and misnames every instance: a card is not a payment method type. Read the name in the sentence "an instance is a ..." in the domain's own words. A suffix often marks a class that sorts the instances of another, as \`AccountKind\` beside \`Account\` would. Then each kind is a subclass of \`Account\`, or the class takes the name of what each member is. |
 
 ##### Class with Properties
 
@@ -112,6 +120,37 @@ employer:
 ```
 
 `Person` is the kind; `fullName` carries a literal value, `employer` references another resource. Both properties name their domain and range explicitly.
+
+<!-- LookRenderer.Details: no properties -->
+
+##### Class Named for Its Instances
+
+```yaml
+PaymentMethod:
+  type: rdfs.Class
+  owl.oneOf: [ card, bank-transfer ]
+card:          { type: PaymentMethod, rdfs.label: Card }
+bank-transfer: { type: PaymentMethod, rdfs.label: Bank Transfer }
+MediaType:
+  type: rdfs.Class
+  rdfs.comment: A media type, as RFC 6838 names it.
+```
+
+A card is a payment method, so the class is `PaymentMethod`. `MediaType` keeps its last word, since "media type" is the name RFC 6838 gives the thing, not a suffix added to say it is a class.
+
+<!-- LookRenderer.Details: no properties -->
+
+##### Suffix Restating the Class
+
+```yaml
+PaymentMethodType:             # WRONG: "Type" says again that it is a class
+  type: rdfs.Class
+  owl.oneOf: [ card, bank-transfer ]
+card:          { type: PaymentMethodType, rdfs.label: Card }
+bank-transfer: { type: PaymentMethodType, rdfs.label: Bank Transfer }
+```
+
+Avoid — a card is a payment method, not a payment method type. The same holds for `Class`, `Category` and `Kind` appended. Name the class `PaymentMethod`, and each member reads as what it is.
 
 <!-- LookRenderer.Details: no properties -->
 
@@ -305,8 +344,8 @@ Invalid — `C` inherits two distinct `code` properties with incompatible ranges
 Individuals fall into two groups that look identical in the graph — both
 are instances of a class — so the protocol tells them apart only by an
 **explicit marker**, never by a heuristic. A **closed set of named
-members** that is part of the model (a fixed list of categories,
-statuses, operation kinds) is an **enumeration**: mark the class with
+members** that is part of the model (a fixed list of statuses,
+currencies, payment methods) is an **enumeration**: mark the class with
 [One Of](core-owl.oneOf) listing exactly its individuals. A **closed set of literal
 values** allowed on one property is a property enumeration: constrain
 the property with [In](core-shacl.in) (see the shapes convention). Everything
@@ -327,15 +366,15 @@ are invisible, and there is no way to tell one member from another.
 ##### Closed Enumeration
 
 ```yaml
-OperationCategory:
+InvoiceStatus:
   type: rdfs.Class
-  owl.oneOf: [ FileOperations, ShellOperations, NetworkOperations ]
-FileOperations:    { type: OperationCategory, rdfs.label: File Operations }
-ShellOperations:   { type: OperationCategory, rdfs.label: Shell Operations }
-NetworkOperations: { type: OperationCategory, rdfs.label: Network Operations }
+  owl.oneOf: [ draft, issued, paid ]
+draft:  { type: InvoiceStatus, rdfs.label: Draft }
+issued: { type: InvoiceStatus, rdfs.label: Issued }
+paid:   { type: InvoiceStatus, rdfs.label: Paid }
 ```
 
-`OperationCategory` is a closed enumeration of exactly three named individuals — part of the schema. Each member is a resource with its own label and URI.
+`InvoiceStatus` is a closed enumeration of exactly three named individuals — part of the schema. Each member is a resource with its own label and URI.
 
 <!-- LookRenderer.Details: no properties -->
 
@@ -347,7 +386,7 @@ Server:
   owl.oneOf: [ prod-server-1, prod-server-2 ]   # WRONG: these are data
 ```
 
-Avoid — servers are operational data that change over time, not a fixed part of the model. Leave `Server` unmarked and let its instances be data. Reserve [One Of](core-owl.oneOf) for genuinely fixed sets (statuses, categories, units).
+Avoid — servers are operational data that change over time, not a fixed part of the model. Leave `Server` unmarked and let its instances be data. Reserve [One Of](core-owl.oneOf) for genuinely fixed sets (statuses, currencies, units).
 
 <!-- LookRenderer.Details: no properties -->
 
@@ -494,4 +533,4 @@ Avoid — this parses and looks complete, but silently under-specifies on every 
 
 ---
 
-*Generated from kanonak.org/ontology-conventions@1.4.0/ontology-conventions-spec. Edit the package, not this page.*
+*Generated from kanonak.org/ontology-conventions@1.5.0/ontology-conventions-spec. Edit the package, not this page.*

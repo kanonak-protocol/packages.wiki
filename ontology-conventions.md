@@ -6,4 +6,4 @@ The canonical guide to MODELING a Kanonak ontology — how to choose between cla
 
 ---
 
-*Generated from kanonak.org/ontology-conventions@1.4.0. Edit the package, not this page.*
+*Generated from kanonak.org/ontology-conventions@1.5.0. Edit the package, not this page.*
