@@ -33,4 +33,4 @@ A target serialization format. Each named instance carries a \`backendUri\` that
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/OutputFormat. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/OutputFormat. Edit the package, not this page.*

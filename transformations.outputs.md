@@ -11,4 +11,4 @@ The set of OutputFormats this transformation can render. The runner rejects requ
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/outputs. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/outputs. Edit the package, not this page.*

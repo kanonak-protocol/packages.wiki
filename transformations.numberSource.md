@@ -11,4 +11,4 @@ Expression yielding the number to format.
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/numberSource. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/numberSource. Edit the package, not this page.*

@@ -11,4 +11,4 @@ Properties that must each resolve to a non-empty value on a matching instance. S
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/requires. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/requires. Edit the package, not this page.*

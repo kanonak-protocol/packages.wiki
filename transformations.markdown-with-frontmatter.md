@@ -16,4 +16,4 @@ Markdown body preceded by a YAML or TOML frontmatter block.
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/markdown-with-frontmatter. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/markdown-with-frontmatter. Edit the package, not this page.*

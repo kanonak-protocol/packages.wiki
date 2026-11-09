@@ -16,4 +16,4 @@ Yields the predicate of a statement as a ReferenceKanonak. Typically composed wi
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/StatementPredicate. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/StatementPredicate. Edit the package, not this page.*

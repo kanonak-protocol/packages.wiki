@@ -11,4 +11,4 @@ Expression yielding the statement whose predicate to extract. Typically a VarRef
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/predicateOf. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/predicateOf. Edit the package, not this page.*

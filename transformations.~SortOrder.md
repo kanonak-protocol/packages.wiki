@@ -21,4 +21,4 @@ Discriminator vocabulary for sort direction. Two named instances — ascending a
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/SortOrder. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/SortOrder. Edit the package, not this page.*

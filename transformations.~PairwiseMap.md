@@ -18,4 +18,4 @@ Ergonomic shortcut for the dominant \`WindowedMap windowSize: 2\` case. For a so
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/PairwiseMap. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/PairwiseMap. Edit the package, not this page.*

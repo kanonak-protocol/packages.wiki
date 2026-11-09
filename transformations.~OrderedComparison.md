@@ -21,4 +21,4 @@ Abstract intermediate. A two-operand boolean comparison whose ordering comes fro
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/OrderedComparison. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/OrderedComparison. Edit the package, not this page.*

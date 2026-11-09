@@ -8,7 +8,7 @@ The class of object properties that relate individuals to individuals
 
 - **Subclass Of:** [Property](core-rdf.~Property)
 
-## Instances (260)
+## Instances (263)
 
 - [Accumulate](transformations.accumulate) — Expression evaluated once per source element with \`stateVar\` and \`elementVar\` in scope. Its result is BOTH the value emitted at this position AND the next…
 - [All Values From](core-owl.allValuesFrom) — The property that determines the class that all values of a property must belong to
@@ -256,6 +256,9 @@ The class of object properties that relate individuals to individuals
 - [URI Package Of](transformations.uriPackageOf)
 - [URI Publisher Of](transformations.uriPublisherOf)
 - [URI Version Of](transformations.uriVersionOf)
+- [UUID Format](transformations.uuidFormat) — The text form the result is written in. Optional: \`canonical-uuid\` where it's absent.
+- [UUID Name](transformations.uuidName) — Expression yielding the name, a string, hashed as its UTF-8 bytes. Required.
+- [UUID Namespace](transformations.uuidNamespace) — Expression yielding the namespace: a UUID in canonical text, 32 hex digits in groups of 8, 4, 4, 4 and 12 joined by hyphens, in either case (RFC 9562, section…
 - [Value](transformations.value) — Numeric expression. Required.
 - [Value](document-ast.value) — The value of a StructuredEntry. May be a scalar, list, or nested map.
 - [Value](view.value) — The expression computing this Projection's value from the bound instance. Any \`tx.Expression\`; the bound instance is available as the \`input\` environment…

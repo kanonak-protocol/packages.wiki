@@ -17,4 +17,4 @@ Returns true when the string value of matchSource matches pattern, with XPath fn
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/Matches. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/Matches. Edit the package, not this page.*

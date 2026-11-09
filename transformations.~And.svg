@@ -41,5 +41,5 @@
   <circle cx="238" cy="238" r="22" fill="var(--kan-accent)"/>
 </g>
 <text x="200" y="236" text-anchor="middle" font-size="34" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-display)">And</text>
-<text x="200" y="374" text-anchor="middle" font-size="13" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">kanonak.org/transformations@3.20.0/And</text></g>
+<text x="200" y="374" text-anchor="middle" font-size="13" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">kanonak.org/transformations@3.21.0/And</text></g>
 </svg>

@@ -16,4 +16,4 @@ Returns the boolean negation of \`operand\`. Strict: if \`operand\` evaluates to
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/Not. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/Not. Edit the package, not this page.*

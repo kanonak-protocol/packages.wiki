@@ -11,4 +11,4 @@ Expression yielding the statement whose object value to render. Typically a VarR
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/valueOf. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/valueOf. Edit the package, not this page.*

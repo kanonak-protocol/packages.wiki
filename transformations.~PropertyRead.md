@@ -17,4 +17,4 @@ Reads the value of \`readProp\` off the subject yielded by \`readSource\`. A ref
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/PropertyRead. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/PropertyRead. Edit the package, not this page.*

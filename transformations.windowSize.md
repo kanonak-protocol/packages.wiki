@@ -11,4 +11,4 @@ Number of consecutive elements visible at each iteration. Required; must be a po
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/windowSize. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/windowSize. Edit the package, not this page.*

@@ -25,6 +25,7 @@
 - [By Name](transformations.byName) — Expression yielding a string — the predicate local name to match. Required.
 - [By Property](transformations.byProperty) — Reference to the Property whose value is read off each input as the sort key.
 - [Call Fragment](transformations.~CallFragment) — Invokes a named ExpressionFragment by URI reference.
+- [Canonical UUID](transformations.canonical-uuid) — The 36-character canonical text: 32 lower-case hex digits in groups of 8, 4, 4, 4 and 12, joined by hyphens (RFC 9562, section 4).
 - [Check Expr](transformations.checkExpr)
 - [Compare Left](transformations.compareLeft) — Left operand expression. Required.
 - [Compare Right](transformations.compareRight) — Right operand expression. Required.
@@ -67,6 +68,7 @@
 - [Greater Than](transformations.~GreaterThan) — Returns true when \`compareLeft \> compareRight\` numerically. Both operands must be numbers; mixed kinds or non-numeric operands return false. Use…
 - [Greater Than Or Equal](transformations.~GreaterThanOrEqual) — Returns true when \`compareLeft \>= compareRight\` numerically. Same operand semantics as \`GreaterThan\`.
 - [Haystack](transformations.haystack) — Expression yielding the list to search. Required.
+- [Hex UUID](transformations.hex-uuid) — The 32 lower-case hex digits alone, without hyphens, for a name that can't hold one, such as an identifier in code.
 - [HTML](transformations.html) — HTML serialization. Backend wraps RawBlock content directly.
 - [In Subject](transformations.inSubject) — Expression yielding a SubjectKanonak or EmbeddedKanonak whose statements will be searched. Required.
 - [Initial State](transformations.initialState) — Expression evaluated once at scan start to seed the running accumulator. The body's first iteration sees this value bound to \`stateVar\`. Required.
@@ -115,6 +117,7 @@
 - [Min](transformations.~Min) — Returns the smallest numeric element of \`source\`. Elements must be numeric. Empty source raises a runtime error (the minimum of the empty set is undefined;…
 - [Multiply](transformations.~Multiply) — Returns left \* right.
 - [Name](transformations.name) — Local name of the referenced transformation within its package.
+- [Name-Based UUID](transformations.~NameBasedUuid) — Yields the RFC 9562 version 5 UUID of a name under a namespace: SHA-1 over the namespace UUID's 16 bytes followed by the UTF-8 bytes of the name, with the…
 - [Needle](transformations.needle) — Expression yielding the value to search for. Required.
 - [Negate](transformations.~Negate) — Returns \`-value\` (unary negation).
 - [Norm Kind](transformations.normKind)
@@ -212,6 +215,10 @@
 - [URI Publisher Of](transformations.uriPublisherOf)
 - [URI Version](transformations.~UriVersion) — Yields the version segment of a URI-typed expression result as a \`M.m.p\` string. Returns the empty string when the source is versionless (an EntityUri or a…
 - [URI Version Of](transformations.uriVersionOf)
+- [UUID Format](transformations.uuidFormat) — The text form the result is written in. Optional: \`canonical-uuid\` where it's absent.
+- [UUID Format](transformations.~UuidFormat) — A text form a UUID is written in.
+- [UUID Name](transformations.uuidName) — Expression yielding the name, a string, hashed as its UTF-8 bytes. Required.
+- [UUID Namespace](transformations.uuidNamespace) — Expression yielding the namespace: a UUID in canonical text, 32 hex digits in groups of 8, 4, 4, 4 and 12 joined by hyphens, in either case (RFC 9562, section…
 - [Value](transformations.value) — Numeric expression. Required.
 - [Value Of](transformations.valueOf) — Expression yielding the statement whose object value to render. Typically a VarRef to the loop variable of an iteration over AllStatements.
 - [Var Name](transformations.varName)
@@ -227,4 +234,4 @@
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0. Edit the package, not this page.*

@@ -10,4 +10,4 @@ Returns left \* right.
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/Multiply. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/Multiply. Edit the package, not this page.*

@@ -10,4 +10,4 @@ Sort smallest-to-largest (or earliest-to-latest for date-typed properties).
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/ascending. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/ascending. Edit the package, not this page.*

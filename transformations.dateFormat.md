@@ -11,4 +11,4 @@ Named output format. Supported values: - \`iso-date\` → 2024-01-15 - \`iso-dat
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/dateFormat. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/dateFormat. Edit the package, not this page.*

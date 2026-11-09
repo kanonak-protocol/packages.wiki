@@ -11,4 +11,4 @@ Optional. Reference to a Property used to partition the matched input set for fa
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/partitionBy. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/partitionBy. Edit the package, not this page.*

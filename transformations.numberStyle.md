@@ -11,4 +11,4 @@ The presentation style. Orthogonal to fractionDigits, so any style composes with
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/numberStyle. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/numberStyle. Edit the package, not this page.*

@@ -10,4 +10,4 @@ Keep the value as CommonMark, rewriting \[<!-- -->\[references\]\] to \[label\](
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/render-markdown. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/render-markdown. Edit the package, not this page.*

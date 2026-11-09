@@ -11,4 +11,4 @@ The owl.TransitiveProperty whose transitive closure defines the ordering this co
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/viaProperty. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/viaProperty. Edit the package, not this page.*

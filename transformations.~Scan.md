@@ -19,4 +19,4 @@ Running-aggregation iterator. For a source \`\[s\_0, s\_1, …, s\_{n-1}\]\`, ev
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/Scan. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/Scan. Edit the package, not this page.*

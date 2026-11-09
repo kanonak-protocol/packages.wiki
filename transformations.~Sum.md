@@ -10,4 +10,4 @@ Returns the numeric sum of \`source\` elements. Elements must be numeric (xsd:in
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/Sum. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/Sum. Edit the package, not this page.*

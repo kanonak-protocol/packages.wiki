@@ -16,4 +16,4 @@ CSS stylesheet output. The backend walks docast.Document.children for the first 
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/stylesheet. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/stylesheet. Edit the package, not this page.*

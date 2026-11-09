@@ -10,4 +10,4 @@ Returns the absolute value of \`value\`. Unblocks the magnitude- vs-threshold pa
 
 ---
 
-*Generated from kanonak.org/transformations@3.20.0/Abs. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.21.0/Abs. Edit the package, not this page.*
