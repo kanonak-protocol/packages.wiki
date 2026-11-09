@@ -11,4 +11,4 @@ The **Kanonak Protocol** is an open protocol for defining, versioning, and shari
 
 ---
 
-*Generated from kanonak.org/kanonak-protocol@4.13.0. Edit the package, not this page.*
+*Generated from kanonak.org/kanonak-protocol@4.14.0. Edit the package, not this page.*

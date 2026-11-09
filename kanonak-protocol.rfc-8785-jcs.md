@@ -11,4 +11,4 @@ A deterministic serialization of JSON data so that independent implementations p
 
 ---
 
-*Generated from kanonak.org/kanonak-protocol@4.13.0/rfc-8785-jcs. Edit the package, not this page.*
+*Generated from kanonak.org/kanonak-protocol@4.14.0/rfc-8785-jcs. Edit the package, not this page.*

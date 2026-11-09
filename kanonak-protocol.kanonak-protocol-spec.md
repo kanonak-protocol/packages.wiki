@@ -857,7 +857,7 @@ Rules for resolving entity references across namespaces, including shadowing and
 
 | Text | Rationale |
 | --- | --- |
-| An ObjectProperty value SHOULD reference a resource of the property's range: one of the resource's declared types SHOULD be the range, a subclass of it, or a subclass of a member of the range's owl:unionOf. rdfs:Resource admits any resource, a range that is rdf:List or rdfs:Container describes the collection rather than its members, and an untyped resource takes its type from the range. | The range defines what values are valid for a property (property-range-required-rule), and an embedded value is already held to it (embedded-type-must-narrow-range-rule). A reference to a resource of another class contradicts the range the same way, and nothing else catches it: a property ranged at a thesis class, referencing an evidence resource, otherwise validates clean. It's a SHOULD, so a validator warns, since published versions reference outside their ranges and a requirement would make them fail. |
+| An ObjectProperty value SHOULD reference a resource of the property's range: one of the resource's declared types SHOULD be the range, a subclass of it, or a subclass of a member of the range's owl:unionOf. rdfs:Resource admits any resource, and owl:Thing any individual, as OWL makes every individual a Thing. A range that is rdf:List or rdfs:Container describes the collection rather than its members, and an untyped resource takes its type from the range. | The range defines what values are valid for a property (property-range-required-rule), and an embedded value is already held to it (embedded-type-must-narrow-range-rule). A reference to a resource of another class contradicts the range the same way, and nothing else catches it: a property ranged at a thesis class, referencing an evidence resource, otherwise validates clean. It's a SHOULD, so a validator warns, since published versions reference outside their ranges and a requirement would make them fail. |
 
 ##### local-reference
 
@@ -1235,4 +1235,4 @@ Substantive design rationale for the kanonak-protocol@2.0.0 major version. Captu
 
 ---
 
-*Generated from kanonak.org/kanonak-protocol@4.13.0/kanonak-protocol-spec. Edit the package, not this page.*
+*Generated from kanonak.org/kanonak-protocol@4.14.0/kanonak-protocol-spec. Edit the package, not this page.*
