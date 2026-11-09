@@ -853,6 +853,12 @@ Rules for resolving entity references across namespaces, including shadowing and
 | When the same name exists in both the local namespace and an imported namespace, unqualified references MUST resolve to the local definition (local shadowing) | Local shadowing allows intentional overriding, enables namespace-specific customizations, and prevents breaking changes when dependencies add new entities with colliding names. |
 | When multiple imported packages define entities with the same name, references MUST use qualified syntax (alias.name) to disambiguate | Ambiguous references make it impossible to determine which entity is intended. Qualified references (pkg.Entity) explicitly specify the source package, preventing confusion and ensuring correct type resolution. |
 
+**Has Recommended Rule**
+
+| Text | Rationale |
+| --- | --- |
+| An ObjectProperty value SHOULD reference a resource of the property's range: one of the resource's declared types SHOULD be the range, a subclass of it, or a subclass of a member of the range's owl:unionOf. rdfs:Resource admits any resource, a range that is rdf:List or rdfs:Container describes the collection rather than its members, and an untyped resource takes its type from the range. | The range defines what values are valid for a property (property-range-required-rule), and an embedded value is already held to it (embedded-type-must-narrow-range-rule). A reference to a resource of another class contradicts the range the same way, and nothing else catches it: a property ranged at a thesis class, referencing an evidence resource, otherwise validates clean. It's a SHOULD, so a validator warns, since published versions reference outside their ranges and a requirement would make them fail. |
+
 ##### local-reference
 
 Reference to a locally defined entity
@@ -870,6 +876,12 @@ Qualified reference disambiguates between packages that both define Resource
 Invalid - romeo.livesIn references verona-city, but no entity named verona-city is defined in this document or any imported package. The validator reports an unresolved-reference error.
 
 - **Value:** romeo: type: Character livesIn: verona-city
+
+##### reference-out-of-range
+
+Not recommended - forThesis's range is Thesis, and fomc-hold is an Evidence, which is not a Thesis or a subclass of it. A validator warns, naming the property, the range and the resource's type.
+
+- **Value:** forThesis: type: ObjectProperty range: Thesis fomc-hold: type: Evidence alignment: type: Alignment forThesis: fomc-hold
 
 <!-- LookRenderer.Details: no properties -->
 
@@ -1223,4 +1235,4 @@ Substantive design rationale for the kanonak-protocol@2.0.0 major version. Captu
 
 ---
 
-*Generated from kanonak.org/kanonak-protocol@4.12.0/kanonak-protocol-spec. Edit the package, not this page.*
+*Generated from kanonak.org/kanonak-protocol@4.13.0/kanonak-protocol-spec. Edit the package, not this page.*
