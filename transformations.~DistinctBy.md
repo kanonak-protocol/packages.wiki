@@ -16,4 +16,4 @@ Iterates \`source\`, evaluates \`distinctKey\` per element with \`loopVar\` boun
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/DistinctBy. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/DistinctBy. Edit the package, not this page.*

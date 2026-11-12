@@ -16,4 +16,4 @@ Yields the package segment of a URI-typed expression result. Same source-shape c
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/UriPackage. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/UriPackage. Edit the package, not this page.*

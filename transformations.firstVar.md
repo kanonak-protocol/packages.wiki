@@ -11,4 +11,4 @@ Name of the variable bound to the first (earlier) element of each consecutive pa
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/firstVar. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/firstVar. Edit the package, not this page.*

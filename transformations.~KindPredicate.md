@@ -25,4 +25,4 @@ Abstract intermediate for boolean predicates that branch on the runtime kind of 
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/KindPredicate. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/KindPredicate. Edit the package, not this page.*

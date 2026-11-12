@@ -16,4 +16,4 @@ Yields the results of \`parts\`, in order, as one list; a part that yields a lis
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/Concat. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/Concat. Edit the package, not this page.*

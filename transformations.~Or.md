@@ -10,4 +10,4 @@ Returns true when ANY operand evaluates to true. Short- circuits on the first tr
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/Or. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/Or. Edit the package, not this page.*

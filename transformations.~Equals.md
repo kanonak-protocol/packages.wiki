@@ -10,4 +10,4 @@ Returns true when \`compareLeft\` and \`compareRight\` evaluate to equal values.
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/Equals. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/Equals. Edit the package, not this page.*

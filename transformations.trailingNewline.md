@@ -11,4 +11,4 @@ Whether to append a final newline to the serialized output.
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/trailingNewline. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/trailingNewline. Edit the package, not this page.*

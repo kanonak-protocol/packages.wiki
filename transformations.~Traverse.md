@@ -18,4 +18,4 @@ Two-step traversal. Evaluates \`traverseSource\` to get a starting subject; read
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/Traverse. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/Traverse. Edit the package, not this page.*

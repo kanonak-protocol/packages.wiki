@@ -16,4 +16,4 @@ Yields the local name component of a URI-typed expression result. Works on any v
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/UriName. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/UriName. Edit the package, not this page.*

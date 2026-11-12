@@ -45,5 +45,5 @@
   <line x1="300" y1="212" x2="338" y2="212" stroke="var(--kan-accent)" stroke-width="9"/>
 </g>
 <text x="200" y="236" text-anchor="middle" font-size="30" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-display)">Decimal Literal Value</text>
-<text x="200" y="374" text-anchor="middle" font-size="13" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">kanonak.org/transformations@3.21.0/decimalLiteral</text></g>
+<text x="200" y="374" text-anchor="middle" font-size="13" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">kanonak.org/transformations@3.22.0/decimalLiteral</text></g>
 </svg>

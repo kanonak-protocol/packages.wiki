@@ -18,4 +18,4 @@ Binds \`letName\` to the result of evaluating \`letValue\` in the current enviro
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/Let. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/Let. Edit the package, not this page.*

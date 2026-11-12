@@ -2,7 +2,7 @@
 
 # Binary Comparison
 
-Abstract intermediate. Any two-operand boolean comparison — Equals / GreaterThan / LessThan / GreaterThanOrEqual / LessThanOrEqual. Not directly instantiable; authors instantiate one of the concrete subclasses below.
+Abstract intermediate. Any two-operand boolean comparison — Equals / GreaterThan / LessThan / GreaterThanOrEqual / LessThanOrEqual / StartsWith. Not directly instantiable; authors instantiate one of the concrete subclasses below.
 
 [Class](core-rdf.~Class)
 
@@ -23,7 +23,8 @@ Abstract intermediate. Any two-operand boolean comparison — Equals / GreaterTh
 - [Less Than](transformations.~LessThan) — Returns true when \`compareLeft \< compareRight\` numerically. Same operand semantics as \`GreaterThan\`.
 - [Less Than Or Equal](transformations.~LessThanOrEqual) — Returns true when \`compareLeft \<= compareRight\` numerically. Same operand semantics as \`GreaterThan\`.
 - [Ordered Comparison](transformations.~OrderedComparison) — Abstract intermediate. A two-operand boolean comparison whose ordering comes from a declared transitive property rather than numeric magnitude. Operands are…
+- [Starts With](transformations.~StartsWith) — Returns true when the string \`compareLeft\` begins with the string \`compareRight\`, compared code point by code point, with no case folding and no Unicode…
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/BinaryComparison. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/BinaryComparison. Edit the package, not this page.*

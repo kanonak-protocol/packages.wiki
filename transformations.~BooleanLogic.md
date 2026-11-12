@@ -21,4 +21,4 @@ Abstract intermediate for n-ary boolean composition (And, Or). Both subclasses s
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/BooleanLogic. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/BooleanLogic. Edit the package, not this page.*

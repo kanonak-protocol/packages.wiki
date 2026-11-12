@@ -10,4 +10,4 @@ Returns true when compareLeft is the same member as compareRight, or reaches it 
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/IsAtLeast. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/IsAtLeast. Edit the package, not this page.*

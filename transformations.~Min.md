@@ -10,4 +10,4 @@ Returns the smallest numeric element of \`source\`. Elements must be numeric. Em
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/Min. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/Min. Edit the package, not this page.*

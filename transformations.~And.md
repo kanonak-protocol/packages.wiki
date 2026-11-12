@@ -10,4 +10,4 @@ Returns true when EVERY operand evaluates to true. Short- circuits on the first 
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/And. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/And. Edit the package, not this page.*

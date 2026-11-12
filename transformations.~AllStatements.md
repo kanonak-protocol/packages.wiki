@@ -16,4 +16,4 @@ Yields the list of every statement on a subject. Source typically resolves to a 
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/AllStatements. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/AllStatements. Edit the package, not this page.*

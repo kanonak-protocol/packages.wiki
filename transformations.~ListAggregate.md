@@ -20,4 +20,4 @@ Abstract intermediate. Reductions that take a list and yield a scalar (cardinali
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/ListAggregate. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/ListAggregate. Edit the package, not this page.*

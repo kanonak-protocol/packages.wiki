@@ -11,4 +11,4 @@ Expression yielding a string — the predicate local name to match. Required.
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/byName. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/byName. Edit the package, not this page.*

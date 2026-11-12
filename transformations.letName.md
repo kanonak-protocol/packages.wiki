@@ -11,4 +11,4 @@ The variable name to bind. Required. Subsequent VarRef expressions inside \`letB
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/letName. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/letName. Edit the package, not this page.*

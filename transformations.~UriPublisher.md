@@ -16,4 +16,4 @@ Yields the publisher segment of a URI-typed expression result. Accepts the same 
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/UriPublisher. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/UriPublisher. Edit the package, not this page.*

@@ -18,4 +18,4 @@ Reads a core-prose datatype value (Markdown / SubstitutableString) off the subje
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/RenderMarkdown. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/RenderMarkdown. Edit the package, not this page.*

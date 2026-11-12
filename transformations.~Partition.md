@@ -17,4 +17,4 @@ A single group produced by a PartitionBy expression. Holds the partition key val
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/Partition. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/Partition. Edit the package, not this page.*

@@ -16,4 +16,4 @@ The 36-character canonical text: 32 lower-case hex digits in groups of 8, 4, 4, 
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/canonical-uuid. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/canonical-uuid. Edit the package, not this page.*

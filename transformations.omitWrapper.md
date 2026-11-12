@@ -11,4 +11,4 @@ When true, the backend suppresses its default chrome — e.g. the HTML backend's
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/omitWrapper. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/omitWrapper. Edit the package, not this page.*

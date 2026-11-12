@@ -11,4 +11,4 @@ Expression that yields the Artifact's filename stem (no directory, no extension)
 
 ---
 
-*Generated from kanonak.org/transformations@3.21.0/artifactName. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.22.0/artifactName. Edit the package, not this page.*
