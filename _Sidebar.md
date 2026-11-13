@@ -32,6 +32,7 @@
 - [Provenance](provenance)
 - [Provenance Look](provenance-look)
 - [search](search)
+- [SHACL Expressions](shacl-expressions)
 - [site](site)
 - [site-conventions](site-conventions)
 - [Stewards](stewards)

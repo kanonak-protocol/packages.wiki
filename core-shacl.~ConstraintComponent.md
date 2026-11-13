@@ -8,11 +8,12 @@ The closed set of constraint kinds this scoped vocabulary evaluates. One member 
 
 - **Subclass Of:** [Resource](core-rdf.~Resource)
 
-## Instances (18)
+## Instances (19)
 
 - [Class Constraint Component](core-shacl.~ClassConstraintComponent) — A class violation. Mirrors sh:ClassConstraintComponent.
 - [Closed Constraint Component](core-shacl.~ClosedConstraintComponent) — A closed-shape violation - the focus node carries a property the shape does not declare. Mirrors sh:ClosedConstraintComponent.
 - [Datatype Constraint Component](core-shacl.~DatatypeConstraintComponent) — A datatype violation. Mirrors sh:DatatypeConstraintComponent.
+- [Expression Constraint Component](shacl-expressions.~ExpressionConstraintComponent) — An expression constraint's violation: the expression yielded something other than true for the focus node, or couldn't be evaluated. Mirrors…
 - [Has Key Constraint Component](core-shacl.~HasKeyConstraintComponent) — A key violation - two distinct named instances of a class, or of its subclasses, share a value for every property in the class's owl.hasKey, within the…
 - [Has Value Constraint Component](core-shacl.~HasValueConstraintComponent) — A hasValue violation - no value of the property equals the required value. Mirrors sh:HasValueConstraintComponent.
 - [In Constraint Component](core-shacl.~InConstraintComponent) — An in (closed value set) violation. Mirrors sh:InConstraintComponent.

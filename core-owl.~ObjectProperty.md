@@ -8,7 +8,7 @@ The class of object properties that relate individuals to individuals
 
 - **Subclass Of:** [Property](core-rdf.~Property)
 
-## Instances (263)
+## Instances (264)
 
 - [Accumulate](transformations.accumulate) — Expression evaluated once per source element with \`stateVar\` and \`elementVar\` in scope. Its result is BOTH the value emitted at this position AND the next…
 - [All Values From](core-owl.allValuesFrom) — The property that determines the class that all values of a property must belong to
@@ -84,6 +84,7 @@ The class of object properties that relate individuals to individuals
 - [Equivalent Property](core-owl.equivalentProperty) — The property for declaring two properties as equivalent
 - [Escape Hint](document-ast.escapeHint) — Optional. Serialization hint consulted by backends when emitting a value. If omitted, the backend applies its default escaping for the value's type. As of…
 - [Expand](look.expand) — Optional reference to a named Diagram that each node EXPANDS into as its own sub-diagram — recursion. The referenced Diagram may reference itself, giving…
+- [Expression](shacl-expressions.expression) — A transformations expression every focus node of the shape must satisfy, evaluated with the focus node bound as \`input\`. A shape may hold several, and each is…
 - [Extended Language](language-tag.extlang) — The extended language subtag of a composed tag, if any.
 - [Eyebrow Property](look.eyebrow) — Optional property whose value supplies the small uppercase text above the title. Typically \`rdf:type\`.
 - [Facets](look.facets) — The ordered list of Facets that compose the Diagram. Each is traversed from the page instance and rendered into the diagram SVG.
