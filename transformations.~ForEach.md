@@ -16,4 +16,4 @@ Iterates \`source\`, evaluates \`emit\` per element with \`loopVar\` bound, and 
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/ForEach. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/ForEach. Edit the package, not this page.*

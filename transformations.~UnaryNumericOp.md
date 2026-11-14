@@ -29,4 +29,4 @@ Abstract intermediate for one-operand numeric operations (Abs, Negate). Operand 
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/UnaryNumericOp. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/UnaryNumericOp. Edit the package, not this page.*

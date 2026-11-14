@@ -16,4 +16,4 @@ The 32 lower-case hex digits alone, without hyphens, for a name that can't hold 
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/hex-uuid. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/hex-uuid. Edit the package, not this page.*

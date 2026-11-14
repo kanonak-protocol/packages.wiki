@@ -2,7 +2,7 @@
 
 # Greater Than
 
-Returns true when \`compareLeft \> compareRight\` numerically. Both operands must be numbers; mixed kinds or non-numeric operands return false. Use \`tx.DateFormat\` to convert ISO datetime strings into a comparable form if you need chronological comparison.
+Returns true when \`compareLeft \> compareRight\` numerically. Both operands must be numbers; mixed kinds or non-numeric operands return false, so two dates written as text never order. To order two dates or date-times, read each as a number with \`EpochDays\` or \`EpochMilliseconds\`.
 
 [Class](core-rdf.~Class)
 
@@ -10,4 +10,4 @@ Returns true when \`compareLeft \> compareRight\` numerically. Both operands mus
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/GreaterThan. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/GreaterThan. Edit the package, not this page.*

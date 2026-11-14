@@ -11,4 +11,4 @@ Name of the variable bound to the running accumulator inside \`step\`. Initially
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/stateVar. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/stateVar. Edit the package, not this page.*

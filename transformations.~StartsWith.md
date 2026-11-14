@@ -10,4 +10,4 @@ Returns true when the string \`compareLeft\` begins with the string \`compareRig
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/StartsWith. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/StartsWith. Edit the package, not this page.*

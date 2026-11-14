@@ -10,4 +10,4 @@ Returns the arithmetic mean of \`source\` elements as an xsd:decimal. Result is 
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/Average. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/Average. Edit the package, not this page.*

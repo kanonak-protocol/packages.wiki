@@ -11,4 +11,4 @@ Optional include-list of metadata entry keys to emit, in order. Keys outside thi
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/metadataKeys. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/metadataKeys. Edit the package, not this page.*

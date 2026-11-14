@@ -18,4 +18,4 @@ Sliding-window iterator. For a sorted source \`\[s\_0, s\_1, …, s\_{n-1}\]\` o
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/WindowedMap. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/WindowedMap. Edit the package, not this page.*

@@ -10,4 +10,4 @@ Returns left + right.
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/Add. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/Add. Edit the package, not this page.*

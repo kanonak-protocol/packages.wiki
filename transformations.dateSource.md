@@ -11,4 +11,4 @@ Expression yielding the ISO 8601 datetime string to reformat.
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/dateSource. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/dateSource. Edit the package, not this page.*

@@ -11,4 +11,4 @@ Name of the variable bound to the second (later) element of each consecutive pai
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/secondVar. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/secondVar. Edit the package, not this page.*

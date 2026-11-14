@@ -11,4 +11,4 @@ The docast Class to instantiate (Document, Heading, RawBlock, etc.).
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/astClass. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/astClass. Edit the package, not this page.*

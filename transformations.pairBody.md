@@ -11,4 +11,4 @@ Per-pair body. Evaluated once per consecutive pair with both \`firstVar\` and \`
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/pairBody. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/pairBody. Edit the package, not this page.*

@@ -10,4 +10,4 @@ Emit only the first character of the string. Empty when the source is empty.
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/first-char. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/first-char. Edit the package, not this page.*

@@ -11,4 +11,4 @@ Per-format adjustments (metadata key filtering, key renames, trailing-newline po
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/formatOverrides. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/formatOverrides. Edit the package, not this page.*

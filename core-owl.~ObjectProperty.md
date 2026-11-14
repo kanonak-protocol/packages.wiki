@@ -8,7 +8,7 @@ The class of object properties that relate individuals to individuals
 
 - **Subclass Of:** [Property](core-rdf.~Property)
 
-## Instances (264)
+## Instances (265)
 
 - [Accumulate](transformations.accumulate) — Expression evaluated once per source element with \`stateVar\` and \`elementVar\` in scope. Its result is BOTH the value emitted at this position AND the next…
 - [All Values From](core-owl.allValuesFrom) — The property that determines the class that all values of a property must belong to
@@ -235,6 +235,7 @@ The class of object properties that relate individuals to individuals
 - [Target](look.target) — The resource this nav link points to. Range is rdfs.Resource — typically a Package (for \`/snapshot\`) or a named resource (for \`/snapshot/view\`). The rendered…
 - [Target](document-ast.target) — The resource being linked to. Backends serialize this as the target's canonical URI (publisher/package@version/name). Required.
 - [Target Individual](core-owl.targetIndividual) — The object of a negative ObjectProperty assertion. Use with ObjectProperty \`assertionProperty\` values; for DatatypeProperty assertions use \`targetValue\`…
+- [Temporal Source](transformations.temporalSource) — Expression yielding the date or date-time, as a string in its lexical form. Required.
 - [Then Build](transformations.thenBuild)
 - [Through](transformations.through)
 - [Tier Card SVG](look.tierCard) — SVG fragment for 160-400px renders — ResourceGrid card thumbnails. Same authoring contract as tierChip.

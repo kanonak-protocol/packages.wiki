@@ -11,4 +11,4 @@ The text form the result is written in. Optional: \`canonical-uuid\` where it's 
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/uuidFormat. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/uuidFormat. Edit the package, not this page.*

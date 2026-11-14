@@ -10,4 +10,4 @@ The strict variant of IsAtLeast. Returns true only when compareLeft reaches comp
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/Dominates. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/Dominates. Edit the package, not this page.*

@@ -11,4 +11,4 @@ Per-element key expression. Elements with equal key values land in the same part
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/partitionKey. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/partitionKey. Edit the package, not this page.*

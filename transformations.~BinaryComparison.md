@@ -18,7 +18,7 @@ Abstract intermediate. Any two-operand boolean comparison — Equals / GreaterTh
 ### ← Subclass Of
 
 - [Equals](transformations.~Equals) — Returns true when \`compareLeft\` and \`compareRight\` evaluate to equal values. URI equality for ReferenceKanonak / SubjectKanonak operands (compares publisher +…
-- [Greater Than](transformations.~GreaterThan) — Returns true when \`compareLeft \> compareRight\` numerically. Both operands must be numbers; mixed kinds or non-numeric operands return false. Use…
+- [Greater Than](transformations.~GreaterThan) — Returns true when \`compareLeft \> compareRight\` numerically. Both operands must be numbers; mixed kinds or non-numeric operands return false, so two dates…
 - [Greater Than Or Equal](transformations.~GreaterThanOrEqual) — Returns true when \`compareLeft \>= compareRight\` numerically. Same operand semantics as \`GreaterThan\`.
 - [Less Than](transformations.~LessThan) — Returns true when \`compareLeft \< compareRight\` numerically. Same operand semantics as \`GreaterThan\`.
 - [Less Than Or Equal](transformations.~LessThanOrEqual) — Returns true when \`compareLeft \<= compareRight\` numerically. Same operand semantics as \`GreaterThan\`.
@@ -27,4 +27,4 @@ Abstract intermediate. Any two-operand boolean comparison — Equals / GreaterTh
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/BinaryComparison. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/BinaryComparison. Edit the package, not this page.*

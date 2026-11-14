@@ -16,4 +16,4 @@ DynamoDB attribute-value JSON serialization. The backend walks docast.Document.m
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/dynamodb-json. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/dynamodb-json. Edit the package, not this page.*

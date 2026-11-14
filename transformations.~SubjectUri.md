@@ -16,4 +16,4 @@ Yields the full canonical URI of a subject as a string — \`publisher/package@v
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/SubjectUri. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/SubjectUri. Edit the package, not this page.*

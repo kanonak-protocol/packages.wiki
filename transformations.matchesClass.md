@@ -11,4 +11,4 @@ The Class whose instances are eligible. The runner uses subclass-aware matching 
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/matchesClass. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/matchesClass. Edit the package, not this page.*

@@ -16,4 +16,4 @@ Yields the version segment of a URI-typed expression result as a \`M.m.p\` strin
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/UriVersion. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/UriVersion. Edit the package, not this page.*

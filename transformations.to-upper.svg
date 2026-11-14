@@ -20,5 +20,5 @@
 <rect x="0" y="60" width="400" height="20" fill="var(--kan-accent)"/>
 <text x="40" y="55" font-size="48" font-weight="700" fill="var(--kan-bg-card)" font-family="var(--kan-font-display)">T</text>
 <text x="40" y="140" font-size="22" font-weight="600" fill="var(--kan-text)" font-family="var(--kan-font-display)">To Upper</text>
-<text x="40" y="370" font-size="14" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">kanonak.org/transformations@3.22.0/to-upper</text></g>
+<text x="40" y="370" font-size="14" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">kanonak.org/transformations@3.23.0/to-upper</text></g>
 </svg>

@@ -11,4 +11,4 @@ Name of the variable bound to the current element inside \`step\`. Required.
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/elementVar. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/elementVar. Edit the package, not this page.*

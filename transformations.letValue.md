@@ -11,4 +11,4 @@ The Expression whose evaluated result becomes the bound variable's value. Requir
 
 ---
 
-*Generated from kanonak.org/transformations@3.22.0/letValue. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.23.0/letValue. Edit the package, not this page.*
