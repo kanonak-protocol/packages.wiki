@@ -11,4 +11,4 @@ A restricted profile of JSON for interoperability. Its section 2.2 says a receiv
 
 ---
 
-*Generated from kanonak.org/kanonak-protocol@4.14.0/ijson-rfc-7493. Edit the package, not this page.*
+*Generated from kanonak.org/kanonak-protocol@4.15.0/ijson-rfc-7493. Edit the package, not this page.*
