@@ -11,4 +11,4 @@ The class that each value of the property must be an instance of.
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/class. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/class. Edit the package, not this page.*

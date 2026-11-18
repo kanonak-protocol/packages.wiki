@@ -14,6 +14,7 @@ A shape that constrains the values of a single property (named by path) on the n
 
 - [Class](core-shacl.class) — The class that each value of the property must be an instance of.
 - [Datatype](core-shacl.datatype) — The datatype that each value of the property must carry (e.g. xsd:string).
+- [Disjoint](core-shacl.disjoint) — A property whose values on the focus node share none with the values the path reaches from it: each value in both is a violation. With a sequence path it keeps…
 - [Flags](core-shacl.flags) — Optional regular-expression flags applied to pattern (e.g. "i").
 - [Has Value](core-shacl.hasValue) — A value the property must have: at least one of its values equals this one. Here the value is a named individual (an enumeration member, a registered entry),…
 - [In](core-shacl.in) — The closed set of permitted values for the property, as an rdf:List. Generated as a literal union type.
@@ -26,7 +27,7 @@ A shape that constrains the values of a single property (named by path) on the n
 - [Min Inclusive](core-shacl.minInclusive) — Inclusive lower bound for numeric values.
 - [Min Length](core-shacl.minLength) — Minimum string length of each value.
 - [Node Kind](core-shacl.nodeKind) — The kind of node every value of the property must be — a reference, an embedded resource, or a literal. Coarser than datatype/class and orthogonal to both:…
-- [Path](core-shacl.path) — The path whose values this PropertyShape constrains: a property, for the values of that predicate on the focus node, or a path expression written inline, an…
+- [Path](core-shacl.path) — The path whose values this PropertyShape constrains: a property, for the values of that predicate on the focus node; a path expression written inline, an…
 - [Pattern](core-shacl.pattern) — A regular expression every value of the property must match.
 - [Qualified Max Count](core-shacl.qualifiedMaxCount) — The most values of the property that may conform to the qualified value shape: qualifiedMaxCount 1 with a shape selecting on a region says at most one value…
 - [Qualified Min Count](core-shacl.qualifiedMinCount) — The fewest values of the property that must conform to the qualified value shape. Requires qualifiedValueShape. Mirrors sh:qualifiedMinCount.
@@ -38,4 +39,4 @@ A shape that constrains the values of a single property (named by path) on the n
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/PropertyShape. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/PropertyShape. Edit the package, not this page.*

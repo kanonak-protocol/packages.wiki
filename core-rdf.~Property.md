@@ -8,7 +8,7 @@ The class of RDF properties
 
 - **Subclass Of:** [Resource](core-rdf.~Resource)
 
-## Instances (56)
+## Instances (57)
 
 - [Alternative Path](core-shacl.alternativePath) — A path expression whose values are the union of the values of each path it lists, a property or another path expression, in any order. With inversePath it lets…
 - [Class](core-shacl.class) — The class that each value of the property must be an instance of.
@@ -16,6 +16,7 @@ The class of RDF properties
 - [Comment](core-rdf.comment) — A description of the subject resource
 - [Conforms](core-shacl.conforms) — True when the evaluated data scope satisfies every shape — equivalently, when the report carries no results at Violation severity. Mirrors sh:conforms.
 - [Datatype](core-shacl.datatype) — The datatype that each value of the property must carry (e.g. xsd:string).
+- [Disjoint](core-shacl.disjoint) — A property whose values on the focus node share none with the values the path reaches from it: each value in both is a violation. With a sequence path it keeps…
 - [Domain](core-rdf.domain) — A domain of a property
 - [Featured resources](kanonak-org.featuredResources) — Resources a publisher chooses to feature on its publisher view.
 - [First](core-rdf.first) — The first item in the subject RDF list
@@ -39,7 +40,7 @@ The class of RDF properties
 - [Min Length](core-shacl.minLength) — Minimum string length of each value.
 - [Node Kind](core-shacl.nodeKind) — The kind of node every value of the property must be — a reference, an embedded resource, or a literal. Coarser than datatype/class and orthogonal to both:…
 - [Object](core-rdf.object) — The object of the reified statement. May be either a Resource or a Literal — \`rdfs:Resource\` is the most general type that covers both. Mirrors \`rdf:object\`.
-- [Path](core-shacl.path) — The path whose values this PropertyShape constrains: a property, for the values of that predicate on the focus node, or a path expression written inline, an…
+- [Path](core-shacl.path) — The path whose values this PropertyShape constrains: a property, for the values of that predicate on the focus node; a path expression written inline, an…
 - [Pattern](core-shacl.pattern) — A regular expression every value of the property must match.
 - [Predicate](core-rdf.predicate) — The predicate of the reified statement. Mirrors \`rdf:predicate\`.
 - [Property](core-shacl.property) — A PropertyShape that constrains one of the target class's properties.
@@ -87,6 +88,7 @@ The class of RDF properties
 - [As](view.as) — The output property this Projection's \`value\` is stored under on the View's \`produces\` instance — a real property reference, not a free-text column name, so…
 - [Assertion Property](core-owl.assertionProperty) — The property whose assertion is being negated. Mirrors \`owl:assertionProperty\`.
 - [By Property](transformations.byProperty) — Reference to the Property whose value is read off each input as the sort key.
+- [Disjoint](core-shacl.disjoint) — A property whose values on the focus node share none with the values the path reaches from it: each value in both is a violation. With a sequence path it keeps…
 - [Equivalent Property](core-owl.equivalentProperty) — The property for declaring two properties as equivalent
 - [Field](transformations.field) — The docast Property being bound.
 - [Label Source](transformations.labelSource)

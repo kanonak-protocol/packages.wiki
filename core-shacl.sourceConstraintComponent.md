@@ -11,4 +11,4 @@ WHICH kind of constraint failed, as a reference to a ConstraintComponent member 
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/sourceConstraintComponent. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/sourceConstraintComponent. Edit the package, not this page.*

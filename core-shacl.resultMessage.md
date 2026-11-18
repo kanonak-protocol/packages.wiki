@@ -11,4 +11,4 @@ Human-readable description of the finding — the PropertyShape's message when i
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/resultMessage. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/resultMessage. Edit the package, not this page.*

@@ -11,4 +11,4 @@ A shape that each value of the property is checked against, so that qualifiedMin
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/qualifiedValueShape. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/qualifiedValueShape. Edit the package, not this page.*

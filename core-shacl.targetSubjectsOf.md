@@ -11,4 +11,4 @@ The shape applies to every node that is the SUBJECT of a statement whose predica
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/targetSubjectsOf. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/targetSubjectsOf. Edit the package, not this page.*

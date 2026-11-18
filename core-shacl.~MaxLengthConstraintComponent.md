@@ -10,4 +10,4 @@ A maxLength violation. Mirrors sh:MaxLengthConstraintComponent.
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/MaxLengthConstraintComponent. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/MaxLengthConstraintComponent. Edit the package, not this page.*

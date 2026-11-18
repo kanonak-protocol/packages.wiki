@@ -11,4 +11,4 @@ The severity a violation of this shape carries in a validation report. Defaults 
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/severity. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/severity. Edit the package, not this page.*

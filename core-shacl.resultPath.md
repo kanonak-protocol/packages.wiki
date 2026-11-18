@@ -11,4 +11,4 @@ The path whose values violated the constraint: the shape's sh:path, a property o
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/resultPath. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/resultPath. Edit the package, not this page.*

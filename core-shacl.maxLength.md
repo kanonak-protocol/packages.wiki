@@ -11,4 +11,4 @@ Maximum string length of each value.
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/maxLength. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/maxLength. Edit the package, not this page.*

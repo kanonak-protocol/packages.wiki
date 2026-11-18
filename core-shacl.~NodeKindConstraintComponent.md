@@ -10,4 +10,4 @@ A nodeKind violation. Mirrors sh:NodeKindConstraintComponent.
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/NodeKindConstraintComponent. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/NodeKindConstraintComponent. Edit the package, not this page.*

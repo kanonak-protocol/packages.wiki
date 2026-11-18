@@ -11,4 +11,4 @@ Maximum number of values for the property. maxCount = 1 makes the property singl
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/maxCount. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/maxCount. Edit the package, not this page.*

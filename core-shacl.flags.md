@@ -11,4 +11,4 @@ Optional regular-expression flags applied to pattern (e.g. "i").
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/flags. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/flags. Edit the package, not this page.*

@@ -11,4 +11,4 @@ Properties exempt from a closed shape, as an rdf:List — most commonly rdfs.typ
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/ignoredProperties. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/ignoredProperties. Edit the package, not this page.*

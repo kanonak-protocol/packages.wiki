@@ -11,4 +11,4 @@ A value the property must have: at least one of its values equals this one. Here
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/hasValue. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/hasValue. Edit the package, not this page.*

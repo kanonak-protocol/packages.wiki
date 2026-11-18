@@ -10,4 +10,4 @@ A closed-shape violation - the focus node carries a property the shape does not 
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/ClosedConstraintComponent. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/ClosedConstraintComponent. Edit the package, not this page.*

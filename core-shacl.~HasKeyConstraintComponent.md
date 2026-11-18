@@ -10,4 +10,4 @@ A key violation - two distinct named instances of a class, or of its subclasses,
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/HasKeyConstraintComponent. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/HasKeyConstraintComponent. Edit the package, not this page.*

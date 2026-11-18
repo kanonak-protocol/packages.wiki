@@ -8,11 +8,12 @@ The closed set of constraint kinds this scoped vocabulary evaluates. One member 
 
 - **Subclass Of:** [Resource](core-rdf.~Resource)
 
-## Instances (19)
+## Instances (20)
 
 - [Class Constraint Component](core-shacl.~ClassConstraintComponent) — A class violation. Mirrors sh:ClassConstraintComponent.
 - [Closed Constraint Component](core-shacl.~ClosedConstraintComponent) — A closed-shape violation - the focus node carries a property the shape does not declare. Mirrors sh:ClosedConstraintComponent.
 - [Datatype Constraint Component](core-shacl.~DatatypeConstraintComponent) — A datatype violation. Mirrors sh:DatatypeConstraintComponent.
+- [Disjoint Constraint Component](core-shacl.~DisjointConstraintComponent) — A disjoint violation - a value the path reaches is also a value of the named property on the focus node. Mirrors sh:DisjointConstraintComponent.
 - [Expression Constraint Component](shacl-expressions.~ExpressionConstraintComponent) — An expression constraint's violation: the expression yielded something other than true for the focus node, or couldn't be evaluated. Mirrors…
 - [Has Key Constraint Component](core-shacl.~HasKeyConstraintComponent) — A key violation - two distinct named instances of a class, or of its subclasses, share a value for every property in the class's owl.hasKey, within the…
 - [Has Value Constraint Component](core-shacl.~HasValueConstraintComponent) — A hasValue violation - no value of the property equals the required value. Mirrors sh:HasValueConstraintComponent.
@@ -38,4 +39,4 @@ The closed set of constraint kinds this scoped vocabulary evaluates. One member 
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/ConstraintComponent. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/ConstraintComponent. Edit the package, not this page.*

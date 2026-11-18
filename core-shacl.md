@@ -1,6 +1,6 @@
 # Core SHACL
 
-A scoped Shapes Constraint Language vocabulary. It carries exactly the constraints a code generator, schema-aware tools, and a conformance evaluator consume — cardinality, closed value sets, string/number facets, node kinds, and closed-world property sets — over a path that is a single predicate, the inverse of a path, or a choice of paths, plus structural targeting (targetSubjectsOf, targetObjectsOf, targetNode) and the validation-report vocabulary (ValidationReport, ValidationResult) that lets a conformance verdict be authored, hashed, and signed as graph data. One form of shape composition is admitted: a qualified value shape, which counts the values of a property that conform to a nested shape (at most one offer per region), selected with hasValue. Logical combinators, other shape composition, SPARQL constraints, and sequence and repetition paths remain intentionally out of scope. Shapes are read by buildOntologyModel to enrich the resolved type-model, validated by the ShaclShape rule, and evaluated against instance data over an explicit data scope — closed means closed over the supplied scope, never the ambient open world. A class's key (owl.hasKey) is evaluated over the same scope: two distinct named instances that share a value for every key property are a violation.
+A scoped Shapes Constraint Language vocabulary. It carries exactly the constraints a code generator, schema-aware tools, and a conformance evaluator consume — cardinality, closed value sets, string/number facets, node kinds, closed-world property sets, and values disjoint from another property's — over a path that is a single predicate, the inverse of a path, a choice of paths, or a sequence of paths, plus structural targeting (targetSubjectsOf, targetObjectsOf, targetNode) and the validation-report vocabulary (ValidationReport, ValidationResult) that lets a conformance verdict be authored, hashed, and signed as graph data. One form of shape composition is admitted: a qualified value shape, which counts the values of a property that conform to a nested shape (at most one offer per region), selected with hasValue. Logical combinators, other shape composition, SPARQL constraints, and repetition paths remain intentionally out of scope. Shapes are read by buildOntologyModel to enrich the resolved type-model, validated by the ShaclShape rule, and evaluated against instance data over an explicit data scope — closed means closed over the supplied scope, never the ambient open world. A class's key (owl.hasKey) is evaluated over the same scope: two distinct named instances that share a value for every key property are a violation.
 
 - [Alternative Path](core-shacl.alternativePath) — A path expression whose values are the union of the values of each path it lists, a property or another path expression, in any order. With inversePath it lets…
 - [Blank Node](core-shacl.~BlankNode) — The value must be an embedded (anonymous) resource — a node with no canonical URI of its own. Mirrors sh:BlankNode.
@@ -12,6 +12,8 @@ A scoped Shapes Constraint Language vocabulary. It carries exactly the constrain
 - [Constraint Component](core-shacl.~ConstraintComponent) — The closed set of constraint kinds this scoped vocabulary evaluates. One member per constraint parameter, named after its W3C counterpart (a SHACL constraint…
 - [Datatype](core-shacl.datatype) — The datatype that each value of the property must carry (e.g. xsd:string).
 - [Datatype Constraint Component](core-shacl.~DatatypeConstraintComponent) — A datatype violation. Mirrors sh:DatatypeConstraintComponent.
+- [Disjoint](core-shacl.disjoint) — A property whose values on the focus node share none with the values the path reaches from it: each value in both is a violation. With a sequence path it keeps…
+- [Disjoint Constraint Component](core-shacl.~DisjointConstraintComponent) — A disjoint violation - a value the path reaches is also a value of the named property on the focus node. Mirrors sh:DisjointConstraintComponent.
 - [Flags](core-shacl.flags) — Optional regular-expression flags applied to pattern (e.g. "i").
 - [Focus Node](core-shacl.focusNode) — The node that failed the constraint. Mirrors sh:focusNode.
 - [Has Key Constraint Component](core-shacl.~HasKeyConstraintComponent) — A key violation - two distinct named instances of a class, or of its subclasses, share a value for every property in the class's owl.hasKey, within the…
@@ -45,7 +47,7 @@ A scoped Shapes Constraint Language vocabulary. It carries exactly the constrain
 - [Node Kind](core-shacl.nodeKind) — The kind of node every value of the property must be — a reference, an embedded resource, or a literal. Coarser than datatype/class and orthogonal to both:…
 - [Node Kind Constraint Component](core-shacl.~NodeKindConstraintComponent) — A nodeKind violation. Mirrors sh:NodeKindConstraintComponent.
 - [Node Shape](core-shacl.~NodeShape) — A shape that targets a class (via targetClass) and groups the PropertyShapes that constrain that class's properties.
-- [Path](core-shacl.path) — The path whose values this PropertyShape constrains: a property, for the values of that predicate on the focus node, or a path expression written inline, an…
+- [Path](core-shacl.path) — The path whose values this PropertyShape constrains: a property, for the values of that predicate on the focus node; a path expression written inline, an…
 - [Pattern](core-shacl.pattern) — A regular expression every value of the property must match.
 - [Pattern Constraint Component](core-shacl.~PatternConstraintComponent) — A pattern violation. Mirrors sh:PatternConstraintComponent.
 - [Property](core-shacl.property) — A PropertyShape that constrains one of the target class's properties.
@@ -76,4 +78,4 @@ A scoped Shapes Constraint Language vocabulary. It carries exactly the constrain
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0. Edit the package, not this page.*

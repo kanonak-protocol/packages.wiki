@@ -11,4 +11,4 @@ Inclusive upper bound for numeric values.
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/maxInclusive. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/maxInclusive. Edit the package, not this page.*

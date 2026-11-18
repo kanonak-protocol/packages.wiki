@@ -11,4 +11,4 @@ The kind of node every value of the property must be — a reference, an embedde
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/nodeKind. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/nodeKind. Edit the package, not this page.*

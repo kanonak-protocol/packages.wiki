@@ -11,4 +11,4 @@ Minimum number of values for the property. minCount \>= 1 makes the property req
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/minCount. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/minCount. Edit the package, not this page.*

@@ -11,4 +11,4 @@ The closed set of permitted values for the property, as an rdf:List. Generated a
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/in. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/in. Edit the package, not this page.*

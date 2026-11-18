@@ -11,4 +11,4 @@ The fewest values of the property that must conform to the qualified value shape
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/qualifiedMinCount. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/qualifiedMinCount. Edit the package, not this page.*

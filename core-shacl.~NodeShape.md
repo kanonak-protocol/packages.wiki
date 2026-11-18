@@ -36,4 +36,4 @@ A shape that targets a class (via targetClass) and groups the PropertyShapes tha
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/NodeShape. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/NodeShape. Edit the package, not this page.*

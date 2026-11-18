@@ -11,4 +11,4 @@ The severity of this finding — the source shape's declared severity, or Violat
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/resultSeverity. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/resultSeverity. Edit the package, not this page.*

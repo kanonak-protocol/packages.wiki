@@ -11,4 +11,4 @@ A ValidationResult carried by this report. One result per violated constraint pe
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/result. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/result. Edit the package, not this page.*

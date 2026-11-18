@@ -11,4 +11,4 @@ A PropertyShape that constrains one of the target class's properties.
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/property. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/property. Edit the package, not this page.*

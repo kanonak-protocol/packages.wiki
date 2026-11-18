@@ -10,4 +10,4 @@ The default severity — the constraint is broken. Mirrors sh:Violation.
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/Violation. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/Violation. Edit the package, not this page.*

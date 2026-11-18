@@ -11,4 +11,4 @@ The node that failed the constraint. Mirrors sh:focusNode.
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/focusNode. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/focusNode. Edit the package, not this page.*

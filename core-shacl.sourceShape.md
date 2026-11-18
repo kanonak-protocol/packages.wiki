@@ -11,4 +11,4 @@ The shape whose constraint produced this finding. Absent when no shape did: a ke
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/sourceShape. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/sourceShape. Edit the package, not this page.*

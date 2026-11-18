@@ -22,4 +22,4 @@ The closed set of node kinds a nodeKind constraint can require. The three member
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/NodeKind. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/NodeKind. Edit the package, not this page.*

@@ -10,4 +10,4 @@ A path expression whose values are the union of the values of each path it lists
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/alternativePath. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/alternativePath. Edit the package, not this page.*

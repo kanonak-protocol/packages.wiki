@@ -33,5 +33,5 @@
   <path d="M262 162 L320 200 L262 238 Z" fill="var(--kan-accent)"/>
 </g>
 <text x="200" y="236" text-anchor="middle" font-size="34" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-display)">Node Kind</text>
-<text x="200" y="374" text-anchor="middle" font-size="13" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">kanonak.org/core-shacl@1.8.0/nodeKind</text></g>
+<text x="200" y="374" text-anchor="middle" font-size="13" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">kanonak.org/core-shacl@1.9.0/nodeKind</text></g>
 </svg>

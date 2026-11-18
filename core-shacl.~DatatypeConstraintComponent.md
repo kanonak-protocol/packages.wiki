@@ -10,4 +10,4 @@ A datatype violation. Mirrors sh:DatatypeConstraintComponent.
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/DatatypeConstraintComponent. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/DatatypeConstraintComponent. Edit the package, not this page.*

@@ -10,4 +10,4 @@ A minCount violation. Mirrors sh:MinCountConstraintComponent.
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/MinCountConstraintComponent. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/MinCountConstraintComponent. Edit the package, not this page.*

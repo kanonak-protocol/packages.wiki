@@ -10,4 +10,4 @@ The value must be an embedded (anonymous) resource — a node with no canonical 
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/BlankNode. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/BlankNode. Edit the package, not this page.*

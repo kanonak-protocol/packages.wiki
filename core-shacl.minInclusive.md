@@ -11,4 +11,4 @@ Inclusive lower bound for numeric values.
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/minInclusive. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/minInclusive. Edit the package, not this page.*

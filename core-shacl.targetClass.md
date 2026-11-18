@@ -11,4 +11,4 @@ The class that a NodeShape applies to.
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/targetClass. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/targetClass. Edit the package, not this page.*

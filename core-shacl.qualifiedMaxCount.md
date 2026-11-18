@@ -11,4 +11,4 @@ The most values of the property that may conform to the qualified value shape: q
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/qualifiedMaxCount. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/qualifiedMaxCount. Edit the package, not this page.*

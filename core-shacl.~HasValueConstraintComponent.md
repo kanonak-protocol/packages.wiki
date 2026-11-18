@@ -10,4 +10,4 @@ A hasValue violation - no value of the property equals the required value. Mirro
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/HasValueConstraintComponent. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/HasValueConstraintComponent. Edit the package, not this page.*

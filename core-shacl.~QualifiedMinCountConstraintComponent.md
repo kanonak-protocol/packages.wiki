@@ -10,4 +10,4 @@ Too few values of the property conform to the qualified value shape, or a value'
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/QualifiedMinCountConstraintComponent. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/QualifiedMinCountConstraintComponent. Edit the package, not this page.*

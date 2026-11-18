@@ -11,4 +11,4 @@ Human-readable text used as the validation error when a constraint on this shape
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/message. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/message. Edit the package, not this page.*

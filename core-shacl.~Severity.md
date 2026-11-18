@@ -23,4 +23,4 @@ The closed set of result severities. Mirrors sh:Severity.
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/Severity. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/Severity. Edit the package, not this page.*

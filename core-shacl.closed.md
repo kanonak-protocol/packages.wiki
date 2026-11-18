@@ -11,4 +11,4 @@ When true, nodes in the focus set may carry ONLY the properties named by this sh
 
 ---
 
-*Generated from kanonak.org/core-shacl@1.8.0/closed. Edit the package, not this page.*
+*Generated from kanonak.org/core-shacl@1.9.0/closed. Edit the package, not this page.*
