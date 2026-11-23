@@ -96,4 +96,4 @@
 
 ---
 
-*Generated from kanonak.org/universal-derivations@1.11.0/as-attribute-value. Edit the package, not this page.*
+*Generated from kanonak.org/universal-derivations@1.12.0/as-attribute-value. Edit the package, not this page.*

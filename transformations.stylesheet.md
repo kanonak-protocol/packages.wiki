@@ -12,7 +12,7 @@ CSS stylesheet output. The backend walks docast.Document.children for the first 
 
 ### ← Outputs
 
-- [any-resource-stylesheet](universal-derivations.any-resource-stylesheet)
+- [any-resource-stylesheet](universal-derivations.any-resource-stylesheet) — The stylesheet of a resource whose class declares no look, styling what any-resource-renderer emits: links, badges and property lists. Its rules for the look's…
 
 ---
 
