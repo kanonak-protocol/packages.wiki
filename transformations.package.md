@@ -11,4 +11,4 @@ Package name segment (e.g. \`universal-derivations\`).
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/package. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/package. Edit the package, not this page.*

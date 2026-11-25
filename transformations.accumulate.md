@@ -11,4 +11,4 @@ Expression evaluated once per source element with \`stateVar\` and \`elementVar\
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/accumulate. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/accumulate. Edit the package, not this page.*

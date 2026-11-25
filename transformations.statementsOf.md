@@ -11,4 +11,4 @@ Expression yielding the subject whose statements to enumerate. Must resolve to a
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/statementsOf. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/statementsOf. Edit the package, not this page.*

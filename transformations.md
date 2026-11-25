@@ -114,6 +114,7 @@
 - [Matches](transformations.~Matches) — Returns true when the string value of matchSource matches pattern, with XPath fn:matches semantics - unanchored (a substring match); authors write ^...$ for a…
 - [Matches Class](transformations.matchesClass) — The Class whose instances are eligible. The runner uses subclass-aware matching (RDFS rdfs9 semantics), so instances of any subclass of \`matchesClass\` qualify.
 - [Max](transformations.~Max) — Returns the largest numeric element of \`source\`. Same numeric and empty-source contract as Min.
+- [Median](transformations.~Median) — Returns the middle of \`source\` elements once sorted, as an xsd:decimal: the middle element on an odd count, and on an even count the Average of the two middle…
 - [Members](transformations.members)
 - [Metadata Keys](transformations.metadataKeys) — Optional include-list of metadata entry keys to emit, in order. Keys outside this list are skipped. Multi-valued; if absent, the backend emits all metadata…
 - [Metadata Renames](transformations.metadataRenames) — AST-key → emitted-key renames. Multi-valued.
@@ -239,4 +240,4 @@
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0. Edit the package, not this page.*

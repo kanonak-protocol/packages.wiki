@@ -16,4 +16,4 @@ SVG serialization for vector-graphics output.
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/svg. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/svg. Edit the package, not this page.*

@@ -16,4 +16,4 @@ Iterates \`source\`, evaluates \`predicate\` per element with \`loopVar\` bound,
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/Filter. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/Filter. Edit the package, not this page.*

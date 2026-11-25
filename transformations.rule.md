@@ -11,4 +11,4 @@ Expression that yields a docast.Document. The runner hands the Document to the f
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/rule. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/rule. Edit the package, not this page.*

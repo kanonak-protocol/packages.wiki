@@ -143,4 +143,4 @@ Abstract base for every expression node in a transformation's \`rule\` or \`arti
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/Expression. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/Expression. Edit the package, not this page.*

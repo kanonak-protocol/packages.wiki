@@ -16,4 +16,4 @@ A constant integer value.
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/IntegerLiteral. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/IntegerLiteral. Edit the package, not this page.*

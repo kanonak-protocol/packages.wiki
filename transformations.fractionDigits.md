@@ -11,4 +11,4 @@ Digits after the decimal point, applied AFTER any style scaling. Fixed precision
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/fractionDigits. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/fractionDigits. Edit the package, not this page.*

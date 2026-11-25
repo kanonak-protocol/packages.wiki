@@ -10,4 +10,4 @@ Returns the cardinality of \`source\` as an integer. Source elements are not ins
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/Count. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/Count. Edit the package, not this page.*

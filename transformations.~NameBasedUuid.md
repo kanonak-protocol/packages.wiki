@@ -18,4 +18,4 @@ Yields the RFC 9562 version 5 UUID of a name under a namespace: SHA-1 over the n
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/NameBasedUuid. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/NameBasedUuid. Edit the package, not this page.*

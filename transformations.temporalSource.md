@@ -11,4 +11,4 @@ Expression yielding the date or date-time, as a string in its lexical form. Requ
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/temporalSource. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/temporalSource. Edit the package, not this page.*

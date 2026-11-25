@@ -16,4 +16,4 @@ Dereferences a reference-yielding expression to the target subject. Returns unde
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/ResolveRef. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/ResolveRef. Edit the package, not this page.*

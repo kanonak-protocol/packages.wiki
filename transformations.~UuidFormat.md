@@ -21,4 +21,4 @@ A text form a UUID is written in.
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/UuidFormat. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/UuidFormat. Edit the package, not this page.*

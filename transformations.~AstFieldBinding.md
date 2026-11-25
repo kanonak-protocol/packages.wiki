@@ -21,4 +21,4 @@ A single field-bind pair used inside BuildAstNode.set.
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/AstFieldBinding. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/AstFieldBinding. Edit the package, not this page.*

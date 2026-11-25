@@ -16,4 +16,4 @@ Returns the raw value of a statement (ReferenceKanonak / EmbeddedKanonak / list 
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/StatementObject. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/StatementObject. Edit the package, not this page.*

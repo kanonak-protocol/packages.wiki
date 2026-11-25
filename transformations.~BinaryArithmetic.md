@@ -28,4 +28,4 @@ Abstract intermediate. Any binary numeric operation with \`arithLeft\` + \`arith
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/BinaryArithmetic. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/BinaryArithmetic. Edit the package, not this page.*

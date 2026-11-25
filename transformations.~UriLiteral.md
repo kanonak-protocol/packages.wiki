@@ -16,4 +16,4 @@ A constant URI reference to a named entity.
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/UriLiteral. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/UriLiteral. Edit the package, not this page.*

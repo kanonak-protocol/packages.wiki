@@ -11,4 +11,4 @@ Right operand expression. Required.
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/compareRight. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/compareRight. Edit the package, not this page.*

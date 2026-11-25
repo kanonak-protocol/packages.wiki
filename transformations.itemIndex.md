@@ -11,4 +11,4 @@ Expression yielding a non-negative integer. The 0-based position in the source l
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/itemIndex. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/itemIndex. Edit the package, not this page.*

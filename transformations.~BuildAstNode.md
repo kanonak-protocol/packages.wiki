@@ -17,4 +17,4 @@ Constructs a docast AST node of the declared \`astClass\` and binds fields via t
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/BuildAstNode. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/BuildAstNode. Edit the package, not this page.*

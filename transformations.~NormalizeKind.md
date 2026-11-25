@@ -23,4 +23,4 @@ Discriminator vocabulary for the Normalize expression.
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/NormalizeKind. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/NormalizeKind. Edit the package, not this page.*

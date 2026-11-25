@@ -21,4 +21,4 @@ Abstract intermediate. Reads the date or date-time \`temporalSource\` yields as 
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/EpochCount. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/EpochCount. Edit the package, not this page.*

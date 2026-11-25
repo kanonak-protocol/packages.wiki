@@ -16,4 +16,4 @@ HTML serialization. Backend wraps RawBlock content directly.
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/html. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/html. Edit the package, not this page.*

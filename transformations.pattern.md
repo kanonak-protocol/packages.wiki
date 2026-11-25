@@ -11,4 +11,4 @@ The regular expression, as data rather than an expression, so a rule's pattern i
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/pattern. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/pattern. Edit the package, not this page.*

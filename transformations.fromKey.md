@@ -11,4 +11,4 @@ The original key as it appears in the AST.
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/fromKey. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/fromKey. Edit the package, not this page.*

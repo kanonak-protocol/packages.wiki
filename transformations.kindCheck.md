@@ -11,4 +11,4 @@ The Expression whose runtime value's kind is being checked. Required for every K
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/kindCheck. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/kindCheck. Edit the package, not this page.*

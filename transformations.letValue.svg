@@ -37,5 +37,5 @@
   <circle cx="324" cy="200" r="40" fill="none" stroke="var(--kan-accent)" stroke-width="14"/>
 </g>
 <text x="200" y="236" text-anchor="middle" font-size="34" font-weight="700" fill="var(--kan-text)" font-family="var(--kan-font-display)">Let Value</text>
-<text x="200" y="374" text-anchor="middle" font-size="13" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">kanonak.org/transformations@3.23.0/letValue</text></g>
+<text x="200" y="374" text-anchor="middle" font-size="13" fill="var(--kan-text-dim)" font-family="var(--kan-font-mono)">kanonak.org/transformations@3.24.0/letValue</text></g>
 </svg>

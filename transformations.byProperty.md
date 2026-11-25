@@ -11,4 +11,4 @@ Reference to the Property whose value is read off each input as the sort key.
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/byProperty. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/byProperty. Edit the package, not this page.*

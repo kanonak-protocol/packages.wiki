@@ -10,4 +10,4 @@ Yields the instant an \`xsd:dateTime\` names as the whole milliseconds since 197
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/EpochMilliseconds. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/EpochMilliseconds. Edit the package, not this page.*

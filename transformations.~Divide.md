@@ -10,4 +10,4 @@ Returns left / right. Divide-by-zero raises a runtime error — guard with a Whe
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/Divide. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/Divide. Edit the package, not this page.*

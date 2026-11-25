@@ -11,4 +11,4 @@ Pinned semantic version, formatted \`M.m.p\` (e.g. \`1.0.0\`). Required — vers
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/version. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/version. Edit the package, not this page.*

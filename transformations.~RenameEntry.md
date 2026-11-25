@@ -21,4 +21,4 @@ A single AST-key → emitted-key rename pair.
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/RenameEntry. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/RenameEntry. Edit the package, not this page.*

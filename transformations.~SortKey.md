@@ -21,4 +21,4 @@ A single sort criterion: the property to read off each input plus the sort direc
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/SortKey. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/SortKey. Edit the package, not this page.*

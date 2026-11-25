@@ -10,4 +10,4 @@ Pure YAML serialization. The backend walks docast.Document.children for RawBlock
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/yaml. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/yaml. Edit the package, not this page.*

@@ -10,4 +10,4 @@ Yields the calendar day an \`xsd:date\` names as the whole days since 1970-01-01
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/EpochDays. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/EpochDays. Edit the package, not this page.*

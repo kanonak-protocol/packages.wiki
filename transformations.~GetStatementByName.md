@@ -17,4 +17,4 @@ Returns the first statement on \`inSubject\` whose predicate's local name matche
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/GetStatementByName. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/GetStatementByName. Edit the package, not this page.*

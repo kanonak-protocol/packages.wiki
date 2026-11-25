@@ -10,4 +10,4 @@ Returns true when \`compareLeft \> compareRight\` numerically. Both operands mus
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/GreaterThan. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/GreaterThan. Edit the package, not this page.*

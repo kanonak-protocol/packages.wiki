@@ -22,4 +22,4 @@ Subject selector. Picks instances of \`matchesClass\` that pass every \`requires
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/InputPattern. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/InputPattern. Edit the package, not this page.*

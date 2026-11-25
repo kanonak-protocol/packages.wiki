@@ -11,4 +11,4 @@ Sort direction — references one of the named SortOrder instances.
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/order. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/order. Edit the package, not this page.*

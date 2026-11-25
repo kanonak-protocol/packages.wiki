@@ -17,4 +17,4 @@ Per-instance transformation. The runner finds every input matching the InputPatt
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/InstanceTransformation. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/InstanceTransformation. Edit the package, not this page.*

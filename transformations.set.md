@@ -11,4 +11,4 @@ Field-by-field bindings that populate the constructed AST node.
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/set. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/set. Edit the package, not this page.*

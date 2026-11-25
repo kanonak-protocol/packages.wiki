@@ -19,4 +19,4 @@ Render a number in a named presentation style at a chosen precision — the nume
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/NumberFormat. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/NumberFormat. Edit the package, not this page.*

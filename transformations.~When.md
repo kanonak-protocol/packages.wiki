@@ -18,4 +18,4 @@ Conditional. Evaluates \`condition\`; if true, evaluates and returns \`thenBuild
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/When. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/When. Edit the package, not this page.*

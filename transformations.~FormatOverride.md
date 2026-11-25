@@ -24,4 +24,4 @@ Per-output-format adjustments applied during serialization. Backends that accept
 
 ---
 
-*Generated from kanonak.org/transformations@3.23.0/FormatOverride. Edit the package, not this page.*
+*Generated from kanonak.org/transformations@3.24.0/FormatOverride. Edit the package, not this page.*
