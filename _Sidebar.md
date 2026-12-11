@@ -35,6 +35,7 @@
 - [SHACL Expressions](shacl-expressions)
 - [site](site)
 - [site-conventions](site-conventions)
+- [Statistics](statistics)
 - [Stewards](stewards)
 - [transformations](transformations)
 - [transformations-conventions](transformations-conventions)

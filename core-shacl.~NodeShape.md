@@ -8,16 +8,31 @@ A shape that targets a class (via targetClass) and groups the PropertyShapes tha
 
 - **Subclass Of:** [Shape](core-shacl.~Shape)
 
-## Instances (10)
+## Instances (25)
 
+- [Bernoulli Distribution Shape](statistics.~BernoulliDistributionShape) — A Bernoulli distribution states one probability, from 0 to 1.
+- [Beta Distribution Shape](statistics.~BetaDistributionShape) — A Beta distribution states one alpha and one beta, each above zero.
 - [ClipShape](math.~ClipShape)
 - [CodeListShape](code-lists.~CodeListShape)
 - [ConstantGroupShape](wire-form.~ConstantGroupShape)
 - [ConstantShape](wire-form.~ConstantShape)
+- [Distribution Family Shape](statistics.~DistributionFamilyShape) — A distribution states its family, never Distribution itself.
 - [EntryShape](code-lists.~EntryShape)
 - [FieldShape](wire-form.~FieldShape)
+- [Interval Kind Shape](statistics.~IntervalKindShape) — An interval states its kind, never Interval itself.
+- [Interval Shape](statistics.~IntervalShape) — An interval states one lower and one upper bound, the lower at most the upper, and one probability level between 0 and 1.
 - [Language String Shape](language-tag.~LangStringShape) — A language string has exactly one text and exactly one language.
+- [Log-Normal Distribution Shape](statistics.~LogNormalDistributionShape) — A log-normal distribution states one mean and one standard deviation, each above zero.
+- [Normal Distribution Shape](statistics.~NormalDistributionShape) — A normal distribution states one mean and one standard deviation above zero.
+- [Quantile Shape](statistics.~QuantileShape) — A quantile states one probability level between 0 and 1.
+- [Standard Deviation Shape](statistics.~StandardDeviationShape) — A standard deviation is never negative.
+- [Statistic Kind Shape](statistics.~StatisticKindShape) — A statistic states which it is, never Statistic itself.
+- [Statistic Shape](statistics.~StatisticShape) — A statistic states one value, and at most one sample size of at least 1.
 - [StructShape](wire-form.~StructShape)
+- [Three-Point Distribution Family Shape](statistics.~ThreePointDistributionFamilyShape) — A three-point distribution states its family, never ThreePointDistribution itself.
+- [Three-Point Distribution Shape](statistics.~ThreePointDistributionShape) — A three-point distribution states one minimum, mode and maximum, its minimum below its maximum and its mode between them.
+- [Uncertainty Form Shape](statistics.~UncertaintyFormShape) — A value states its form, never Uncertainty itself.
+- [Uniform Distribution Shape](statistics.~UniformDistributionShape) — A uniform distribution states one minimum and one maximum, its minimum below its maximum.
 - [UnionShape](wire-form.~UnionShape)
 - [VariantShape](wire-form.~VariantShape)
 

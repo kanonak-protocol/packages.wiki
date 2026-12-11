@@ -8,7 +8,7 @@ A Kanonak package with version and dependencies
 
 <!-- LookRenderer.Details: no properties -->
 
-## Instances (43)
+## Instances (44)
 
 - [Canonical Form](canonical-form) — The normative specification of the Kanonak canonical form — the representation-independent serialization whose SHA-256 is a package's permanent content address…
 - [Code Grammars](code-grammars) — Declarative syntax-highlighting grammars for fenced code blocks in Markdown prose. A CodeGrammar is an ordered list of token rules (a regex paired with a…
@@ -45,6 +45,7 @@ A Kanonak package with version and dependencies
 - [site](site)
 - [site-conventions](site-conventions)
 - [SPDX](core-spdx) — The schema for SPDX licence identifiers and licence exceptions — the vocabulary the generated \`spdx-licenses\` code list at codes.kanonak.org is typed with.…
+- [Statistics](statistics) — How uncertain a numeric quantity is, stated as data: a probability distribution by its family's own parameters, an interval with the probability it holds and…
 - [Stewards](stewards) — A catalog of organizations that steward protocols and standards — Anthropic, Google, OpenAI, the Linux Foundation, and others. Kept separate from the protocols…
 - [transformations](transformations)
 - [transformations-conventions](transformations-conventions)

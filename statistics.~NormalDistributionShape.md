@@ -1,0 +1,23 @@
+*Node Shape*
+
+# Normal Distribution Shape
+
+A normal distribution states one mean and one standard deviation above zero.
+
+[Node Shape](core-shacl.~NodeShape)
+
+- **Target Class:** [Normal Distribution](statistics.~NormalDistribution)
+- **Property:**
+  - **Path:** [Mean](statistics.mean)
+  - **Min Count:** 1
+  - **Max Count:** 1
+  - **Datatype:** [Decimal](core-xsd.decimal)
+  - **Path:** [Standard Deviation](statistics.standardDeviation)
+  - **Min Count:** 1
+  - **Max Count:** 1
+  - **Min Exclusive:** 0
+  - **Datatype:** [Decimal](core-xsd.decimal)
+
+---
+
+*Generated from kanonak.org/statistics@1.0.0/NormalDistributionShape. Edit the package, not this page.*
