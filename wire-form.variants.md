@@ -9,6 +9,12 @@ The union's arms. tagValue decides dispatch; list order carries no wire meaning.
 - **Domain:** [Union](wire-form.~Union)
 - **Range:** [Variant](wire-form.~Variant)
 
+## Referenced by
+
+### ← Path
+
+- [UnionShape](wire-form.~UnionShape)
+
 ---
 
 *Generated from kanonak.org/wire-form@1.2.0/variants. Edit the package, not this page.*

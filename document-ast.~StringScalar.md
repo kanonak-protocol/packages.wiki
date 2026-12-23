@@ -10,6 +10,11 @@ A string leaf value. Carries the raw unescaped string in \`stringValue\`. The co
 
 ## Referenced by
 
+### ← AST Class
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+- [as-attribute-value](universal-derivations.as-attribute-value)
+
 ### ← Domain
 
 - [String Value](document-ast.stringValue) — The raw unescaped characters of a StringScalar. Backends apply per-EscapeHint escaping at serialization time.

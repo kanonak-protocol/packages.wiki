@@ -10,6 +10,10 @@ A section heading, numbered by \`level\` (1 = H1, 2 = H2, ...). Contains inline 
 
 ## Referenced by
 
+### ← AST Class
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+
 ### ← Domain
 
 - [Level](document-ast.level) — Heading depth, starting at 1. Markdown \`\# H1\` is level 1, \`\#\# H2\` is level 2, and so on.

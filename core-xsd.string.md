@@ -10,6 +10,15 @@ The string datatype represents character strings in XML
 
 ## Referenced by
 
+### ← Datatype
+
+- [CodeListShape](code-lists.~CodeListShape)
+- [ConstantShape](wire-form.~ConstantShape)
+- [EntryShape](code-lists.~EntryShape)
+- [FieldShape](wire-form.~FieldShape)
+- [Language String Shape](language-tag.~LangStringShape) — A language string has exactly one text and exactly one language.
+- [VariantShape](wire-form.~VariantShape)
+
 ### ← Range
 
 - [Accent](look-tokens.accent) — Primary accent color used for links, badges, type chips, and emphasis. The single most important token to override per class to give a publisher's site visual…

@@ -8,6 +8,13 @@ A list of outbound Links for a resource. No domain is asserted: any resource —
 
 - **Range:** [Link](link.~Link)
 
+## Referenced by
+
+### ← Source
+
+- [Person](provenance.~Person) — A human credited with authoring or contributing to a resource. A Person's display name uses the conventional rdfs.label, with an optional rdfs.comment for a…
+- [Resource](core-rdf.~Resource) — The class resource, everything
+
 ---
 
 *Generated from kanonak.org/link@1.2.0/links. Edit the package, not this page.*

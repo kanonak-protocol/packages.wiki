@@ -10,6 +10,12 @@ CSS stylesheet — a separate derivable artifact alongside the structural HTML o
 - **File Extension:** .css
 - **Latest URL Behavior:** [Serve](formats.serve)
 
+## Referenced by
+
+### ← Format
+
+- [Resource](core-rdf.~Resource) — The class resource, everything
+
 ---
 
 *Generated from kanonak.org/formats@1.4.0/stylesheet. Edit the package, not this page.*

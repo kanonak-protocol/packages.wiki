@@ -10,6 +10,10 @@ Abstract base for a probability distribution of the quantity, stated as one fami
 
 ## Referenced by
 
+### ← Ref To
+
+- [Distribution Family Shape](statistics.~DistributionFamilyShape) — A distribution states its family, never Distribution itself.
+
 ### ← Subclass Of
 
 - [Bernoulli Distribution](statistics.~BernoulliDistribution) — The probability that an event occurs: the quantity is 1 if it does, with the stated probability, and 0 if it doesn't. A forecast of an event in this form is…

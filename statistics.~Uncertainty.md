@@ -10,6 +10,10 @@ Abstract base for what is known of an uncertain numeric quantity: a distribution
 
 ## Referenced by
 
+### ← Ref To
+
+- [Uncertainty Form Shape](statistics.~UncertaintyFormShape) — A value states its form, never Uncertainty itself.
+
 ### ← Subclass Of
 
 - [Distribution](statistics.~Distribution) — Abstract base for a probability distribution of the quantity, stated as one family by that family's own parameters. What follows from them, such as a Beta…

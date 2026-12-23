@@ -9,6 +9,12 @@ The class whose generated (kanonak-codec) shape the JSON tail parses against. RE
 - **Domain:** [Field](wire-form.~Field)
 - **Range:** [Class](core-rdf.~Class)
 
+## Referenced by
+
+### ← Path
+
+- [FieldShape](wire-form.~FieldShape)
+
 ---
 
 *Generated from kanonak.org/wire-form@1.2.0/bodySchema. Edit the package, not this page.*

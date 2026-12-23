@@ -10,6 +10,11 @@ A block of pre-formatted content in a declared media type. Borrowed from Pandoc'
 
 ## Referenced by
 
+### ← AST Class
+
+- [any-resource-stylesheet](universal-derivations.any-resource-stylesheet) — The stylesheet of a resource whose class declares no look, styling what any-resource-renderer emits: links, badges and property lists. Its rules for the look's…
+- [any-resource-svg](universal-derivations.any-resource-svg)
+
 ### ← Domain
 
 - [Media Type](document-ast.mediaType) — The media type of the sibling \`rawContent\`. Backends dispatch on this URI: HTML backend runs \`text/markdown\` content through a markdown renderer, passes…

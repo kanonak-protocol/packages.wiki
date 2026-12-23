@@ -10,6 +10,10 @@ The integer datatype represents integer values
 
 ## Referenced by
 
+### ← Datatype
+
+- [CodeListShape](code-lists.~CodeListShape)
+
 ### ← Range
 
 - [Entry Count](code-lists.entryCount) — How many entries the package holds. A quick integrity check against the source, and a signal of the list's size before fetching it.

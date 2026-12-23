@@ -10,6 +10,10 @@ One arm of a Union: a Struct (ordered fields) plus the tagValue that selects it.
 
 ## Referenced by
 
+### ← Class
+
+- [UnionShape](wire-form.~UnionShape)
+
 ### ← Domain
 
 - [Tag Value](wire-form.tagValue) — The discriminator value selecting this variant. Unique within the Union.

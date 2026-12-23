@@ -9,6 +9,12 @@ A source of truth the code list was projected from — an embedded prov.Standard
 - **Domain:** [Code List](code-lists.~CodeList)
 - **Range:** [Source](provenance.~Source)
 
+## Referenced by
+
+### ← Path
+
+- [CodeListShape](code-lists.~CodeListShape)
+
 ---
 
 *Generated from kanonak.org/code-lists@1.3.0/source. Edit the package, not this page.*

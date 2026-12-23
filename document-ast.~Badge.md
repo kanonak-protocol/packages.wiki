@@ -10,6 +10,10 @@ A small styled annotation rendered next to its surrounding inline content — th
 
 ## Referenced by
 
+### ← AST Class
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+
 ### ← Domain
 
 - [Badge Label](document-ast.badgeLabel) — Required visible text for the badge. Backends render it inside the chip / link.

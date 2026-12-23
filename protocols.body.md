@@ -9,6 +9,16 @@ The worked example as Markdown. Use a fenced code block (\`\`\`yaml, \`\`\`ts, �
 - **Domain:** [Example](protocols.~Example)
 - **Range:** [Markdown](core-prose.~Markdown)
 
+## Referenced by
+
+### ← Skip
+
+- [Example](protocols.~Example)
+
+### ← Source
+
+- [Example](protocols.~Example)
+
 ---
 
 *Generated from kanonak.org/protocols@2.3.0/body. Edit the package, not this page.*

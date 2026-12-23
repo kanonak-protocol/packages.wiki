@@ -10,6 +10,11 @@ A run of plain text. Carries no formatting of its own. Backends may apply format
 
 ## Referenced by
 
+### ← AST Class
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+- [render-value](universal-derivations.render-value)
+
 ### ← Domain
 
 - [Text](document-ast.text) — The raw character data of a Text inline.

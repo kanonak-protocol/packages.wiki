@@ -8,6 +8,12 @@ A block of flowing text. Contains inline content in \`inlines\`. Markdown backen
 
 - **Subclass Of:** [Block](document-ast.~Block)
 
+## Referenced by
+
+### ← AST Class
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+
 ---
 
 *Generated from kanonak.org/document-ast@1.5.0/Paragraph. Edit the package, not this page.*

@@ -10,6 +10,10 @@ An ordered collection of StructuredValues. Used for array-valued metadata fields
 
 ## Referenced by
 
+### ← AST Class
+
+- [as-attribute-value](universal-derivations.as-attribute-value)
+
 ### ← Domain
 
 - [Items](document-ast.items) — The ordered elements of a StructuredList.

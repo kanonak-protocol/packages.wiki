@@ -15,6 +15,14 @@ Explanation of what the example demonstrates. May embed \[<!-- -->\[reference\]\
 
 - [Example](protocols.~Example)
 
+### ← Skip
+
+- [Example](protocols.~Example)
+
+### ← Source
+
+- [Example](protocols.~Example)
+
 ---
 
 *Generated from kanonak.org/protocols@2.3.0/description. Edit the package, not this page.*

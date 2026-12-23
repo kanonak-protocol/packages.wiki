@@ -10,6 +10,11 @@ A block-level definition-list: an ordered sequence of (key, value) rows where ea
 
 ## Referenced by
 
+### ← AST Class
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+- [render-value](universal-derivations.render-value)
+
 ### ← Domain
 
 - [Property Entries](document-ast.propertyEntries) — The ordered list of (key, value) rows in this PropertyList. Order is significant and preserved through serialization.

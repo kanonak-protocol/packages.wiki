@@ -15,6 +15,10 @@ Abstract base for one number that summarizes the quantity: of a distribution whe
 - [Sample Size](statistics.sampleSize) — The number of observations a statistic or an interval was computed from. Absent where it describes a distribution, such as a model's or a belief's, rather than…
 - [Value](statistics.value) — The statistic's value, in the quantity's units.
 
+### ← Ref To
+
+- [Statistic Kind Shape](statistics.~StatisticKindShape) — A statistic states which it is, never Statistic itself.
+
 ### ← Subclass Of
 
 - [Mean](statistics.~Mean) — The arithmetic mean: a distribution's expected value, or the average of a sample's observations.

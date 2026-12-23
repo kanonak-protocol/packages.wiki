@@ -10,6 +10,10 @@ One named constant. Embedded within its group's wire.constants list.
 
 ## Referenced by
 
+### ← Class
+
+- [ConstantGroupShape](wire-form.~ConstantGroupShape)
+
 ### ← Domain
 
 - [Constant Name](wire-form.constantName) — The constant's logical name (lowerCamelCase; rendered per language idiom).

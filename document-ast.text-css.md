@@ -8,6 +8,12 @@ A stylesheet (Cascading Style Sheets) source. Used by the stylesheet backend to 
 
 - **MIME Type:** text/css
 
+## Referenced by
+
+### ← Ref To
+
+- [any-resource-stylesheet](universal-derivations.any-resource-stylesheet) — The stylesheet of a resource whose class declares no look, styling what any-resource-renderer emits: links, badges and property lists. Its rules for the look's…
+
 ---
 
 *Generated from kanonak.org/document-ast@1.5.0/text-css. Edit the package, not this page.*

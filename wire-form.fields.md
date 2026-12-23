@@ -9,6 +9,12 @@ The Struct's fields, IN BYTE ORDER — the list order is the wire layout. At mos
 - **Domain:** [Struct](wire-form.~Struct)
 - **Range:** [Field](wire-form.~Field)
 
+## Referenced by
+
+### ← Path
+
+- [StructShape](wire-form.~StructShape)
+
 ---
 
 *Generated from kanonak.org/wire-form@1.2.0/fields. Edit the package, not this page.*

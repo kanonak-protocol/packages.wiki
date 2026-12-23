@@ -10,6 +10,10 @@ Anything a Field may be encoded as: a Primitive member, or a declared Struct or 
 
 ## Referenced by
 
+### ← Class
+
+- [FieldShape](wire-form.~FieldShape)
+
 ### ← Range
 
 - [Encoded As](wire-form.encodedAs) — The field's wire form: a Primitive member, or a declared Struct/Union (composition — the referenced declaration's layout is encoded in place).

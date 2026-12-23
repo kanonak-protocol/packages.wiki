@@ -9,6 +9,12 @@ A restricted profile of JSON for interoperability. Its section 2.2 says a receiv
 - **Source URL:** https://www.rfc-editor.org/rfc/rfc7493
 - **Source Date:** 2015-03-01
 
+## Referenced by
+
+### ← Informed By
+
+- [Kanonak Protocol](kanonak-protocol.kanonak-protocol-spec) — The Kanonak Protocol — an open protocol for defining, versioning, and sharing semantic ontologies across distributed publishers, with no central registry…
+
 ---
 
 *Generated from kanonak.org/kanonak-protocol@5.1.0/ijson-rfc-7493. Edit the package, not this page.*

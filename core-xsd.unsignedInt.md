@@ -10,6 +10,12 @@ The unsignedInt datatype represents 32-bit unsigned integer values
 
 ## Referenced by
 
+### ← Datatype
+
+- [ConstantShape](wire-form.~ConstantShape)
+- [FieldShape](wire-form.~FieldShape)
+- [VariantShape](wire-form.~VariantShape)
+
 ### ← Range
 
 - [Byte Length](wire-form.byteLength) — Exact byte count. REQUIRED when encodedAs is FixedBytes; forbidden otherwise.

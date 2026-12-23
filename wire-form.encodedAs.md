@@ -9,6 +9,12 @@ The field's wire form: a Primitive member, or a declared Struct/Union (compositi
 - **Domain:** [Field](wire-form.~Field)
 - **Range:** [Wire Form](wire-form.~WireForm)
 
+## Referenced by
+
+### ← Path
+
+- [FieldShape](wire-form.~FieldShape)
+
 ---
 
 *Generated from kanonak.org/wire-form@1.2.0/encodedAs. Edit the package, not this page.*

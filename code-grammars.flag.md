@@ -8,6 +8,12 @@ Command-line flags / options.
 
 <!-- LookRenderer.Details: no properties -->
 
+## Referenced by
+
+### ← Token Class
+
+- [Bash](code-grammars.bash)
+
 ---
 
 *Generated from kanonak.org/code-grammars@1.2.0/flag. Edit the package, not this page.*

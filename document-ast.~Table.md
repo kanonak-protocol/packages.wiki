@@ -10,6 +10,10 @@ Tabular layout. \`tableColumnLabels\` is the ordered list of column header strin
 
 ## Referenced by
 
+### ← AST Class
+
+- [render-value](universal-derivations.render-value)
+
 ### ← Domain
 
 - [Table Column Labels](document-ast.tableColumnLabels) — Ordered list of column header strings. The number of entries sets the table's column count.

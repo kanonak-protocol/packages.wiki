@@ -10,6 +10,13 @@ Root of a document AST. Carries two parallel channels: \`metadata\` (structured 
 
 ## Referenced by
 
+### ← AST Class
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+- [any-resource-stylesheet](universal-derivations.any-resource-stylesheet) — The stylesheet of a resource whose class declares no look, styling what any-resource-renderer emits: links, badges and property lists. Its rules for the look's…
+- [any-resource-svg](universal-derivations.any-resource-svg)
+- [resource-to-attribute-value](universal-derivations.resource-to-attribute-value)
+
 ### ← Domain
 
 - [Children](document-ast.children) — The document's narrative block list, in render order. Backends that support narrative content (Markdown, HTML, plain-text) walk this channel. Structured-only…

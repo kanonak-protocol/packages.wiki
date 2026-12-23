@@ -22,6 +22,11 @@ The closed set of primitive field types. Byte semantics are defined by the kanon
 
 ## Referenced by
 
+### ← Class
+
+- [ConstantGroupShape](wire-form.~ConstantGroupShape)
+- [UnionShape](wire-form.~UnionShape)
+
 ### ← Range
 
 - [Members Encoded As](wire-form.membersEncodedAs) — The wire type of every member. Version 1 permits U8, U16BE, or U32BE.

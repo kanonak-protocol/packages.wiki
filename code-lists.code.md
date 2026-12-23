@@ -9,6 +9,12 @@ The entry's code exactly as the source writes it — the BCP 47 tag, the SPDX li
 - **Domain:** [Entry](code-lists.~Entry)
 - **Range:** [String](core-xsd.string)
 
+## Referenced by
+
+### ← Path
+
+- [EntryShape](code-lists.~EntryShape)
+
 ---
 
 *Generated from kanonak.org/code-lists@1.3.0/code. Edit the package, not this page.*

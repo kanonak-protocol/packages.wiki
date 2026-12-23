@@ -10,6 +10,12 @@ DynamoDB attribute-value JSON — the \`{ "S": … } / { "N": … } / { "M": …
 - **File Extension:** .json
 - **Latest URL Behavior:** [Redirect](formats.redirect)
 
+## Referenced by
+
+### ← Format
+
+- [Resource](core-rdf.~Resource) — The class resource, everything
+
 ---
 
 *Generated from kanonak.org/formats@1.4.0/dynamodb-json. Edit the package, not this page.*

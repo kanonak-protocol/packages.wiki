@@ -10,6 +10,12 @@ One key-value pair inside a StructuredMap. The optional \`escapeHint\` property 
 
 ## Referenced by
 
+### ← AST Class
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+- [as-attribute-value](universal-derivations.as-attribute-value)
+- [resource-to-attribute-value](universal-derivations.resource-to-attribute-value)
+
 ### ← Domain
 
 - [Escape Hint](document-ast.escapeHint) — Optional. Per-entry serialization hint consulted by backends when emitting the value. If omitted, the backend applies its default escaping for the value's…

@@ -9,6 +9,12 @@ Optional. Serialization hint consulted by backends when emitting a value. If omi
 - **Domain:** [Escape-Hintable](document-ast.~EscapeHintable)
 - **Range:** [Escape Hint](document-ast.~EscapeHint)
 
+## Referenced by
+
+### ← Field
+
+- [as-attribute-value](universal-derivations.as-attribute-value)
+
 ---
 
 *Generated from kanonak.org/document-ast@1.5.0/escapeHint. Edit the package, not this page.*

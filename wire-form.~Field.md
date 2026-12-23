@@ -10,6 +10,10 @@ One field of a Struct (or Variant). Embedded within its owner's wire.fields list
 
 ## Referenced by
 
+### ← Class
+
+- [StructShape](wire-form.~StructShape)
+
 ### ← Domain
 
 - [Body Schema](wire-form.bodySchema) — The class whose generated (kanonak-codec) shape the JSON tail parses against. REQUIRED when encodedAs is JsonBody; forbidden otherwise.

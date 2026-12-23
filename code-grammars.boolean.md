@@ -8,6 +8,12 @@ Boolean / null-like keywords.
 
 <!-- LookRenderer.Details: no properties -->
 
+## Referenced by
+
+### ← Token Class
+
+- [YAML](code-grammars.yaml)
+
 ---
 
 *Generated from kanonak.org/code-grammars@1.2.0/boolean. Edit the package, not this page.*

@@ -9,6 +9,13 @@ Optional hover-text for the property key — displayed on the \`\<dt\>\` in HTML
 - **Domain:** [Property Entry](document-ast.~PropertyEntry)
 - **Range:** [String](core-xsd.string)
 
+## Referenced by
+
+### ← Field
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+- [render-value](universal-derivations.render-value)
+
 ---
 
 *Generated from kanonak.org/document-ast@1.5.0/propertyTooltip. Edit the package, not this page.*

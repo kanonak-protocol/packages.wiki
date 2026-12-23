@@ -10,6 +10,11 @@ A clickable link to another Kanonak resource. \`target\` carries the resource be
 
 ## Referenced by
 
+### ← AST Class
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+- [render-value](universal-derivations.render-value)
+
 ### ← Domain
 
 - [Link Label](document-ast.linkLabel) — Optional display text for the link. When absent, backends fall back to a label derived from the target's \`rdfs.label\`, \`rdfs.comment\`, or local name —…

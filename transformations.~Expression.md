@@ -10,6 +10,10 @@ Abstract base for every expression node in a transformation's \`rule\` or \`arti
 
 ## Referenced by
 
+### ← Class
+
+- [ClipShape](math.~ClipShape)
+
 ### ← Range
 
 - [Accumulate](transformations.accumulate) — Expression evaluated once per source element with \`stateVar\` and \`elementVar\` in scope. Its result is BOTH the value emitted at this position AND the next…

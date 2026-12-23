@@ -9,6 +9,12 @@ The generated accessor's logical name (lowerCamelCase). Each language port rende
 - **Domain:** [Field](wire-form.~Field)
 - **Range:** [String](core-xsd.string)
 
+## Referenced by
+
+### ← Path
+
+- [FieldShape](wire-form.~FieldShape)
+
 ---
 
 *Generated from kanonak.org/wire-form@1.2.0/fieldName. Edit the package, not this page.*

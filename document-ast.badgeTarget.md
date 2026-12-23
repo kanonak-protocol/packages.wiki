@@ -9,6 +9,12 @@ Optional clickable target — the resource the badge links to. Same shape as \`R
 - **Domain:** [Badge](document-ast.~Badge)
 - **Range:** [Resource](core-rdf.~Resource)
 
+## Referenced by
+
+### ← Field
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+
 ---
 
 *Generated from kanonak.org/document-ast@1.5.0/badgeTarget. Edit the package, not this page.*

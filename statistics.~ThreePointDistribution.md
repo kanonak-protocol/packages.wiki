@@ -16,6 +16,10 @@ Abstract base for a distribution given by a minimum, a mode and a maximum, as a 
 - [Minimum](statistics.minimum) — The least value the distribution allows, the lower end of its support.
 - [Mode](statistics.mode) — The distribution's most likely value, where its density peaks. From its minimum to its maximum.
 
+### ← Ref To
+
+- [Three-Point Distribution Family Shape](statistics.~ThreePointDistributionFamilyShape) — A three-point distribution states its family, never ThreePointDistribution itself.
+
 ### ← Subclass Of
 
 - [PERT Distribution](statistics.~PertDistribution) — The Beta-PERT distribution: a Beta distribution stretched over its minimum to its maximum, peaking at its mode, with shape parameters 1 + 4 (mode − minimum) /…

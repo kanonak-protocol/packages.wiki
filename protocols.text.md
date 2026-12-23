@@ -15,6 +15,10 @@ The normative text of the rule. May embed \[<!-- -->\[reference\]\] links to the
 
 - [Rule](protocols.~Rule)
 
+### ← Source
+
+- [Rule](protocols.~Rule)
+
 ---
 
 *Generated from kanonak.org/protocols@2.3.0/text. Edit the package, not this page.*

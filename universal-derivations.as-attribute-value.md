@@ -94,6 +94,12 @@
                 - **Parts:**
                   - **Var Name:** currentValue
 
+## Referenced by
+
+### ← Fragment Ref
+
+- [resource-to-attribute-value](universal-derivations.resource-to-attribute-value)
+
 ---
 
 *Generated from kanonak.org/universal-derivations@1.12.0/as-attribute-value. Edit the package, not this page.*

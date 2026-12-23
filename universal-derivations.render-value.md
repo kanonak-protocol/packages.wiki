@@ -238,6 +238,12 @@
             - **Parts:**
               - **Var Name:** currentValue
 
+## Referenced by
+
+### ← Fragment Ref
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+
 ---
 
 *Generated from kanonak.org/universal-derivations@1.12.0/render-value. Edit the package, not this page.*

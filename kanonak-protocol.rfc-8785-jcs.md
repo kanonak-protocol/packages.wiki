@@ -9,6 +9,12 @@ A deterministic serialization of JSON data so that independent implementations p
 - **Source URL:** https://www.rfc-editor.org/rfc/rfc8785
 - **Source Date:** 2020-06-01
 
+## Referenced by
+
+### ← Conforms To
+
+- [Kanonak Protocol](kanonak-protocol.kanonak-protocol-spec) — The Kanonak Protocol — an open protocol for defining, versioning, and sharing semantic ontologies across distributed publishers, with no central registry…
+
 ---
 
 *Generated from kanonak.org/kanonak-protocol@5.1.0/rfc-8785-jcs. Edit the package, not this page.*

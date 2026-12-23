@@ -8,6 +8,12 @@ An SVG (Scalable Vector Graphics) fragment. Because SVG is valid inline HTML5, t
 
 - **MIME Type:** image/svg+xml
 
+## Referenced by
+
+### ← Ref To
+
+- [any-resource-svg](universal-derivations.any-resource-svg)
+
 ---
 
 *Generated from kanonak.org/document-ast@1.5.0/image-svg-xml. Edit the package, not this page.*

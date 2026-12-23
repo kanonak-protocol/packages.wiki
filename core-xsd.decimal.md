@@ -10,6 +10,18 @@ Represents arbitrary precision decimal numbers
 
 ## Referenced by
 
+### ← Datatype
+
+- [Bernoulli Distribution Shape](statistics.~BernoulliDistributionShape) — A Bernoulli distribution states one probability, from 0 to 1.
+- [Beta Distribution Shape](statistics.~BetaDistributionShape) — A Beta distribution states one alpha and one beta, each above zero.
+- [Interval Shape](statistics.~IntervalShape) — An interval states one lower and one upper bound, the lower at most the upper, and one probability level between 0 and 1.
+- [Log-Normal Distribution Shape](statistics.~LogNormalDistributionShape) — A log-normal distribution states one mean and one standard deviation, each above zero.
+- [Normal Distribution Shape](statistics.~NormalDistributionShape) — A normal distribution states one mean and one standard deviation above zero.
+- [Quantile Shape](statistics.~QuantileShape) — A quantile states one probability level between 0 and 1.
+- [Statistic Shape](statistics.~StatisticShape) — A statistic states one value, and at most one sample size of at least 1.
+- [Three-Point Distribution Shape](statistics.~ThreePointDistributionShape) — A three-point distribution states one minimum, mode and maximum, its minimum below its maximum and its mode between them.
+- [Uniform Distribution Shape](statistics.~UniformDistributionShape) — A uniform distribution states one minimum and one maximum, its minimum below its maximum.
+
 ### ← Range
 
 - [Alpha](statistics.alpha) — The Beta distribution's first shape parameter. Always above zero.

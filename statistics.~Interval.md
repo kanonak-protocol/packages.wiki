@@ -17,6 +17,10 @@ Abstract base for two bounds and the probability its kind gives them. The kind i
 - [Sample Size](statistics.sampleSize) — The number of observations a statistic or an interval was computed from. Absent where it describes a distribution, such as a model's or a belief's, rather than…
 - [Upper Bound](statistics.upperBound) — The interval's upper end. At least its lower bound.
 
+### ← Ref To
+
+- [Interval Kind Shape](statistics.~IntervalKindShape) — An interval states its kind, never Interval itself.
+
 ### ← Subclass Of
 
 - [Confidence Interval](statistics.~ConfidenceInterval) — An interval made by a procedure that, over repeated samples, would contain the quantity's true value in the stated proportion of them. The level is a property…

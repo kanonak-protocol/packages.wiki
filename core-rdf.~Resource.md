@@ -59,6 +59,13 @@ The class resource, everything
 
 - [Kanonak Protocol](kanonak-org.home) — An open protocol for defining, versioning, and sharing semantic ontologies across distributed publishers.
 
+### ← Matches Class
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+- [any-resource-stylesheet](universal-derivations.any-resource-stylesheet) — The stylesheet of a resource whose class declares no look, styling what any-resource-renderer emits: links, badges and property lists. Its rules for the look's…
+- [any-resource-svg](universal-derivations.any-resource-svg)
+- [resource-to-attribute-value](universal-derivations.resource-to-attribute-value)
+
 ### ← Range
 
 - [Alternative Path](core-shacl.alternativePath) — A path expression whose values are the union of the values of each path it lists, a property or another path expression, in any order. With inversePath it lets…

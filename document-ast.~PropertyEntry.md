@@ -10,6 +10,11 @@ One row in a PropertyList: a \`propertyKey\` (the row's label) and a \`propertyV
 
 ## Referenced by
 
+### ← AST Class
+
+- [any-resource-renderer](universal-derivations.any-resource-renderer)
+- [render-value](universal-derivations.render-value)
+
 ### ← Domain
 
 - [Property Key](document-ast.propertyKey) — The string key (label) of a PropertyEntry. Rendered as \`\<dt\>\` in HTML, bold prefix in Markdown.

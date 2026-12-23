@@ -10,6 +10,10 @@ A citeable piece of prior art that a Kanonak resource builds on or responds to -
 
 ## Referenced by
 
+### ← Class
+
+- [CodeListShape](code-lists.~CodeListShape)
+
 ### ← Domain
 
 - [Source Date](provenance.sourceDate) — ISO date (yyyy-mm-dd) on which the source was published or last relevant.

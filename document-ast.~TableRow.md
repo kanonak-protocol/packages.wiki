@@ -10,6 +10,10 @@ One row in a Table. \`tableCells\` is the ordered list of cell contents — each
 
 ## Referenced by
 
+### ← AST Class
+
+- [render-value](universal-derivations.render-value)
+
 ### ← Domain
 
 - [Table Cells](document-ast.tableCells) — Ordered list of cell contents. List-valued; range is \`rdfs.Resource\` to permit the polymorphic Inline/Block mix (same convention as…
