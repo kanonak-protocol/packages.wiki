@@ -11,4 +11,4 @@ Standardizes path expressions that select values within a JSON document. Kanonak
 
 ---
 
-*Generated from kanonak.org/kanonak-protocol@5.0.0/jsonpath-rfc-9535. Edit the package, not this page.*
+*Generated from kanonak.org/kanonak-protocol@5.1.0/jsonpath-rfc-9535. Edit the package, not this page.*

@@ -396,7 +396,8 @@ Versions follow semantic versioning to communicate compatibility and breaking ch
 
 | Text | Rationale |
 | --- | --- |
-| Versions MUST follow semantic versioning format major.minor.patch where each component is a non-negative integer | Semantic versioning provides a standard way to communicate backward compatibility and breaking changes to package consumers |
+| Versions MUST follow semantic versioning format major.minor.patch where each component is a non-negative integer, written in digits with no leading zero. A version MUST NOT hold anything else: no pre-release suffix such as \`-alpha\` or \`-rc1\`, no build metadata such as \`+5\`, and no leading \`v\`. | Semantic versioning provides a standard way to communicate backward compatibility and breaking changes to package consumers. It also allows a pre-release suffix and build metadata, which Kanonak leaves out: package managers disagree on whether a range takes a pre-release, so one range would resolve to different versions in each. |
+| An implementation MUST read every version whose numbers are each at most 2147483647. It MUST refuse a version holding a larger number that it can't hold exactly, and MUST NOT round it, cap it or read it as any other number. | Languages hold whole numbers of different sizes. One that rounds or caps a large number reads two versions that differ as the same one, so a reference reaches a package its author never named. A refusal says so instead. 2147483647 is the largest 32-bit signed integer, which every common language holds, and the largest NuGet accepts in a version, so a publisher who stays within it is read everywhere. |
 | Increment major version when making backward-incompatible changes to the package | Major version increments signal to consumers that manual migration may be required due to breaking changes |
 | Increment minor version when adding backward-compatible functionality and patch version for backward-compatible bug fixes | Allows consumers to safely update within the same major version while preventing unexpected breaking changes |
 | From 1.0.0, a patch version MUST NOT add, remove, or rename a term (a class, property, enumeration member, or any other resource a consumer can reference) and MUST NOT change a property's kind, domain, or range. A patch carries only changes that leave every term's identity and shape intact, such as labels, comments, documentation, and examples. Adding a term is a minor version. | Readers compare minors, not patches: a schema at 5.1.0 reads data written at 5.1.2. That is sound only if no patch can introduce a term the reader lacks. Holding patches to term-neutral changes is what lets a generated SDK read data from any later patch of the version it was generated from. |
@@ -421,11 +422,29 @@ Valid - below 1.0.0 the patch carries additions; a reader at 0.5.1 reads data wr
 
 - **Value:** 0.5.0 class Widget 0.5.1 class Widget, property colour added
 
+##### date-as-a-number
+
+Valid - a date of eight digits is under 2147483647, so every implementation reads it
+
+- **Value:** 1.0.20261118
+
 ##### missing-patch-with-v-prefix
 
 Invalid - missing patch component and has v prefix. Must be 1.0.0
 
 - **Value:** v1.0
+
+##### pre-release-suffix
+
+Invalid - a version is three numbers and nothing after them, so no `-alpha`, `-rc1` or `+build`. Must be 1.0.0
+
+- **Value:** 1.0.0-rc1
+
+##### large-number-read-as-another
+
+Invalid - a double can't hold the number stated, so the implementation read its neighbour. It must refuse the version
+
+- **Value:** 1.0.9007199254740993 the version stated 1.0.9007199254740992 the version an implementation read
 
 ##### patch-adds-term
 
@@ -1242,4 +1261,4 @@ Substantive design rationale for the kanonak-protocol@2.0.0 major version. Captu
 
 ---
 
-*Generated from kanonak.org/kanonak-protocol@5.0.0/kanonak-protocol-spec. Edit the package, not this page.*
+*Generated from kanonak.org/kanonak-protocol@5.1.0/kanonak-protocol-spec. Edit the package, not this page.*
