@@ -6,4 +6,4 @@ The normative specification of the Kanonak canonical form — the representation
 
 ---
 
-*Generated from kanonak.org/canonical-form@1.2.0. Edit the package, not this page.*
+*Generated from kanonak.org/canonical-form@1.3.0. Edit the package, not this page.*

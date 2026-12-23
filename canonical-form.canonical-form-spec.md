@@ -140,7 +140,14 @@ canonical padding, no line breaks).
 | Text | Rationale |
 | --- | --- |
 | A scalar's datatype MUST be taken from its property's resolved \[<!-- -->\[rdfs.range\]\], not inferred from the value's textual shape. A value with no resolvable datatype carries no carrier and canonicalizes as its raw token (the open-world tier) — it is never guessed into a datatype. | Type-by-range is what lets the ontology own datatypes; guessing from shape (is "5" an int or a string?) reintroduces exactly the per-implementation divergence the canonical form exists to remove. |
+| The whitespace around a value of any carrier but string, anyURI and langString MUST be dropped before it is read, and in a base64Binary the whitespace anywhere in it. Whitespace is exactly XML Schema's four characters: tab (U+0009), line feed (U+000A), carriage return (U+000D) and space (U+0020). A value with any other character around it, such as a no-break space, is refused. Whatever reads a value before it is canonicalized, such as a validator or a codec, MUST drop no other character either. | Each language's own trim drops different characters, so a number with a no-break space beside it had a content address in six ports and none in the seventh. Something that trimmed more before the value got here would bring that back, since the refusal would never be reached. |
 | A dateTime, date or time MUST be a value XSD 1.1 Part 2 accepts, on the proleptic Gregorian calendar with a year 0: a month from 01 to 12, a day the month has in that year, no 60th second, 24:00:00 only exactly and as the first instant of the next day, and an offset of at most 14:00 either way. Any other is refused, never rolled into a neighbouring value. A dateTime with an offset is shifted to UTC, carrying into a year of any length. | Left to each language's calendar library, the same lexical was hashed as a rolled date in one port and refused in another, and a long year crashed a third. A refused value has no content address; a rolled one has the address of an instant nobody wrote. |
+
+##### xml-whitespace
+
+Only the four are dropped, and never from a string. The characters are written here as escapes, so they can be seen.
+
+- **Value:** integer "\\t 42\\n" -\> "42" integer "\\u00A042" -\> refused (a no-break space) integer "42\\u200B" -\> refused (a zero-width space) base64Binary "QU JD" -\> "QUJD" string " 42 " -\> " 42 " \# a string's whitespace is part of it
 
 ##### xsd-temporal-values
 
@@ -218,4 +225,4 @@ that passes them all agrees on content addresses with every other.
 
 ---
 
-*Generated from kanonak.org/canonical-form@1.2.0/canonical-form-spec. Edit the package, not this page.*
+*Generated from kanonak.org/canonical-form@1.3.0/canonical-form-spec. Edit the package, not this page.*
